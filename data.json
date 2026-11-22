@@ -338,7 +338,7 @@
    "category": "abroad",
    "dateJst": "2026-11-22",
    "dateLocal": "2026-11-21",
-   "extra": "現地の開催日は11月21日(土)。堀口の試合はメインカード。",
+   "extra": "現地の開催日は11月21日(土)。結果：堀口はアルマバエフに判定3-0で勝利、プロハースカはスターリングに2R KO負け。",
    "kind": "UFC",
    "order": 20261122,
    "status": "confirmed",
@@ -514,12 +514,12 @@
    ],
    "category": "notable",
    "dateJst": "2026-12-02",
-   "extra": "発表済みは7試合。ほかにMISAKI vs ドゥアンダーオノイ、奥脇竜哉 vs トンプーン・PK・センチャイ、白鳥大珠 vs 手塚翔太。野杁正明 vs マラット・グレゴリアンのトーナメント決勝は、野杁の負傷で日程未定。",
+   "extra": "全7試合。ほかにMISAKI vs ドゥアンダーオノイ、奥脇竜哉 vs トンプーン・PK・センチャイ、白鳥大珠 vs 手塚翔太。野杁正明 vs マラット・グレゴリアンのトーナメント決勝は、野杁の負傷で日程未定。",
    "kind": "ONE",
-   "order": 20261202,
+   "order": 20261202.173,
    "status": "confirmed",
-   "timeJst": null,
-   "timeNote": "開始時刻は未発表",
+   "timeJst": "17:30",
+   "timeNote": "17:30〜第1試合（予定）。試合順と時刻は変わることがある",
    "title": "ONE SAMURAI 6",
    "venue": "横浜BUNTAI（神奈川・横浜）",
    "watch": "U-NEXT"
@@ -711,6 +711,12 @@
      "title": true
     },
     {
+     "a": "安井飛馬",
+     "b": "クレベル・コイケ",
+     "jp": true,
+     "note": "66kg・下剋上マッチ"
+    },
+    {
      "a": "スダリオ剛",
      "b": "エドポロキング",
      "bJp": true,
@@ -730,11 +736,17 @@
      "bJp": true,
      "jp": true,
      "note": "RIZIN甲子園 2026 決勝（61kg・5分2R）"
+    },
+    {
+     "a": "ヤマザト・エンゾ・マサミ",
+     "b": "ホセ・トーレス",
+     "jp": true,
+     "note": "57kg・下剋上マッチ"
     }
    ],
    "category": "rizin",
    "dateJst": "2026-12-31",
-   "extra": "ほかに村元友太郎 vs 山本アーセン、火の鳥 vs 篠塚辰樹、ヒロヤ vs 平本丈、冨澤大智 vs ドンマイ川端。伊澤星花も出場（相手未定）。ティレノフ vs サバテロのバンタム級王座戦はRIZIN.55のリング上で発表、ララミー vs 伊藤裕樹も報道あり（公式カード未掲載）。配信は未発表。一般発売は11/22。",
+   "extra": "ほかにRIZINバンタム級タイトルマッチ ダニー・サバテロ vs イリスベク・ティレノフ、村元友太郎 vs 山本アーセン、火の鳥 vs 篠塚辰樹、ヒロヤ vs 平本丈、冨澤大智 vs ドンマイ川端など全17試合（オープニングの狼煙三番勝負を含む）。ララミー vs 伊藤裕樹のフライ級王座戦はララミーの負傷で見送り、来年3月ごろの開催を目指す。配信は未発表。",
    "kind": "RIZIN",
    "order": 20261231.13,
    "status": "confirmed",
@@ -743,6 +755,55 @@
    "title": "超RIZIN.6 師走の尾張名古屋下剋上祭り",
    "venue": "バンテリンドーム ナゴヤ（愛知）",
    "watch": null
+  },
+  {
+   "id": "2027-01-11-prime-video-boxing-17",
+   "bouts": [
+    {
+     "a": "那須川天心",
+     "b": "アントニオ・バルガス",
+     "fighterId": "nasukawa",
+     "jp": true,
+     "note": "バンタム級・10回戦（ノンタイトル）"
+    }
+   ],
+   "category": "notable",
+   "dateJst": "2027-01-11",
+   "extra": "井上拓真戦の判定負けからの再起戦。バルガスは元WBA世界バンタム級王者。",
+   "kind": "BOXING",
+   "order": 20270111,
+   "status": "confirmed",
+   "timeJst": null,
+   "timeNote": "開始時刻は未発表",
+   "title": "Prime Video Boxing 17",
+   "venue": "トヨタアリーナ東京（東京）",
+   "watch": "Prime Video（配信予定）"
+  },
+  {
+   "id": "2027-01-16-ufc-dallas",
+   "bouts": [
+    {
+     "a": "風間敏臣",
+     "aEn": "Toshiomi Kazama",
+     "b": "ジョン・ガーザ",
+     "bEn": "John Garza",
+     "fighterId": "kazama",
+     "jp": true,
+     "note": "バンタム級"
+    }
+   ],
+   "category": "abroad",
+   "dateJst": "2027-01-17",
+   "dateLocal": "2027-01-16",
+   "extra": "現地の開催日は1月16日(土)。メインはヤイール・ロドリゲス vs スティーブ・ガルシア。風間の試合がプレリムかメインカードかは未発表。",
+   "kind": "UFC",
+   "order": 20270117.07,
+   "status": "confirmed",
+   "timeJst": "07:00",
+   "timeNote": "1/17(日) 7:00〜プレリム、10:00〜メインカード（予定）",
+   "title": "UFC Fight Night ダラス",
+   "venue": "アメリカン・エアラインズ・センター（アメリカ・ダラス）",
+   "watch": "U-NEXT"
   },
   {
    "id": "2027-01-22-lemino-shooto-11",
@@ -853,7 +914,7 @@
    "en": "Kyoji Horiguchi",
    "group": "ufc",
    "name": "堀口恭司",
-   "note": "6月にマネル・ケイプに3R TKO負け。再起戦は11月のカタール大会に決まった。",
+   "note": "6月にマネル・ケイプにTKO負け。11月21日（現地）のカタール大会でアスー・アルマバエフに判定3-0で勝ち、UFC通算10勝目。試合後「ケイプかヴァン、勝った方に挑戦」と王座挑戦を希望。",
    "order": 2,
    "promo": "UFC"
   },
@@ -935,7 +996,7 @@
    "en": "Tenshin Nasukawa",
    "group": "notable",
    "name": "那須川天心",
-   "note": "9月27日、WBC王者・井上拓真との再戦に判定負け。10月19日の会見で「ボクシングをやめて、今後は拳闘をやる」と現役続行を宣言。次戦は未定。",
+   "note": "9月27日、WBC王者・井上拓真との再戦に判定負け。再起戦は2027年1月11日、トヨタアリーナ東京で元WBA王者アントニオ・バルガスとのノンタイトル10回戦に決まった。",
    "order": 10,
    "promo": "ボクシング"
   },
@@ -945,7 +1006,7 @@
    "en": "Jiří Procházka",
    "group": "alum",
    "name": "イリー・プロハースカ",
-   "note": "RIZINの初代ライトヘビー級王者で、UFCでも同級王者になった。4月のUFC 327の王座戦でカルロス・ウルバーグに1R KO負け。",
+   "note": "RIZINの初代ライトヘビー級王者で、UFCでも同級王者になった。2026年は4月のUFC 327でカルロス・ウルバーグに1R KO負け、11月21日（現地）のカタール大会では無敗のナバホ・スターリングに2R KO負けで連敗。",
    "order": 11,
    "origin": "rizin",
    "promo": "UFC"
@@ -984,13 +1045,13 @@
   },
   {
    "id": "kazama",
-   "name": "風間敏臣",
-   "en": "Toshiomi Kazama",
-   "promo": "UFC",
    "division": "バンタム級",
+   "en": "Toshiomi Kazama",
    "group": "ufc",
-   "note": "2024年8月にハラランボス・グリゴリウに一本勝ち。2025年8月のラスベガス大会ではイライジャ・スミスに1R KO負けした。次戦は未定。",
-   "order": 15
+   "name": "風間敏臣",
+   "note": "2025年8月のラスベガス大会でイライジャ・スミスに1R KO負け。2027年1月16日（現地）のUFCダラス大会でジョン・ガーザと対戦する。",
+   "order": 15,
+   "promo": "UFC"
   },
   {
    "id": "inoue-naoki",
@@ -1104,6 +1165,28 @@
   }
  ],
  "results": [
+  {
+   "id": "2026-11-21-prochazka",
+   "date": "2026-11-21",
+   "dateNote": "日付は現地",
+   "event": "UFC Fight Night（カタール）",
+   "fighter": "イリー・プロハースカ",
+   "method": "KO 2R",
+   "opponent": "ナバホ・スターリング",
+   "order": 20261121.2,
+   "outcome": "L"
+  },
+  {
+   "id": "2026-11-21-horiguchi",
+   "date": "2026-11-21",
+   "dateNote": "日付は現地",
+   "event": "UFC Fight Night（カタール）",
+   "fighter": "堀口恭司",
+   "method": "判定 3-0",
+   "opponent": "アスー・アルマバエフ",
+   "order": 20261121.1,
+   "outcome": "W"
+  },
   {
    "id": "2026-11-18-yamakita",
    "date": "2026-11-18",
@@ -1226,10 +1309,6 @@
     "url": "https://gonkaku.jp/articles/25432"
    },
    {
-    "label": "後藤丈治 vs ペティス・U-NEXTの配信時間（MMAPLANET）",
-    "url": "https://mmaplanet.jp/243822"
-   },
-   {
     "label": "PFLとMVPの統合、2027年からMVP MMAに（ESPN）",
     "url": "https://www.espn.com/mma/story/_/id/49497896/pfl-mvp-mma-merger-jake-paul-nakisa-bidarian"
    },
@@ -1240,10 +1319,6 @@
    {
     "label": "RIZIN NYE in Nagoya（RIZIN.TV）",
     "url": "https://watch.rizin.tv/products/rizin-nye-in-nagoya"
-   },
-   {
-    "label": "UFCカタール大会の全カード発表（Cageside Press）",
-    "url": "https://cagesidepress.com/2026/09/29/full-ufc-qatar-card-revealed-for-november-21-event/"
    },
    {
     "label": "UFC 大会一覧（UFC.com）",
@@ -1272,10 +1347,6 @@
    {
     "label": "Lemino修斗 特設ページ（Lemino）",
     "url": "https://lemino.docomo.ne.jp/ft/0000182/"
-   },
-   {
-    "label": "DEEP 134 IMPACT（DEEP公式）",
-    "url": "https://www.deep2001.com/deep-134-impact/"
    },
    {
     "label": "DEEP TOKYO IMPACT 2026 5th ROUND（DEEP公式）",
@@ -1314,10 +1385,6 @@
     "url": "https://www.deep2001.com/deep-tokyo-impact-2026-6th-round/"
    },
    {
-    "label": "那須川天心「拳闘をやる」会見（MEDIADOGS）",
-    "url": "https://mediadogs.jp/2026/10/20/nasukawa-tenshin-kentou-press/"
-   },
-   {
     "label": "UFCシドニー大会・ROAD TO UFC決勝（UFC.com）",
     "url": "https://www.ufc.com/news/ufc-fight-night-sydney-main-event-set-quillan-salkilld-face-benoit-saint-denis"
    },
@@ -1330,20 +1397,12 @@
     "url": "https://combatpress.com/2026/10/pancrase-announces-2027-opener-first-january-event-in-11-years/"
    },
    {
-    "label": "超RIZIN.6 大会名・第1弾カード発表（RIZIN公式）",
-    "url": "https://jp.rizinff.com/_ct/17874147"
-   },
-   {
     "label": "超RIZIN.6 大会概要（RIZIN公式）",
     "url": "https://jp.rizinff.com/_ct/17870447"
    },
    {
     "label": "超RIZIN.6 対戦カード（RIZIN公式）",
     "url": "https://jp.rizinff.com/_ct/17874052"
-   },
-   {
-    "label": "ティレノフが井上に勝利、大晦日にサバテロ戦（MMAPLANET）",
-    "url": "https://mmaplanet.jp/243479"
    },
    {
     "label": "UFC 336（UFC.com）",
@@ -1378,10 +1437,34 @@
     "url": "https://en.wikipedia.org/wiki/List_of_current_PFL_fighters"
    },
    {
-    "label": "ONE SAMURAI 5 の結果（Cageside Press）",
-    "url": "https://cagesidepress.com/2026/11/17/one-samurai-5-results/"
+    "label": "堀口がアルマバエフに判定勝ち、UFCカタール大会の結果（ゴング格闘技）",
+    "url": "https://gonkaku.jp/articles/25476/outline"
+   },
+   {
+    "label": "スターリングがプロハースカをKO（Sherdog）",
+    "url": "https://www.sherdog.com/fighter/news/Navajo-Stirling-413272"
+   },
+   {
+    "label": "超RIZIN.6 バンタム級王座戦・下剋上マッチ決定（ゴング格闘技）",
+    "url": "https://gonkaku.jp/articles/25470"
+   },
+   {
+    "label": "ララミー vs 伊藤裕樹は来年3月へ（TOKYO HEADLINE）",
+    "url": "https://www.tokyoheadline.com/880049/"
+   },
+   {
+    "label": "ONE SAMURAI 6 の開始時刻と全カード（Ultimate Fighting Calendar）",
+    "url": "https://www.ufcalendar.com/events/one-2026-12-02"
+   },
+   {
+    "label": "UFCダラス大会に風間 vs ガーザ（Cageside Press）",
+    "url": "https://cagesidepress.com/2026/11/19/fights-join-rodriguez-garcia-ufc-dallas-card/"
+   },
+   {
+    "label": "那須川天心、1月11日にバルガスと再起戦（デイリー）",
+    "url": "https://www.daily.co.jp/ring/2026/11/18/0021047733.shtml"
    }
   ],
-  "updated": "2026-11-21"
+  "updated": "2026-11-23"
  }
 }
