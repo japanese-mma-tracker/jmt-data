@@ -468,7 +468,7 @@
    ],
    "category": "domestic",
    "dateJst": "2026-11-29",
-   "extra": "プロフェッショナル修斗公式戦（サステイン主催）。11/5に全12試合が決定。配信は調整中。",
+   "extra": "プロフェッショナル修斗公式戦（サステイン主催）。吉村拓海の負傷で吉村 vs 関根累、工藤優真の負傷で脇輝男 vs 工藤優真が中止になり、全10試合（11/27 修斗公式）。ほかに岩﨑大河 vs 高橋宙斗（ミドル級ノンタイトル）など。",
    "kind": "SHOOTO",
    "order": 20261129.1745,
    "promo": "shooto",
@@ -477,24 +477,16 @@
    "timeNote": "開場 17:30／開始 17:45",
    "title": "PROFESSIONAL SHOOTO 2026 Vol.7",
    "venue": "後楽園ホール（東京）",
-   "watch": null
+   "watch": "U-NEXT（全試合ライブ配信）"
   },
   {
    "id": "2026-12-02-one-samurai-6",
    "bouts": [
     {
-     "a": "澤田千優",
-     "b": "アナスタシア・ニコラカコス",
-     "fighterId": "sawada",
-     "jp": true,
-     "note": "ONEアトム級MMA世界タイトルマッチ",
-     "title": true
-    },
-    {
      "a": "和島大海",
      "b": "モハメド・シアサラニ",
      "jp": true,
-     "note": "フェザー級キックボクシング"
+     "note": "フェザー級キックボクシング・メインイベント（繰り上げ）"
     },
     {
      "a": "箕輪ひろば",
@@ -514,7 +506,7 @@
    ],
    "category": "notable",
    "dateJst": "2026-12-02",
-   "extra": "ほかにMISAKI vs ドゥアンダーオノイ、奥脇竜哉 vs トンプーン・PK・センチャイ、白鳥大珠 vs 手塚翔太。11月に嵐舞 vs 奥山雅仁（バンタム級キック）、芝宏二郎 vs KING陸斗（ストロー級キック）が追加され、全10試合とする情報もあり。野杁正明 vs マラット・グレゴリアンのトーナメント決勝は、野杁の負傷で日程未定。",
+   "extra": "11/27、ニコラカコスの負傷欠場で澤田千優との女子アトム級MMA王座決定戦は中止（代役なし、ONEは後日の再設定を予定）。和島 vs シアサラニがメインに繰り上がり、全9試合。ほかにMISAKI vs ドゥアンダーオノイ、奥脇竜哉 vs トンプーン、白鳥大珠 vs 手塚翔太、嵐舞 vs 奥山雅仁、芝宏二郎 vs KING陸斗、棚澤大空 vs 岩永勝亮。",
    "kind": "ONE",
    "order": 20261202.173,
    "status": "confirmed",
@@ -1104,7 +1096,7 @@
    "en": "Chihiro Sawada",
    "group": "notable",
    "name": "澤田千優",
-   "note": "元修斗アトム級王者。2026年は1月にナタリー・サルセドに判定勝ち、4月のONE SAMURAI 1で三浦彩佳に1R一本勝ち。12月2日のONE SAMURAI 6でONEアトム級MMA世界タイトルを争う。",
+   "note": "元修斗アトム級王者。2026年は1月にナタリー・サルセドに判定勝ち、4月のONE SAMURAI 1で三浦彩佳に1R一本勝ち。12月2日のONE SAMURAI 6でONEアトム級MMA王座決定戦に臨む予定だったが、相手ニコラカコスの負傷欠場で試合は中止。ONEは後日の再設定を予定。",
    "order": 20,
    "promo": "ONE"
   },
@@ -1402,10 +1394,6 @@
     "url": "https://www.ufc.com/event/ufc-336"
    },
    {
-    "label": "ONE SAMURAI 6 澤田の王座決定戦（ゴング格闘技）",
-    "url": "https://gonkaku.jp/articles/25109"
-   },
-   {
     "label": "LEGEND FIGHT 決勝はBD22（デイリー）",
     "url": "https://www.daily.co.jp/ring/2026/10/31/0020988289.shtml"
    },
@@ -1416,10 +1404,6 @@
    {
     "label": "大会一覧（ゴング格闘技）",
     "url": "https://gonkaku.jp/events"
-   },
-   {
-    "label": "UFC 現役選手一覧（Wikipedia）",
-    "url": "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters"
    },
    {
     "label": "ONE 現役選手一覧（Wikipedia）",
@@ -1468,6 +1452,14 @@
    {
     "label": "超RIZIN.6 全カード（Ultimate Fighting Calendar）",
     "url": "https://www.ufcalendar.com/events/rizin-2026-12-31"
+   },
+   {
+    "label": "ONE SAMURAI 6 メインの王座決定戦が中止（ゴング格闘技）",
+    "url": "https://gonkaku.jp/articles/25524"
+   },
+   {
+    "label": "修斗 11.29 後楽園 カード変更・試合順（修斗公式）",
+    "url": "https://www.shooto-mma.com/topics/?id=7398"
    }
   ],
   "updated": "2026-11-28"
