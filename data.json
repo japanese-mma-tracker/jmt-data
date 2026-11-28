@@ -514,7 +514,7 @@
    ],
    "category": "notable",
    "dateJst": "2026-12-02",
-   "extra": "全7試合。ほかにMISAKI vs ドゥアンダーオノイ、奥脇竜哉 vs トンプーン・PK・センチャイ、白鳥大珠 vs 手塚翔太。野杁正明 vs マラット・グレゴリアンのトーナメント決勝は、野杁の負傷で日程未定。",
+   "extra": "ほかにMISAKI vs ドゥアンダーオノイ、奥脇竜哉 vs トンプーン・PK・センチャイ、白鳥大珠 vs 手塚翔太。11月に嵐舞 vs 奥山雅仁（バンタム級キック）、芝宏二郎 vs KING陸斗（ストロー級キック）が追加され、全10試合とする情報もあり。野杁正明 vs マラット・グレゴリアンのトーナメント決勝は、野杁の負傷で日程未定。",
    "kind": "ONE",
    "order": 20261202.173,
    "status": "confirmed",
@@ -547,6 +547,11 @@
      "a": "啓之輔",
      "b": "ヒロ三河",
      "note": "LEGEND FIGHT 決勝（優勝賞金500万円）"
+    },
+    {
+     "a": "KINGレイナ",
+     "b": "宮本禮",
+     "note": "元DEEP・RIZINのKINGレイナがBD参戦"
     }
    ],
    "category": "domestic",
@@ -1055,113 +1060,113 @@
   },
   {
    "id": "inoue-naoki",
-   "name": "井上直樹",
-   "en": "Naoki Inoue",
-   "promo": "RIZIN・PFL",
    "division": "バンタム級",
+   "en": "Naoki Inoue",
    "group": "pfl",
+   "name": "井上直樹",
    "note": "元RIZINバンタム級王者。RIZINから参戦した5月のPFLブリュッセル大会で、2025年のPFL世界トーナメント王者マルシルリー・アウベスに判定2-1で勝った。次戦は未定。",
-   "order": 16
+   "order": 16,
+   "promo": "RIZIN・PFL"
   },
   {
    "id": "watanabe-kana",
-   "name": "渡辺華奈",
-   "en": "Kana Watanabe",
-   "promo": "PFL",
    "division": "女子フライ級",
+   "en": "Kana Watanabe",
    "group": "pfl",
+   "name": "渡辺華奈",
    "note": "PFLでは5勝5敗。4月のシカゴ大会でパウリナ・ヴィシニェフスカに2R TKO負け。次戦は未定。",
-   "order": 17
+   "order": 17,
+   "promo": "PFL"
   },
   {
    "id": "sasuke",
-   "name": "SASUKE",
-   "en": "Keisuke Sasu",
-   "promo": "PFL",
    "division": "フェザー級",
+   "en": "Keisuke Sasu",
    "group": "pfl",
+   "name": "SASUKE",
    "note": "第11代修斗世界フェザー級王者。PFLと複数年の独占契約を結び、5月のブリュッセル大会でデビューしたが、アサエル・アジュージに2R KO負け。次戦は未定。",
-   "order": 18
+   "order": 18,
+   "promo": "PFL"
   },
   {
    "id": "wakamatsu",
-   "name": "若松佑弥",
-   "en": "Yuya Wakamatsu",
-   "promo": "ONE",
    "division": "フライ級",
+   "en": "Yuya Wakamatsu",
    "group": "notable",
+   "name": "若松佑弥",
    "note": "2025年にONEフライ級MMA王者になったが、2026年4月のONE SAMURAI 1でアバズベク・ホルミルザエフに2R KO負けし王座を失った。9月のONE SAMURAI 3でウィリー・ファン・ローエンにTKO勝ち。次戦は未定。",
-   "order": 19
+   "order": 19,
+   "promo": "ONE"
   },
   {
    "id": "sawada",
-   "name": "澤田千優",
-   "en": "Chihiro Sawada",
-   "promo": "ONE",
    "division": "女子アトム級",
+   "en": "Chihiro Sawada",
    "group": "notable",
+   "name": "澤田千優",
    "note": "元修斗アトム級王者。2026年は1月にナタリー・サルセドに判定勝ち、4月のONE SAMURAI 1で三浦彩佳に1R一本勝ち。12月2日のONE SAMURAI 6でONEアトム級MMA世界タイトルを争う。",
-   "order": 20
+   "order": 20,
+   "promo": "ONE"
   },
   {
    "id": "yamakita",
-   "name": "山北渓人",
-   "en": "Keito Yamakita",
-   "promo": "ONE",
    "division": "ストロー級",
+   "en": "Keito Yamakita",
    "group": "notable",
+   "name": "山北渓人",
    "note": "5連勝でONEストロー級MMA王座に挑戦したが、11月18日のONE SAMURAI 5で王者ジョシュア・パシオに4R一本負け。次戦は未定。",
-   "order": 21
+   "order": 21,
+   "promo": "ONE"
   },
   {
    "id": "minowa",
-   "name": "箕輪ひろば",
-   "en": "Hiroba Minowa",
-   "promo": "ONE",
    "division": "ストロー級",
+   "en": "Hiroba Minowa",
    "group": "notable",
+   "name": "箕輪ひろば",
    "note": "元修斗ストロー級王者。9月のONE SAMURAI 3で宮澤雄大に判定勝ち。12月2日のONE SAMURAI 6でファビオ・ヘンリケと対戦する。",
-   "order": 22
+   "order": 22,
+   "promo": "ONE"
   },
   {
    "id": "wada",
-   "name": "和田竜光",
-   "en": "Tatsumitsu Wada",
-   "promo": "ONE",
    "division": "ストロー級",
+   "en": "Tatsumitsu Wada",
    "group": "notable",
+   "name": "和田竜光",
    "note": "元DEEPフライ級王者。4月のONE SAMURAI 1で伊藤盛一郎に判定2-1で勝ったが、11月18日のONE SAMURAI 5では元王者ジャレッド・ブルックスに判定1-2で敗れた。次戦は未定。",
-   "order": 23
+   "order": 23,
+   "promo": "ONE"
   },
   {
    "id": "hirata",
-   "name": "平田樹",
-   "en": "Itsuki Hirata",
-   "promo": "ONE",
    "division": "女子アトム級",
+   "en": "Itsuki Hirata",
    "group": "notable",
+   "name": "平田樹",
    "note": "10月のONE SAMURAI 4でジヒン・ラズワンに判定3-0で勝った。次戦は未定。",
-   "order": 24
+   "order": 24,
+   "promo": "ONE"
   },
   {
    "id": "miura",
-   "name": "三浦彩佳",
-   "en": "Ayaka Miura",
-   "promo": "ONE",
    "division": "女子アトム級",
+   "en": "Ayaka Miura",
    "group": "notable",
+   "name": "三浦彩佳",
    "note": "元ONE女子ストロー級MMA世界王座挑戦者。2026年は4月のONE SAMURAI 1で澤田千優に1R一本負け、7月にヴィクトリア・ソウザに判定負け。次戦は未定。",
-   "order": 25
+   "order": 25,
+   "promo": "ONE"
   },
   {
    "id": "orii",
-   "name": "折居大河",
-   "en": "Taiga Orii",
-   "promo": "ONE",
    "division": "バンタム級",
+   "en": "Taiga Orii",
    "group": "notable",
+   "name": "折居大河",
    "note": "日本とガーナにルーツを持つ無敗のバンタム級。6月にジュリアン・マヨルガを1R TKOで下し、ONEとの契約を勝ち取った。12月2日のONE SAMURAI 6で平山諒と対戦する。",
-   "order": 26
+   "order": 26,
+   "promo": "ONE"
   }
  ],
  "results": [
@@ -1333,10 +1338,6 @@
     "url": "https://www.ufc.com/news/ufc-and-u-next-extend-media-rights-partnership-japan"
    },
    {
-    "label": "UFC Fight Night カタール（UFC.com）",
-    "url": "https://www.ufc.com/event/ufc-fight-night-november-21-2026"
-   },
-   {
     "label": "BreakingDown22 神戸開催（ゴング格闘技）",
     "url": "https://gonkaku.jp/articles/25038"
    },
@@ -1347,14 +1348,6 @@
    {
     "label": "Lemino修斗 特設ページ（Lemino）",
     "url": "https://lemino.docomo.ne.jp/ft/0000182/"
-   },
-   {
-    "label": "DEEP TOKYO IMPACT 2026 5th ROUND（DEEP公式）",
-    "url": "https://www.deep2001.com/deep-tokyo-impact-2026-5th-round/"
-   },
-   {
-    "label": "DEEP JEWELS 55（DEEP公式）",
-    "url": "https://www.deep2001.com/deep-jewels-55/"
    },
    {
     "label": "PANCRASE 2026年 大会スケジュール（PANCRASE公式）",
@@ -1463,8 +1456,20 @@
    {
     "label": "那須川天心、1月11日にバルガスと再起戦（デイリー）",
     "url": "https://www.daily.co.jp/ring/2026/11/18/0021047733.shtml"
+   },
+   {
+    "label": "ONE SAMURAI 6 追加対戦カード2試合（PR TIMES）",
+    "url": "https://prtimes.jp/main/html/rd/p/000000046.000132638.html"
+   },
+   {
+    "label": "KINGレイナがBD参戦、宮本禮と対戦（サンケイスポーツ／SmartNews）",
+    "url": "https://www.smartnews.com/news/article/5017119538043424616-KING%E3%83%AC%E3%82%A4%E3%83%8A%E3%81%8CBD%E5%8F%82%E6%88%A6%E8%A1%A8%E6%98%8E%E3%80%80%E5%AE%AE%E6%9C%AC%E7%A6%AE%E3%81%A8%E3%81%AE%E5%AF%BE%E6%88%A6%E6%B1%BA%E5%AE%9A"
+   },
+   {
+    "label": "超RIZIN.6 全カード（Ultimate Fighting Calendar）",
+    "url": "https://www.ufcalendar.com/events/rizin-2026-12-31"
    }
   ],
-  "updated": "2026-11-23"
+  "updated": "2026-11-28"
  }
 }
