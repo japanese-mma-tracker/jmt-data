@@ -468,7 +468,7 @@
    ],
    "category": "domestic",
    "dateJst": "2026-11-29",
-   "extra": "プロフェッショナル修斗公式戦（サステイン主催）。吉村拓海の負傷で吉村 vs 関根累、工藤優真の負傷で脇輝男 vs 工藤優真が中止になり、全10試合（11/27 修斗公式）。ほかに岩﨑大河 vs 高橋宙斗（ミドル級ノンタイトル）など。",
+   "extra": "プロフェッショナル修斗公式戦（サステイン主催）。メインはマコア・クーパーが2R TKOでデソウザ・マルセルに勝ち、世界ウェルター級王者に。当真佳直は内藤頌貴に判定3-0で勝ち、田上こゆるへの挑戦権を獲得。吉村拓海と工藤優真の負傷で2試合が中止になり、全10試合で行われた。",
    "kind": "SHOOTO",
    "order": 20261129.1745,
    "promo": "shooto",
@@ -506,7 +506,7 @@
    ],
    "category": "notable",
    "dateJst": "2026-12-02",
-   "extra": "11/27、ニコラカコスの負傷欠場で澤田千優との女子アトム級MMA王座決定戦は中止（代役なし、ONEは後日の再設定を予定）。和島 vs シアサラニがメインに繰り上がり、全9試合。ほかにMISAKI vs ドゥアンダーオノイ、奥脇竜哉 vs トンプーン、白鳥大珠 vs 手塚翔太、嵐舞 vs 奥山雅仁、芝宏二郎 vs KING陸斗、棚澤大空 vs 岩永勝亮。",
+   "extra": "11/27、ニコラカコスの負傷欠場で澤田千優との女子アトム級MMA王座決定戦は中止。結果：箕輪がヘンリケに3R一本勝ち、折居が平山に2R TKO勝ち、メインの和島はシアサラニに判定負け。",
    "kind": "ONE",
    "order": 20261202.173,
    "status": "confirmed",
@@ -518,19 +518,35 @@
   },
   {
    "id": "2026-12-06-shooto-yamaguchi",
-   "bouts": [],
+   "bouts": [
+    {
+     "a": "結城大樹",
+     "b": "KENZO",
+     "note": "ライト級・メインイベント"
+    },
+    {
+     "a": "若宮龍斗",
+     "b": "山本壮馬",
+     "note": "フライ級・セミファイナル"
+    },
+    {
+     "a": "松岡琉之介",
+     "b": "片山将宏",
+     "note": "バンタム級"
+    }
+   ],
    "category": "domestic",
    "dateJst": "2026-12-06",
-   "extra": "プロフェッショナル修斗公式戦（SECOND OUT主催）。ゴング格闘技の大会一覧では『TORAO41』と表記。対戦カード・配信は未発表。",
+   "extra": "プロフェッショナル修斗公式戦（SECOND OUT主催）。オープニングファイト2試合を含む全14試合。",
    "kind": "SHOOTO",
-   "order": 20261206,
+   "order": 20261206.15,
    "promo": "shooto",
    "status": "confirmed",
-   "timeJst": null,
-   "timeNote": "開始時刻は未発表",
-   "title": "修斗 山口大会",
+   "timeJst": "15:00",
+   "timeNote": "開場 14:30／開始 15:00",
+   "title": "修斗 山口大会『TORAO41』",
    "venue": "KDDI維新ホール（山口）",
-   "watch": null
+   "watch": "ツイキャス（PPV）"
   },
   {
    "id": "2026-12-13-breakingdown-22",
@@ -548,16 +564,16 @@
    ],
    "category": "domestic",
    "dateJst": "2026-12-13",
-   "extra": "BreakingDown初の神戸開催。YURAの卒業マッチ、韓国BLACK COMBATとの対抗戦を予定とする報道もあり。開始時刻・配信は未発表。",
+   "extra": "BreakingDown初の神戸開催。ほかに山本隆寛 vs ほっそん、山本聖悟 vs 虎之介、AIRA vs 龍志など。韓国BLACK COMBATとの対抗戦も行う。",
    "kind": "BD",
-   "order": 20261213,
+   "order": 20261213.1145,
    "promo": "breakingdown",
    "status": "confirmed",
-   "timeJst": null,
-   "timeNote": "開始時刻は未発表",
+   "timeJst": "11:45",
+   "timeNote": "開場 11:00／開始 11:45",
    "title": "BreakingDown22",
    "venue": "GLION ARENA KOBE（兵庫・神戸）",
-   "watch": null
+   "watch": "BreakingDown LIVE"
   },
   {
    "id": "2026-12-13-deep-tokyo-impact-6",
@@ -628,19 +644,36 @@
   },
   {
    "id": "2026-12-20-shooto-osaka",
-   "bouts": [],
+   "bouts": [
+    {
+     "a": "亮我",
+     "b": "高岡宏気",
+     "note": "世界フライ級タイトルマッチ・メインイベント（亮我が王者、初防衛戦）",
+     "title": true
+    },
+    {
+     "a": "ネイン・ディネッシュ",
+     "b": "大西佑磨",
+     "note": "フェザー級"
+    },
+    {
+     "a": "伊藤琥大郎",
+     "b": "蓮池勇太",
+     "note": "フライ級"
+    }
+   ],
    "category": "domestic",
    "dateJst": "2026-12-20",
-   "extra": "プロフェッショナル修斗公式戦（サステイン主催）。大会名・対戦カード・配信は未発表。",
+   "extra": "プロフェッショナル修斗公式戦（サステイン主催）の2026年最終戦。修斗9試合、Stand upキック4試合、New Generation Match 5試合の全18試合。指定席は完売。",
    "kind": "SHOOTO",
-   "order": 20261220.1,
+   "order": 20261220.13,
    "promo": "shooto",
    "status": "confirmed",
-   "timeJst": null,
-   "timeNote": "開始時刻は未発表",
-   "title": "修斗 大阪大会",
+   "timeJst": "13:00",
+   "timeNote": "開場 12:30／開始 13:00",
+   "title": "PROFESSIONAL SHOOTO 2026 FINAL in OSAKA",
    "venue": "GORILLA HALL OSAKA（大阪）",
-   "watch": null
+   "watch": "U-NEXT（全試合独占生中継）"
   },
   {
    "id": "2026-12-20-pancrase-369",
@@ -860,6 +893,32 @@
    "title": "UFC 336",
    "venue": "スコシアバンク・アリーナ（カナダ・トロント）",
    "watch": "U-NEXT"
+  },
+  {
+   "id": "2027-02-06-fnc-37",
+   "bouts": [
+    {
+     "a": "ミルコ・クロコップ",
+     "aEn": "Mirko Cro Cop",
+     "alum": true,
+     "b": "ハテフ・モエイル",
+     "bEn": "Hatef Moeil",
+     "fighterId": "cro-cop",
+     "note": "ヘビー級・メインイベント"
+    }
+   ],
+   "category": "abroad",
+   "dateJst": "2027-02-07",
+   "dateLocal": "2027-02-06",
+   "extra": "FNC（Fight Nation Championship）はクロアチアの団体。相手のモエイルは元FNCヘビー級王者（17勝5敗）。日本での配信は未発表。",
+   "kind": "FNC",
+   "order": 20270207,
+   "status": "confirmed",
+   "timeJst": null,
+   "timeNote": "開始時刻は未発表（現地2/6の開催）",
+   "title": "FNC 37 ミュンヘン",
+   "venue": "SAPガーデン（ドイツ・ミュンヘン）",
+   "watch": null
   },
   {
    "id": "2027-rtu-s5-finals",
@@ -1116,7 +1175,7 @@
    "en": "Hiroba Minowa",
    "group": "notable",
    "name": "箕輪ひろば",
-   "note": "元修斗ストロー級王者。9月のONE SAMURAI 3で宮澤雄大に判定勝ち。12月2日のONE SAMURAI 6でファビオ・ヘンリケと対戦する。",
+   "note": "元修斗ストロー級王者。9月のONE SAMURAI 3で宮澤雄大に判定勝ち。12月2日のONE SAMURAI 6ではファビオ・ヘンリケに3R一本勝ち。次戦は未定。",
    "order": 22,
    "promo": "ONE"
   },
@@ -1156,12 +1215,43 @@
    "en": "Taiga Orii",
    "group": "notable",
    "name": "折居大河",
-   "note": "日本とガーナにルーツを持つ無敗のバンタム級。6月にジュリアン・マヨルガを1R TKOで下し、ONEとの契約を勝ち取った。12月2日のONE SAMURAI 6で平山諒と対戦する。",
+   "note": "日本とガーナにルーツを持つ無敗のバンタム級。6月にジュリアン・マヨルガを1R TKOで下してONEと契約。12月2日のONE SAMURAI 6で平山諒に2R TKO勝ち。次戦は未定。",
    "order": 26,
    "promo": "ONE"
+  },
+  {
+   "id": "cro-cop",
+   "division": "ヘビー級",
+   "en": "Mirko Cro Cop",
+   "group": "alum",
+   "name": "ミルコ・クロコップ",
+   "note": "2016年のRIZIN無差別級GPで優勝。2019年2月のベラトールでロイ・ネルソンに判定勝ちしたあと、脳卒中もあり引退していた。2027年2月6日（現地）のFNC 37で約8年ぶりにMMAへ復帰する。",
+   "order": 27,
+   "origin": "rizin",
+   "promo": "FNC"
   }
  ],
  "results": [
+  {
+   "id": "2026-12-02-orii",
+   "date": "2026-12-02",
+   "event": "ONE SAMURAI 6",
+   "fighter": "折居大河",
+   "method": "TKO 2R 1:25",
+   "opponent": "平山諒",
+   "order": 20261202.2,
+   "outcome": "W"
+  },
+  {
+   "id": "2026-12-02-minowa",
+   "date": "2026-12-02",
+   "event": "ONE SAMURAI 6",
+   "fighter": "箕輪ひろば",
+   "method": "一本 3R 4:13",
+   "opponent": "ファビオ・ヘンリケ",
+   "order": 20261202.1,
+   "outcome": "W"
+  },
   {
    "id": "2026-11-21-prochazka",
    "date": "2026-11-21",
@@ -1374,10 +1464,6 @@
     "url": "https://www.ufc.com/news/ufc-fight-night-sydney-main-event-set-quillan-salkilld-face-benoit-saint-denis"
    },
    {
-    "label": "PROFESSIONAL SHOOTO 2026 Vol.7（修斗公式）",
-    "url": "https://www.shooto-mma.com/schedule/?id=257"
-   },
-   {
     "label": "PANCRASE 370 は1月24日（Combat Press）",
     "url": "https://combatpress.com/2026/10/pancrase-announces-2027-opener-first-january-event-in-11-years/"
    },
@@ -1396,10 +1482,6 @@
    {
     "label": "LEGEND FIGHT 決勝はBD22（デイリー）",
     "url": "https://www.daily.co.jp/ring/2026/10/31/0020988289.shtml"
-   },
-   {
-    "label": "修斗 Vol.7 全カード決定（修斗公式）",
-    "url": "https://shooto-mma.com/topics/?id=7327"
    },
    {
     "label": "大会一覧（ゴング格闘技）",
@@ -1430,20 +1512,12 @@
     "url": "https://www.tokyoheadline.com/880049/"
    },
    {
-    "label": "ONE SAMURAI 6 の開始時刻と全カード（Ultimate Fighting Calendar）",
-    "url": "https://www.ufcalendar.com/events/one-2026-12-02"
-   },
-   {
     "label": "UFCダラス大会に風間 vs ガーザ（Cageside Press）",
     "url": "https://cagesidepress.com/2026/11/19/fights-join-rodriguez-garcia-ufc-dallas-card/"
    },
    {
     "label": "那須川天心、1月11日にバルガスと再起戦（デイリー）",
     "url": "https://www.daily.co.jp/ring/2026/11/18/0021047733.shtml"
-   },
-   {
-    "label": "ONE SAMURAI 6 追加対戦カード2試合（PR TIMES）",
-    "url": "https://prtimes.jp/main/html/rd/p/000000046.000132638.html"
    },
    {
     "label": "KINGレイナがBD参戦、宮本禮と対戦（サンケイスポーツ／SmartNews）",
@@ -1454,14 +1528,30 @@
     "url": "https://www.ufcalendar.com/events/rizin-2026-12-31"
    },
    {
-    "label": "ONE SAMURAI 6 メインの王座決定戦が中止（ゴング格闘技）",
-    "url": "https://gonkaku.jp/articles/25524"
+    "label": "修斗 12.20 大阪大会 全18カード（修斗公式）",
+    "url": "https://www.shooto-mma.com/topics/?id=7352"
    },
    {
-    "label": "修斗 11.29 後楽園 カード変更・試合順（修斗公式）",
-    "url": "https://www.shooto-mma.com/topics/?id=7398"
+    "label": "ミルコ・クロコップがFNC 37でハテフ・モエイルと対戦（MiddleEasy）",
+    "url": "https://middleeasy.com/mma-news/mirko-cro-cop-hatef-moeil-fnc37-february6/"
+   },
+   {
+    "label": "ONE SAMURAI 6 全試合結果（ONE公式）",
+    "url": "https://www.onefc.com/news/one-samurai-6-results-and-video-highlights-from-every-fight/"
+   },
+   {
+    "label": "修斗TORAO41 試合順（ゴング格闘技）",
+    "url": "https://gonkaku.jp/articles/25559"
+   },
+   {
+    "label": "TORAO41 配信（ツイキャス・プレミア）",
+    "url": "https://premier.twitcasting.tv/c:toraonationstate/shopcart/464736"
+   },
+   {
+    "label": "BreakingDown 22 大会情報（ゴング格闘技）",
+    "url": "https://gonkaku.jp/events/HywQNvKCJv"
    }
   ],
-  "updated": "2026-11-28"
+  "updated": "2026-12-03"
  }
 }
