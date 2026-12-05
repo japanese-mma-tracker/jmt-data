@@ -1420,10 +1420,6 @@
     "url": "https://www.ufc.com/news/ufc-and-u-next-extend-media-rights-partnership-japan"
    },
    {
-    "label": "BreakingDown22 神戸開催（ゴング格闘技）",
-    "url": "https://gonkaku.jp/articles/25038"
-   },
-   {
     "label": "プロフェッショナル修斗 大会スケジュール（修斗公式）",
     "url": "https://shooto-mma.com/schedule/"
    },
@@ -1550,8 +1546,12 @@
    {
     "label": "BreakingDown 22 大会情報（ゴング格闘技）",
     "url": "https://gonkaku.jp/events/HywQNvKCJv"
+   },
+   {
+    "label": "関原翔さん死去、RIZINが発表（Cageside Press）",
+    "url": "https://cagesidepress.com/2026/12/01/rizins-sho-sekihara-passes-away-following-slam-knockout/"
    }
   ],
-  "updated": "2026-12-03"
+  "updated": "2026-12-05"
  }
 }
