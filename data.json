@@ -521,126 +521,183 @@
    "bouts": [
     {
      "a": "結城大樹",
+     "aEn": "Daiki Yuki",
      "b": "KENZO",
-     "note": "ライト級・メインイベント"
+     "bEn": "KENZO",
+     "note": "ライト級・メインイベント",
+     "noteEn": "Lightweight, main event"
     },
     {
      "a": "若宮龍斗",
+     "aEn": "Ryuto Wakamiya",
      "b": "山本壮馬",
-     "note": "フライ級・セミファイナル"
+     "bEn": "Soma Yamamoto",
+     "note": "フライ級・セミファイナル",
+     "noteEn": "Flyweight, co-main event"
     },
     {
      "a": "松岡琉之介",
+     "aEn": "Ryunosuke Matsuoka",
      "b": "片山将宏",
-     "note": "バンタム級"
+     "bEn": "Nobuhiro Katayama",
+     "note": "バンタム級",
+     "noteEn": "Bantamweight"
     }
    ],
    "category": "domestic",
    "dateJst": "2026-12-06",
    "extra": "プロフェッショナル修斗公式戦（SECOND OUT主催）。オープニングファイト2試合を含む全14試合。",
+   "extraEn": "A Professional Shooto show promoted by SECOND OUT: 14 bouts including two opening fights.",
    "kind": "SHOOTO",
    "order": 20261206.15,
    "promo": "shooto",
    "status": "confirmed",
    "timeJst": "15:00",
    "timeNote": "開場 14:30／開始 15:00",
+   "timeNoteEn": "Doors 14:30 / Start 15:00",
    "title": "修斗 山口大会『TORAO41』",
+   "titleEn": "Shooto Yamaguchi “TORAO 41”",
    "venue": "KDDI維新ホール（山口）",
-   "watch": "ツイキャス（PPV）"
+   "venueEn": "KDDI Ishin Hall (Yamaguchi)",
+   "watch": "ツイキャス（PPV）",
+   "watchEn": "TwitCasting (PPV)"
   },
   {
    "id": "2026-12-13-breakingdown-22",
    "bouts": [
     {
+     "a": "YURA",
+     "aEn": "YURA",
+     "b": "細川一颯",
+     "bEn": "Kazusa Hosokawa",
+     "note": "メインイベント・YURAの引退試合（BD14で対戦しYURAが判定勝ち）",
+     "noteEn": "Main event, YURA’s retirement fight (YURA won their BD14 bout by decision)"
+    },
+    {
      "a": "啓之輔",
+     "aEn": "Keinosuke",
      "b": "ヒロ三河",
-     "note": "LEGEND FIGHT 決勝（優勝賞金500万円）"
+     "bEn": "Hiro Mikawa",
+     "note": "LEGEND FIGHT 決勝（優勝賞金500万円）",
+     "noteEn": "LEGEND FIGHT final (¥5 million prize)"
     },
     {
      "a": "KINGレイナ",
+     "aEn": "KING Reina",
      "b": "宮本禮",
-     "note": "元DEEP・RIZINのKINGレイナがBD参戦"
+     "bEn": "Rei Miyamoto",
+     "note": "元DEEP・RIZINのKINGレイナがBD参戦",
+     "noteEn": "Former DEEP and RIZIN fighter KING Reina’s BreakingDown debut"
     }
    ],
    "category": "domestic",
    "dateJst": "2026-12-13",
-   "extra": "BreakingDown初の神戸開催。ほかに山本隆寛 vs ほっそん、山本聖悟 vs 虎之介、AIRA vs 龍志など。韓国BLACK COMBATとの対抗戦も行う。",
+   "extra": "BreakingDown初の神戸開催で、オープニングファイト5試合を含む全39試合。ほかに龍志 vs AIRA、山本隆寛 vs ほっそん、関根シュレック秀樹と舞杞維沙耶の引退試合、韓国BLACK COMBATとの対抗戦5試合など。視聴はBreakingDown公式サイトのPPV。",
+   "extraEn": "BreakingDown’s first show in Kobe, with 39 bouts including five opening fights. Also on the card: Ryuji vs AIRA, Takahiro Yamamoto vs Hosson, retirement fights for Hideki Sekine and Maki Isaya, and five team bouts against Korea’s BLACK COMBAT. PPV on the BreakingDown official site.",
    "kind": "BD",
-   "order": 20261213.1145,
+   "order": 20261213.113,
    "promo": "breakingdown",
    "status": "confirmed",
-   "timeJst": "11:45",
-   "timeNote": "開場 11:00／開始 11:45",
+   "timeJst": "11:30",
+   "timeNote": "開場 11:00／オープニングファイト 11:30／本戦 12:30",
+   "timeNoteEn": "Doors 11:00 / Opening fights 11:30 / Main card 12:30",
    "title": "BreakingDown22",
    "venue": "GLION ARENA KOBE（兵庫・神戸）",
-   "watch": "BreakingDown LIVE"
+   "venueEn": "GLION ARENA KOBE (Kobe, Hyogo)",
+   "watch": "BreakingDown LIVE（公式サイトのPPV）",
+   "watchEn": "BreakingDown LIVE (PPV on the official site)"
   },
   {
    "id": "2026-12-13-deep-tokyo-impact-6",
    "bouts": [
     {
      "a": "中務太陽",
+     "aEn": "Taiyo Nakatsukasa",
      "b": "石坂空志",
-     "note": "バンタム級"
+     "bEn": "Kuushi Ishizaka",
+     "note": "バンタム級",
+     "noteEn": "Bantamweight"
     },
     {
      "a": "中村大介",
+     "aEn": "Daisuke Nakamura",
      "b": "透暉鷹",
-     "note": "フェザー級"
+     "bEn": "Tokitaka",
+     "note": "フェザー級",
+     "noteEn": "Featherweight"
     },
     {
      "a": "杉山空",
+     "aEn": "Sora Sugiyama",
      "b": "豪瑠",
-     "note": "ストロー級"
+     "bEn": "Goru",
+     "note": "ストロー級",
+     "noteEn": "Strawweight"
     }
    ],
    "category": "domestic",
    "dateJst": "2026-12-13",
-   "extra": "同じ日の夜、同じ会場でDEEP 135 IMPACTも開かれる。",
+   "extra": "同じ日の夜、同じ会場でDEEP 135 IMPACTも開かれる。2大会とも関原翔さんの追悼大会として行う。",
+   "extraEn": "DEEP 135 IMPACT takes place at the same venue that evening; both shows are held in memory of Sho Sekihara.",
    "kind": "DEEP",
-   "order": 20261213.12,
+   "order": 20261213.114,
    "promo": "deep",
    "status": "confirmed",
-   "timeJst": "12:00",
-   "timeNote": "開場 11:30／開始 12:00",
+   "timeJst": "11:40",
+   "timeNote": "開場 11:30／開始 11:40（オープニングファイトから）",
+   "timeNoteEn": "Doors 11:30 / Start 11:40 (opening fights)",
    "title": "DEEP TOKYO IMPACT 2026 6th ROUND",
    "venue": "ニューピアホール（東京）",
-   "watch": null
+   "venueEn": "New Pier Hall (Tokyo)",
+   "watch": "ABEMA（無料）、DEEP/DEEP JEWELSメンバーシップ",
+   "watchEn": "ABEMA (free), DEEP/DEEP JEWELS Membership"
   },
   {
    "id": "2026-12-13-deep-135",
    "bouts": [
     {
-     "a": "知名昴海",
-     "b": "新井丈",
-     "note": "DEEPストロー級タイトルマッチ（知名が王者）",
-     "title": true
-    },
-    {
      "a": "大原樹理",
+     "aEn": "Juri Ohara",
      "b": "ケンシロウ",
+     "bEn": "Kenshiro",
      "note": "DEEPライト級タイトルマッチ（大原が王者）",
+     "noteEn": "DEEP lightweight title fight (Ohara is the champion)",
      "title": true
     },
     {
      "a": "万智",
+     "aEn": "Machi",
      "b": "ののか",
+     "bEn": "Nonoka",
      "note": "DEEP JEWELSストロー級タイトルマッチ（万智が王者）",
+     "noteEn": "DEEP JEWELS strawweight title fight (Machi is the champion)",
      "title": true
+    },
+    {
+     "a": "高橋遼伍",
+     "aEn": "Ryogo Takahashi",
+     "b": "杉野亜蓮",
+     "bEn": "Aren Sugino",
+     "note": "フェザー級",
+     "noteEn": "Featherweight"
     }
    ],
    "category": "domestic",
    "dateJst": "2026-12-13",
-   "extra": "同じ日の昼、同じ会場でDEEP TOKYO IMPACT 6th ROUNDも開かれる。",
+   "extra": "知名昴海 vs 新井丈のストロー級タイトルマッチは、知名の練習中の負傷で来年に延期。同じ日の昼、同じ会場でDEEP TOKYO IMPACT 6th ROUNDも開かれ、2大会とも関原翔さんの追悼大会として行う。",
+   "extraEn": "The strawweight title fight Sukai China vs Jo Arai is postponed to next year after China was injured in training. DEEP TOKYO IMPACT 2026 6th ROUND takes place at the same venue earlier that day; both shows are held in memory of Sho Sekihara.",
    "kind": "DEEP",
-   "order": 20261213.173,
+   "order": 20261213.171,
    "promo": "deep",
    "status": "confirmed",
-   "timeJst": "17:30",
-   "timeNote": "開場 17:00／開始 17:30",
+   "timeJst": "17:10",
+   "timeNote": "開場 17:00／オープニングファイト 17:10／本戦 17:30",
+   "timeNoteEn": "Doors 17:00 / Opening fights 17:10 / Main card 17:30",
    "title": "DEEP 135 IMPACT",
    "venue": "ニューピアホール（東京）",
-   "watch": null
+   "venueEn": "New Pier Hall (Tokyo)",
+   "watch": "ABEMA（無料）、DEEP/DEEP JEWELSメンバーシップ",
+   "watchEn": "ABEMA (free), DEEP/DEEP JEWELS Membership"
   },
   {
    "id": "2026-12-20-shooto-osaka",
@@ -649,17 +706,26 @@
      "a": "亮我",
      "b": "高岡宏気",
      "note": "世界フライ級タイトルマッチ・メインイベント（亮我が王者、初防衛戦）",
-     "title": true
+     "title": true,
+     "aEn": "Ryoga Arimoto",
+     "bEn": "Hiroki Takaoka",
+     "noteEn": "World flyweight title fight, main event (Arimoto is the champion; first defense)"
     },
     {
      "a": "ネイン・ディネッシュ",
      "b": "大西佑磨",
-     "note": "フェザー級"
+     "note": "フェザー級",
+     "aEn": "Dinesh Nain",
+     "bEn": "Yuma Onishi",
+     "noteEn": "Featherweight"
     },
     {
      "a": "伊藤琥大郎",
      "b": "蓮池勇太",
-     "note": "フライ級"
+     "note": "フライ級",
+     "aEn": "Kotaro Ito",
+     "bEn": "Yuta Hasuike",
+     "noteEn": "Flyweight"
     }
    ],
    "category": "domestic",
@@ -673,7 +739,11 @@
    "timeNote": "開場 12:30／開始 13:00",
    "title": "PROFESSIONAL SHOOTO 2026 FINAL in OSAKA",
    "venue": "GORILLA HALL OSAKA（大阪）",
-   "watch": "U-NEXT（全試合独占生中継）"
+   "watch": "U-NEXT（全試合独占生中継）",
+   "venueEn": "GORILLA HALL OSAKA (Osaka)",
+   "timeNoteEn": "Doors 12:30 / Start 13:00",
+   "watchEn": "U-NEXT (every bout live, exclusive)",
+   "extraEn": "The last Professional Shooto show of 2026, promoted by Sustain: 18 bouts in all, with 9 Shooto MMA bouts, 4 Stand Up kickboxing bouts and 5 New Generation Matches. Reserved seats are sold out."
   },
   {
    "id": "2026-12-20-pancrase-369",
@@ -682,19 +752,28 @@
      "a": "栁川唯人",
      "b": "オタベク・ラジャボフ",
      "note": "フェザー級王座統一戦（栁川が正規王者、ラジャボフが暫定王者）",
-     "title": true
+     "title": true,
+     "aEn": "Yuito Yanagawa",
+     "bEn": "Otabek Rajabov",
+     "noteEn": "Featherweight title unification (Yanagawa is the champion, Rajabov the interim champion)"
     },
     {
      "a": "神谷大智",
      "b": "ラファエル・バルボーザ",
      "note": "ライト級タイトルマッチ（バルボーザが王者）",
-     "title": true
+     "title": true,
+     "aEn": "Daichi Kamiya",
+     "bEn": "Rafael Barbosa",
+     "noteEn": "Lightweight title fight (Barbosa is the champion)"
     },
     {
      "a": "時田隆成",
      "b": "猿飛流",
      "note": "フライ級タイトルマッチ（時田が王者）",
-     "title": true
+     "title": true,
+     "aEn": "Ryusei Tokita",
+     "bEn": "Sarutobi Ryu",
+     "noteEn": "Flyweight title fight (Tokita is the champion)"
     }
    ],
    "category": "domestic",
@@ -708,7 +787,11 @@
    "timeNote": "開場 13:00／開始 13:30（予定）",
    "title": "PANCRASE 369",
    "venue": "立川ステージガーデン（東京）",
-   "watch": "U-NEXT（国内独占配信）"
+   "watch": "U-NEXT（国内独占配信）",
+   "venueEn": "Tachikawa Stage Garden (Tokyo)",
+   "timeNoteEn": "Doors 13:00 / Start 13:30 (planned)",
+   "watchEn": "U-NEXT (exclusive in Japan)",
+   "extraEn": "PANCRASE’s last show of 2026, with three title fights."
   },
   {
    "id": "2026-12-31-rizin-nye",
@@ -718,60 +801,87 @@
      "b": "ラジャブアリ・シェイドゥラエフ",
      "jp": true,
      "note": "フェザー級タイトルマッチ（シェイドゥラエフが王者）",
-     "title": true
+     "title": true,
+     "aEn": "Kyoma Akimoto",
+     "bEn": "Razhabali Shaydullaev",
+     "noteEn": "Featherweight title fight (Shaydullaev is the champion)"
     },
     {
      "a": "朝倉未来",
      "b": "ルイス・グスタボ",
      "jp": true,
-     "note": "71kg"
+     "note": "71kg",
+     "aEn": "Mikuru Asakura",
+     "bEn": "Luiz Gustavo",
+     "noteEn": "71 kg"
     },
     {
      "a": "鈴木千裕",
      "b": "YA-MAN",
      "bJp": true,
      "jp": true,
-     "note": "66kg"
+     "note": "66kg",
+     "aEn": "Chihiro Suzuki",
+     "bEn": "YA-MAN",
+     "noteEn": "66 kg"
     },
     {
      "a": "大島沙緒里",
      "b": "ナターシャ・クジュティナ",
      "jp": true,
      "note": "女子スーパーアトム級タイトルマッチ",
-     "title": true
+     "title": true,
+     "aEn": "Saori Oshima",
+     "bEn": "Natalia Kuziutina",
+     "noteEn": "Women’s super atomweight title fight"
     },
     {
      "a": "安井飛馬",
      "b": "クレベル・コイケ",
      "jp": true,
-     "note": "66kg・下剋上マッチ"
+     "note": "66kg・下剋上マッチ",
+     "aEn": "Hyuma Yasui",
+     "bEn": "Kleber Koike Erbst",
+     "noteEn": "66 kg · Gekokujo (underdog) match"
     },
     {
      "a": "スダリオ剛",
      "b": "エドポロキング",
      "bJp": true,
      "jp": true,
-     "note": "ヘビー級GP JAPAN 決勝"
+     "note": "ヘビー級GP JAPAN 決勝",
+     "aEn": "Tsuyoshi Sudario",
+     "bEn": "Edokpolo King",
+     "noteEn": "Heavyweight GP Japan final"
     },
     {
      "a": "青木真也",
      "b": "桜庭大世",
      "bJp": true,
      "jp": true,
-     "note": "71kg・青木の引退試合"
+     "note": "71kg・青木の引退試合",
+     "aEn": "Shinya Aoki",
+     "bEn": "Taisei Sakuraba",
+     "noteEn": "71 kg · Aoki’s retirement fight"
     },
     {
      "a": "金子蒼空",
      "b": "松尾クリスチャンアキラ",
      "bJp": true,
      "jp": true,
-     "note": "RIZIN甲子園 2026 決勝（61kg・5分2R）"
+     "note": "RIZIN甲子園 2026 決勝（61kg・5分2R）",
+     "aEn": "Sora Kaneko",
+     "bEn": "Christian Akira Matsuo",
+     "noteEn": "RIZIN Koshien 2026 final (61 kg, 2 × 5 min)"
     },
     {
      "a": "ヤマザト・エンゾ・マサミ",
      "b": "ホセ・トーレス",
      "jp": true,
-     "note": "57kg・下剋上マッチ"
+     "note": "57kg・下剋上マッチ",
+     "aEn": "Enzo Masami Yamazato",
+     "bEn": "Jose Torres",
+     "noteEn": "57 kg · Gekokujo (underdog) match"
     }
    ],
    "category": "rizin",
@@ -784,7 +894,11 @@
    "timeNote": "開場 11:00／開始 13:00（予定）",
    "title": "超RIZIN.6 師走の尾張名古屋下剋上祭り",
    "venue": "バンテリンドーム ナゴヤ（愛知）",
-   "watch": null
+   "watch": null,
+   "titleEn": "Super RIZIN.6: NYE in Nagoya",
+   "venueEn": "Vantelin Dome Nagoya (Aichi)",
+   "timeNoteEn": "Doors 11:00 / Start 13:00 (planned)",
+   "extraEn": "Also on the 17-bout card, including the three opening “Noroshi” bouts: the RIZIN bantamweight title fight Danny Sabatello vs Yrysbek Tilenov, Yutaro Muramoto vs Erson Yamamoto, Hinotori vs Tatsuki Shinotsuka, Hiroya vs Joe Hiramoto and Daichi Tomizawa vs Donmai Kawabata. The flyweight title fight Laramie vs Yuki Ito is off after Laramie’s injury; RIZIN aims to hold it around March. Streaming not announced yet."
   },
   {
    "id": "2027-01-11-prime-video-boxing-17",
@@ -794,7 +908,10 @@
      "b": "アントニオ・バルガス",
      "fighterId": "nasukawa",
      "jp": true,
-     "note": "バンタム級・10回戦（ノンタイトル）"
+     "note": "バンタム級・10回戦（ノンタイトル）",
+     "aEn": "Tenshin Nasukawa",
+     "bEn": "Antonio Vargas",
+     "noteEn": "Bantamweight · 10 rounds (non-title)"
     }
    ],
    "category": "notable",
@@ -807,7 +924,41 @@
    "timeNote": "開始時刻は未発表",
    "title": "Prime Video Boxing 17",
    "venue": "トヨタアリーナ東京（東京）",
-   "watch": "Prime Video（配信予定）"
+   "watch": "Prime Video（配信予定）",
+   "venueEn": "Toyota Arena Tokyo (Tokyo)",
+   "timeNoteEn": "Start time not announced",
+   "watchEn": "Prime Video (planned)",
+   "extraEn": "Nasukawa’s first fight since his decision loss to Takuma Inoue. Vargas is a former WBA world bantamweight champion."
+  },
+  {
+   "id": "2027-01-16-one-samurai-7",
+   "bouts": [
+    {
+     "a": "若松佑弥",
+     "aEn": "Yuya Wakamatsu",
+     "b": "アバズベク・ホルミルザエフ",
+     "bEn": "Avazbek Kholmirzaev",
+     "fighterId": "wakamatsu",
+     "jp": true,
+     "note": "フライ級MMA世界タイトルマッチ・メインイベント（ホルミルザエフが王者、再戦）",
+     "noteEn": "Flyweight MMA world title fight, main event (Kholmirzaev is the champion; rematch)",
+     "title": true
+    }
+   ],
+   "category": "notable",
+   "dateJst": "2027-01-16",
+   "extra": "4月のONE SAMURAI 1でホルミルザエフが若松をKOして王座を奪った試合の再戦。ほかにキックボクシングのHyu vs コントラニー・ソー・ソンマイ。配信は未発表。",
+   "extraEn": "A rematch of ONE SAMURAI 1 in April, where Kholmirzaev knocked out Wakamatsu to take the belt. Also on the card: Hyu vs Kongthoranee Sor Sommai in kickboxing. Streaming not announced yet.",
+   "kind": "ONE",
+   "order": 20270116.173,
+   "status": "confirmed",
+   "timeJst": "17:30",
+   "timeNote": "開場 16:00／開始 17:30",
+   "timeNoteEn": "Doors 16:00 / Start 17:30",
+   "title": "ONE SAMURAI 7",
+   "venue": "大田区総合体育館（東京）",
+   "venueEn": "Ota City General Gymnasium (Tokyo)",
+   "watch": null
   },
   {
    "id": "2027-01-16-ufc-dallas",
@@ -819,7 +970,8 @@
      "bEn": "John Garza",
      "fighterId": "kazama",
      "jp": true,
-     "note": "バンタム級"
+     "note": "バンタム級",
+     "noteEn": "Bantamweight"
     }
    ],
    "category": "abroad",
@@ -833,7 +985,11 @@
    "timeNote": "1/17(日) 7:00〜プレリム、10:00〜メインカード（予定）",
    "title": "UFC Fight Night ダラス",
    "venue": "アメリカン・エアラインズ・センター（アメリカ・ダラス）",
-   "watch": "U-NEXT"
+   "watch": "U-NEXT",
+   "titleEn": "UFC Fight Night Dallas",
+   "venueEn": "American Airlines Center (Dallas, USA)",
+   "timeNoteEn": "Sun, Jan 17 · Prelims 7:00, main card 10:00 (planned)",
+   "extraEn": "Local date: Saturday, January 16. Main event: Yair Rodríguez vs Steve Garcia. Not announced yet whether Kazama fights on the prelims or the main card."
   },
   {
    "id": "2027-01-22-lemino-shooto-11",
@@ -849,7 +1005,12 @@
    "timeNote": "開始時刻は未発表",
    "title": "Lemino修斗.11",
    "venue": "後楽園ホール（東京）",
-   "watch": "Lemino（配信予定）"
+   "watch": "Lemino（配信予定）",
+   "titleEn": "Lemino Shooto.11",
+   "venueEn": "Korakuen Hall (Tokyo)",
+   "timeNoteEn": "Start time not announced",
+   "watchEn": "Lemino (planned)",
+   "extraEn": "A Professional Shooto show at Korakuen Hall. Fight card not announced yet."
   },
   {
    "id": "2027-01-24-pancrase-370",
@@ -865,7 +1026,11 @@
    "timeNote": "開始時刻は未発表",
    "title": "PANCRASE 370",
    "venue": "ニューピアホール（東京）",
-   "watch": "U-NEXT（配信予定）"
+   "watch": "U-NEXT（配信予定）",
+   "venueEn": "New Pier Hall (Tokyo)",
+   "timeNoteEn": "Start time not announced",
+   "watchEn": "U-NEXT (planned)",
+   "extraEn": "PANCRASE’s first show of 2027 and its first January event in 11 years. Fight card not announced yet."
   },
   {
    "id": "2027-01-30-ufc-336",
@@ -878,7 +1043,8 @@
      "bEn": "Joshua Van",
      "fighterId": "kape",
      "note": "フライ級タイトルマッチ・メインイベント（ヴァンが王者）",
-     "title": true
+     "title": true,
+     "noteEn": "Flyweight title fight, main event (Van is the champion)"
     }
    ],
    "category": "abroad",
@@ -892,7 +1058,10 @@
    "timeNote": "1/31(日) 7:00〜アーリープレリム、9:00〜プレリム、11:00〜メインカード",
    "title": "UFC 336",
    "venue": "スコシアバンク・アリーナ（カナダ・トロント）",
-   "watch": "U-NEXT"
+   "watch": "U-NEXT",
+   "venueEn": "Scotiabank Arena (Toronto, Canada)",
+   "timeNoteEn": "Sun, Jan 31 · Early prelims 7:00, prelims 9:00, main card 11:00",
+   "extraEn": "Local date: Saturday, January 30. Co-main event: the interim welterweight title fight Prates vs Morales."
   },
   {
    "id": "2027-02-06-fnc-37",
@@ -904,7 +1073,8 @@
      "b": "ハテフ・モエイル",
      "bEn": "Hatef Moeil",
      "fighterId": "cro-cop",
-     "note": "ヘビー級・メインイベント"
+     "note": "ヘビー級・メインイベント",
+     "noteEn": "Heavyweight, main event"
     }
    ],
    "category": "abroad",
@@ -918,7 +1088,11 @@
    "timeNote": "開始時刻は未発表（現地2/6の開催）",
    "title": "FNC 37 ミュンヘン",
    "venue": "SAPガーデン（ドイツ・ミュンヘン）",
-   "watch": null
+   "watch": null,
+   "titleEn": "FNC 37 Munich",
+   "venueEn": "SAP Garden (Munich, Germany)",
+   "timeNoteEn": "Start time not announced (Feb 6 local time)",
+   "extraEn": "FNC (Fight Nation Championship) is a Croatian promotion. Moeil is a former FNC heavyweight champion (17-5). Streaming in Japan not announced yet."
   },
   {
    "id": "2027-rtu-s5-finals",
@@ -929,7 +1103,9 @@
      "b": "ジニウシユエ",
      "fighterId": "suzuki-takaya",
      "jp": true,
-     "note": "フライ級決勝。勝てばUFCと契約"
+     "note": "フライ級決勝。勝てばUFCと契約",
+     "bEn": "Jiniushiyue",
+     "noteEn": "Flyweight final. The winner gets a UFC contract"
     },
     {
      "a": "タジマ・リョウ",
@@ -937,7 +1113,9 @@
      "b": "ラビンドラ・ダント",
      "fighterId": "tajima-ryo",
      "jp": true,
-     "note": "バンタム級決勝。勝てばUFCと契約"
+     "note": "バンタム級決勝。勝てばUFCと契約",
+     "bEn": "Rabindra Dhant",
+     "noteEn": "Bantamweight final. The winner gets a UFC contract"
     }
    ],
    "category": "abroad",
@@ -950,7 +1128,11 @@
    "timeNote": "開始時刻は未発表（UFC Fight Night シドニーのプレリムで実施）",
    "title": "ROAD TO UFC シーズン5 決勝",
    "venue": "Afterpay Arena（オーストラリア・シドニー）",
-   "watch": "U-NEXT"
+   "watch": "U-NEXT",
+   "titleEn": "ROAD TO UFC Season 5 Finals",
+   "venueEn": "Afterpay Arena (Sydney, Australia)",
+   "timeNoteEn": "Start time not announced (on the prelims of UFC Fight Night Sydney)",
+   "extraEn": "The four finals take place on the prelims of UFC Fight Night Sydney (main event: Salkilld vs Saint-Denis). Local date: Sunday, February 7."
   }
  ],
  "fighters": [
@@ -962,7 +1144,9 @@
    "name": "平良達郎",
    "note": "2026年5月にUFCフライ級王座へ挑戦し、王者ジョシュア・ヴァンに5R TKO負け。",
    "order": 1,
-   "promo": "UFC"
+   "promo": "UFC",
+   "noteEn": "Challenged for the UFC flyweight title in May 2026 and lost to champion Joshua Van by TKO in the 5th round.",
+   "divisionEn": "Flyweight"
   },
   {
    "id": "horiguchi",
@@ -972,7 +1156,9 @@
    "name": "堀口恭司",
    "note": "6月にマネル・ケイプにTKO負け。11月21日（現地）のカタール大会でアスー・アルマバエフに判定3-0で勝ち、UFC通算10勝目。試合後「ケイプかヴァン、勝った方に挑戦」と王座挑戦を希望。",
    "order": 2,
-   "promo": "UFC"
+   "promo": "UFC",
+   "noteEn": "Lost to Manel Kape by TKO in June. Beat Asu Almabayev by unanimous decision in Qatar on November 21 (local date) for his 10th UFC win, then asked for a title shot against “Kape or Van, whoever wins.”",
+   "divisionEn": "Flyweight"
   },
   {
    "id": "asakura",
@@ -982,7 +1168,9 @@
    "name": "朝倉海",
    "note": "バンタム級でUFC2連勝中。8月の上海大会でアオリ・チロンに2R TKO勝ち。",
    "order": 3,
-   "promo": "UFC"
+   "promo": "UFC",
+   "noteEn": "On a two-fight UFC win streak at bantamweight. Stopped Aoriqileng by TKO in the 2nd round in Shanghai in August.",
+   "divisionEn": "Bantamweight"
   },
   {
    "id": "tsuruya",
@@ -992,7 +1180,9 @@
    "name": "鶴屋怜",
    "note": "ROAD TO UFC シーズン2のフライ級優勝者。8月の上海大会でケビン・ボルハスに1R一本勝ち。",
    "order": 4,
-   "promo": "UFC"
+   "promo": "UFC",
+   "noteEn": "Flyweight winner of ROAD TO UFC Season 2. Submitted Kevin Borjas in the 1st round in Shanghai in August.",
+   "divisionEn": "Flyweight"
   },
   {
    "id": "nakamura-rinya",
@@ -1002,7 +1192,9 @@
    "name": "中村倫也",
    "note": "9月、約1年ぶりの復帰戦でブレイディ・ヒースタンドに2R一本負け。",
    "order": 5,
-   "promo": "UFC"
+   "promo": "UFC",
+   "noteEn": "Back after about a year out in September, he was submitted by Brady Hiestand in the 2nd round.",
+   "divisionEn": "Bantamweight"
   },
   {
    "id": "nakamura-keiichiro",
@@ -1012,7 +1204,9 @@
    "name": "中村京一郎",
    "note": "ROAD TO UFC シーズン4のフェザー級優勝者。11月7日（現地）のラスベガス大会でオリー・シュミッドに判定0-3で敗れた。次戦は未定。",
    "order": 6,
-   "promo": "UFC"
+   "promo": "UFC",
+   "noteEn": "Featherweight winner of ROAD TO UFC Season 4. Lost to Ollie Schmid by unanimous decision in Las Vegas on November 7 (local date). Next fight not set.",
+   "divisionEn": "Featherweight"
   },
   {
    "id": "mizuki",
@@ -1022,7 +1216,9 @@
    "name": "ミズキ",
    "note": "UFC女子ストロー級15位。2025年10月にジャクリーン・アモリムに判定勝ち。",
    "order": 7,
-   "promo": "UFC"
+   "promo": "UFC",
+   "noteEn": "No. 15 in the UFC women’s strawweight rankings. Beat Jaqueline Amorim by decision in October 2025.",
+   "divisionEn": "Women’s Strawweight"
   },
   {
    "id": "suzuki-takaya",
@@ -1033,7 +1229,9 @@
    "nameV": "スズキ　タカヤ",
    "note": "21歳。シーズン5の準決勝を3R TKOで勝ち上がった。決勝は2027年2月7日のシドニー大会でジニウシユエと対戦。",
    "order": 8,
-   "promo": "ROAD TO UFC"
+   "promo": "ROAD TO UFC",
+   "noteEn": "21 years old. Won his Season 5 semifinal by TKO in the 3rd round. Faces Jiniushiyue in the final in Sydney on February 7, 2027.",
+   "divisionEn": "Flyweight"
   },
   {
    "id": "tajima-ryo",
@@ -1044,7 +1242,9 @@
    "nameV": "タジマ　リョウ",
    "note": "シーズン5の準決勝を判定3-0で勝ち上がった。決勝は2027年2月7日のシドニー大会でラビンドラ・ダントと対戦。",
    "order": 9,
-   "promo": "ROAD TO UFC"
+   "promo": "ROAD TO UFC",
+   "noteEn": "Won his Season 5 semifinal by unanimous decision. Faces Rabindra Dhant in the final in Sydney on February 7, 2027.",
+   "divisionEn": "Bantamweight"
   },
   {
    "id": "nasukawa",
@@ -1054,7 +1254,10 @@
    "name": "那須川天心",
    "note": "9月27日、WBC王者・井上拓真との再戦に判定負け。再起戦は2027年1月11日、トヨタアリーナ東京で元WBA王者アントニオ・バルガスとのノンタイトル10回戦に決まった。",
    "order": 10,
-   "promo": "ボクシング"
+   "promo": "ボクシング",
+   "noteEn": "Lost his September 27 rematch with WBC champion Takuma Inoue on points. His comeback is a 10-round non-title fight with former WBA champion Antonio Vargas at Toyota Arena Tokyo on January 11, 2027.",
+   "divisionEn": "Bantamweight",
+   "promoEn": "Boxing"
   },
   {
    "id": "prochazka",
@@ -1065,7 +1268,9 @@
    "note": "RIZINの初代ライトヘビー級王者で、UFCでも同級王者になった。2026年は4月のUFC 327でカルロス・ウルバーグに1R KO負け、11月21日（現地）のカタール大会では無敗のナバホ・スターリングに2R KO負けで連敗。",
    "order": 11,
    "origin": "rizin",
-   "promo": "UFC"
+   "promo": "UFC",
+   "noteEn": "RIZIN’s first light heavyweight champion, and later UFC light heavyweight champion too. Lost twice in a row in 2026: knocked out by Carlos Ulberg in the 1st round at UFC 327 in April, and by unbeaten Navajo Stirling in the 2nd round in Qatar on November 21 (local date).",
+   "divisionEn": "Light Heavyweight"
   },
   {
    "id": "kape",
@@ -1076,7 +1281,9 @@
    "note": "2019年の大晦日に朝倉海を破りRIZINバンタム級王者に。UFCでは4連続KO勝ちで、6月に堀口恭司も下した。2027年1月30日のUFC 336で王者ジョシュア・ヴァンに挑戦する。",
    "order": 12,
    "origin": "rizin",
-   "promo": "UFC"
+   "promo": "UFC",
+   "noteEn": "Beat Kai Asakura on New Year’s Eve 2019 to become RIZIN bantamweight champion. Has four straight KO wins in the UFC, including over Kyoji Horiguchi in June. Challenges champion Joshua Van at UFC 336 on January 30, 2027.",
+   "divisionEn": "Flyweight"
   },
   {
    "id": "goto-joji",
@@ -1086,7 +1293,10 @@
    "name": "後藤丈治",
    "note": "RIZINから参戦した11月14日（現地）のPFLドバイ大会で、元ベラトール王者セルジオ・ペティスに判定3-0で勝利。次戦は未定。",
    "order": 13,
-   "promo": "RIZIN・PFL"
+   "promo": "RIZIN・PFL",
+   "noteEn": "Came over from RIZIN and beat former Bellator champion Sergio Pettis by unanimous decision at PFL Dubai on November 14 (local date). Next fight not set.",
+   "divisionEn": "Bantamweight",
+   "promoEn": "RIZIN · PFL"
   },
   {
    "id": "musayev",
@@ -1097,7 +1307,9 @@
    "note": "2019年のRIZINライト級GPで優勝。UFCでは2026年に2連勝（3月にイグナシオ・バハモンデスに判定勝ち、8月にルドヴィト・クラインに2R TKO勝ち）。次戦は未定。",
    "order": 14,
    "origin": "rizin",
-   "promo": "UFC"
+   "promo": "UFC",
+   "noteEn": "Won the 2019 RIZIN lightweight Grand Prix. Two UFC wins in 2026: a decision over Ignacio Bahamondes in March and a 2nd-round TKO of Ľudovít Klein in August. Next fight not set.",
+   "divisionEn": "Lightweight"
   },
   {
    "id": "kazama",
@@ -1107,7 +1319,9 @@
    "name": "風間敏臣",
    "note": "2025年8月のラスベガス大会でイライジャ・スミスに1R KO負け。2027年1月16日（現地）のUFCダラス大会でジョン・ガーザと対戦する。",
    "order": 15,
-   "promo": "UFC"
+   "promo": "UFC",
+   "noteEn": "Knocked out by Elijah Smith in the 1st round in Las Vegas in August 2025. Faces John Garza at UFC Dallas on January 16, 2027 (local date).",
+   "divisionEn": "Bantamweight"
   },
   {
    "id": "inoue-naoki",
@@ -1117,7 +1331,10 @@
    "name": "井上直樹",
    "note": "元RIZINバンタム級王者。RIZINから参戦した5月のPFLブリュッセル大会で、2025年のPFL世界トーナメント王者マルシルリー・アウベスに判定2-1で勝った。次戦は未定。",
    "order": 16,
-   "promo": "RIZIN・PFL"
+   "promo": "RIZIN・PFL",
+   "noteEn": "Former RIZIN bantamweight champion. Came over from RIZIN and beat 2025 PFL World Tournament winner Marcirley Alves by split decision at PFL Brussels in May. Next fight not set.",
+   "divisionEn": "Bantamweight",
+   "promoEn": "RIZIN · PFL"
   },
   {
    "id": "watanabe-kana",
@@ -1127,7 +1344,9 @@
    "name": "渡辺華奈",
    "note": "PFLでは5勝5敗。4月のシカゴ大会でパウリナ・ヴィシニェフスカに2R TKO負け。次戦は未定。",
    "order": 17,
-   "promo": "PFL"
+   "promo": "PFL",
+   "noteEn": "5-5 in the PFL. Lost to Paulina Wiśniewska by TKO in the 2nd round in Chicago in April. Next fight not set.",
+   "divisionEn": "Women’s Flyweight"
   },
   {
    "id": "sasuke",
@@ -1137,15 +1356,19 @@
    "name": "SASUKE",
    "note": "第11代修斗世界フェザー級王者。PFLと複数年の独占契約を結び、5月のブリュッセル大会でデビューしたが、アサエル・アジュージに2R KO負け。次戦は未定。",
    "order": 18,
-   "promo": "PFL"
+   "promo": "PFL",
+   "noteEn": "The 11th Shooto world featherweight champion. Signed a multi-fight exclusive deal with the PFL and debuted in Brussels in May, but was knocked out by Asaël Adjoudj in the 2nd round. Next fight not set.",
+   "divisionEn": "Featherweight"
   },
   {
    "id": "wakamatsu",
    "division": "フライ級",
+   "divisionEn": "Flyweight",
    "en": "Yuya Wakamatsu",
    "group": "notable",
    "name": "若松佑弥",
-   "note": "2025年にONEフライ級MMA王者になったが、2026年4月のONE SAMURAI 1でアバズベク・ホルミルザエフに2R KO負けし王座を失った。9月のONE SAMURAI 3でウィリー・ファン・ローエンにTKO勝ち。次戦は未定。",
+   "note": "2025年にONEフライ級MMA王者になったが、2026年4月のONE SAMURAI 1でアバズベク・ホルミルザエフに2R KO負けし王座を失った。9月のONE SAMURAI 3でウィリー・ファン・ローエンにTKO勝ち。2027年1月16日のONE SAMURAI 7でホルミルザエフとの王座再戦が決まった。",
+   "noteEn": "Became ONE flyweight MMA champion in 2025, then lost the belt to Avazbek Kholmirzaev by KO in the 2nd round at ONE SAMURAI 1 in April 2026. Beat Willie van Rooyen by TKO at ONE SAMURAI 3 in September. Gets a title rematch with Kholmirzaev at ONE SAMURAI 7 on January 16, 2027.",
    "order": 19,
    "promo": "ONE"
   },
@@ -1157,7 +1380,9 @@
    "name": "澤田千優",
    "note": "元修斗アトム級王者。2026年は1月にナタリー・サルセドに判定勝ち、4月のONE SAMURAI 1で三浦彩佳に1R一本勝ち。12月2日のONE SAMURAI 6でONEアトム級MMA王座決定戦に臨む予定だったが、相手ニコラカコスの負傷欠場で試合は中止。ONEは後日の再設定を予定。",
    "order": 20,
-   "promo": "ONE"
+   "promo": "ONE",
+   "noteEn": "Former Shooto atomweight champion. In 2026 she beat Natalie Salcedo by decision in January and submitted Ayaka Miura in the 1st round at ONE SAMURAI 1 in April. Her ONE atomweight MMA title fight at ONE SAMURAI 6 on December 2 was called off when opponent Nikolakakos withdrew injured; ONE plans to reschedule it.",
+   "divisionEn": "Women’s Atomweight"
   },
   {
    "id": "yamakita",
@@ -1167,7 +1392,9 @@
    "name": "山北渓人",
    "note": "5連勝でONEストロー級MMA王座に挑戦したが、11月18日のONE SAMURAI 5で王者ジョシュア・パシオに4R一本負け。次戦は未定。",
    "order": 21,
-   "promo": "ONE"
+   "promo": "ONE",
+   "noteEn": "Earned a ONE strawweight MMA title shot with five straight wins, but was submitted by champion Joshua Pacio in the 4th round at ONE SAMURAI 5 on November 18. Next fight not set.",
+   "divisionEn": "Strawweight"
   },
   {
    "id": "minowa",
@@ -1177,7 +1404,9 @@
    "name": "箕輪ひろば",
    "note": "元修斗ストロー級王者。9月のONE SAMURAI 3で宮澤雄大に判定勝ち。12月2日のONE SAMURAI 6ではファビオ・ヘンリケに3R一本勝ち。次戦は未定。",
    "order": 22,
-   "promo": "ONE"
+   "promo": "ONE",
+   "noteEn": "Former Shooto strawweight champion. Beat Yudai Miyazawa by decision at ONE SAMURAI 3 in September, then submitted Fabio Henrique in the 3rd round at ONE SAMURAI 6 on December 2. Next fight not set.",
+   "divisionEn": "Strawweight"
   },
   {
    "id": "wada",
@@ -1187,7 +1416,9 @@
    "name": "和田竜光",
    "note": "元DEEPフライ級王者。4月のONE SAMURAI 1で伊藤盛一郎に判定2-1で勝ったが、11月18日のONE SAMURAI 5では元王者ジャレッド・ブルックスに判定1-2で敗れた。次戦は未定。",
    "order": 23,
-   "promo": "ONE"
+   "promo": "ONE",
+   "noteEn": "Former DEEP flyweight champion. Beat Seiichiro Ito by split decision at ONE SAMURAI 1 in April, but lost to former champion Jarred Brooks by split decision at ONE SAMURAI 5 on November 18. Next fight not set.",
+   "divisionEn": "Strawweight"
   },
   {
    "id": "hirata",
@@ -1197,7 +1428,9 @@
    "name": "平田樹",
    "note": "10月のONE SAMURAI 4でジヒン・ラズワンに判定3-0で勝った。次戦は未定。",
    "order": 24,
-   "promo": "ONE"
+   "promo": "ONE",
+   "noteEn": "Beat Jihin Radzuan by unanimous decision at ONE SAMURAI 4 in October. Next fight not set.",
+   "divisionEn": "Women’s Atomweight"
   },
   {
    "id": "miura",
@@ -1207,7 +1440,9 @@
    "name": "三浦彩佳",
    "note": "元ONE女子ストロー級MMA世界王座挑戦者。2026年は4月のONE SAMURAI 1で澤田千優に1R一本負け、7月にヴィクトリア・ソウザに判定負け。次戦は未定。",
    "order": 25,
-   "promo": "ONE"
+   "promo": "ONE",
+   "noteEn": "Former ONE women’s strawweight MMA world title challenger. In 2026 she was submitted by Chihiro Sawada in the 1st round at ONE SAMURAI 1 in April, then lost to Victoria Souza by decision in July. Next fight not set.",
+   "divisionEn": "Women’s Atomweight"
   },
   {
    "id": "orii",
@@ -1217,7 +1452,9 @@
    "name": "折居大河",
    "note": "日本とガーナにルーツを持つ無敗のバンタム級。6月にジュリアン・マヨルガを1R TKOで下してONEと契約。12月2日のONE SAMURAI 6で平山諒に2R TKO勝ち。次戦は未定。",
    "order": 26,
-   "promo": "ONE"
+   "promo": "ONE",
+   "noteEn": "Unbeaten bantamweight with Japanese and Ghanaian roots. Signed with ONE after stopping Julian Mayorga in the 1st round in June. Beat Ryo Hirayama by TKO in the 2nd round at ONE SAMURAI 6 on December 2. Next fight not set.",
+   "divisionEn": "Bantamweight"
   },
   {
    "id": "cro-cop",
@@ -1228,7 +1465,9 @@
    "note": "2016年のRIZIN無差別級GPで優勝。2019年2月のベラトールでロイ・ネルソンに判定勝ちしたあと、脳卒中もあり引退していた。2027年2月6日（現地）のFNC 37で約8年ぶりにMMAへ復帰する。",
    "order": 27,
    "origin": "rizin",
-   "promo": "FNC"
+   "promo": "FNC",
+   "noteEn": "Won the 2016 RIZIN openweight Grand Prix. Retired after beating Roy Nelson by decision at Bellator in February 2019, partly because of a stroke. Returns to MMA after about eight years at FNC 37 on February 6, 2027 (local date).",
+   "divisionEn": "Heavyweight"
   }
  ],
  "results": [
@@ -1240,7 +1479,10 @@
    "method": "TKO 2R 1:25",
    "opponent": "平山諒",
    "order": 20261202.2,
-   "outcome": "W"
+   "outcome": "W",
+   "fighterEn": "Taiga Orii",
+   "opponentEn": "Ryo Hirayama",
+   "methodEn": "TKO R2 1:25"
   },
   {
    "id": "2026-12-02-minowa",
@@ -1250,7 +1492,10 @@
    "method": "一本 3R 4:13",
    "opponent": "ファビオ・ヘンリケ",
    "order": 20261202.1,
-   "outcome": "W"
+   "outcome": "W",
+   "fighterEn": "Hiroba Minowa",
+   "opponentEn": "Fabio Henrique",
+   "methodEn": "Submission R3 4:13"
   },
   {
    "id": "2026-11-21-prochazka",
@@ -1261,7 +1506,12 @@
    "method": "KO 2R",
    "opponent": "ナバホ・スターリング",
    "order": 20261121.2,
-   "outcome": "L"
+   "outcome": "L",
+   "fighterEn": "Jiří Procházka",
+   "opponentEn": "Navajo Stirling",
+   "methodEn": "KO R2",
+   "eventEn": "UFC Fight Night (Qatar)",
+   "dateNoteEn": "Local date"
   },
   {
    "id": "2026-11-21-horiguchi",
@@ -1272,7 +1522,12 @@
    "method": "判定 3-0",
    "opponent": "アスー・アルマバエフ",
    "order": 20261121.1,
-   "outcome": "W"
+   "outcome": "W",
+   "fighterEn": "Kyoji Horiguchi",
+   "opponentEn": "Asu Almabayev",
+   "methodEn": "Unanimous decision",
+   "eventEn": "UFC Fight Night (Qatar)",
+   "dateNoteEn": "Local date"
   },
   {
    "id": "2026-11-18-yamakita",
@@ -1282,7 +1537,10 @@
    "method": "一本 4R 4:17",
    "opponent": "ジョシュア・パシオ",
    "order": 20261118.2,
-   "outcome": "L"
+   "outcome": "L",
+   "fighterEn": "Keito Yamakita",
+   "opponentEn": "Joshua Pacio",
+   "methodEn": "Submission R4 4:17"
   },
   {
    "id": "2026-11-18-wada",
@@ -1292,7 +1550,10 @@
    "method": "判定 1-2",
    "opponent": "ジャレッド・ブルックス",
    "order": 20261118.1,
-   "outcome": "L"
+   "outcome": "L",
+   "fighterEn": "Tatsumitsu Wada",
+   "opponentEn": "Jarred Brooks",
+   "methodEn": "Split decision"
   },
   {
    "id": "2026-11-14-goto-joji",
@@ -1303,7 +1564,12 @@
    "method": "判定 3-0",
    "opponent": "セルジオ・ペティス",
    "order": 20261114,
-   "outcome": "W"
+   "outcome": "W",
+   "fighterEn": "Joji Goto",
+   "opponentEn": "Sergio Pettis",
+   "methodEn": "Unanimous decision",
+   "eventEn": "PFL Dubai",
+   "dateNoteEn": "Local date"
   },
   {
    "id": "2026-11-07-nakamura-keiichiro",
@@ -1314,7 +1580,12 @@
    "method": "判定 0-3",
    "opponent": "オリー・シュミッド",
    "order": 20261107,
-   "outcome": "L"
+   "outcome": "L",
+   "fighterEn": "Keiichiro Nakamura",
+   "opponentEn": "Ollie Schmid",
+   "methodEn": "Unanimous decision",
+   "eventEn": "UFC Fight Night (Las Vegas)",
+   "dateNoteEn": "Local date"
   },
   {
    "id": "2026-10-17-hirata",
@@ -1324,7 +1595,10 @@
    "method": "判定 3-0",
    "opponent": "ジヒン・ラズワン",
    "order": 20261017,
-   "outcome": "W"
+   "outcome": "W",
+   "fighterEn": "Itsuki Hirata",
+   "opponentEn": "Jihin Radzuan",
+   "methodEn": "Unanimous decision"
   },
   {
    "id": "2026-09-27-nasukawa",
@@ -1334,7 +1608,11 @@
    "method": "判定",
    "opponent": "井上拓真",
    "order": 20260927,
-   "outcome": "L"
+   "outcome": "L",
+   "fighterEn": "Tenshin Nasukawa",
+   "opponentEn": "Takuma Inoue",
+   "methodEn": "Decision",
+   "eventEn": "WBC world bantamweight title fight"
   },
   {
    "id": "2026-09-26-nakamura-rinya",
@@ -1345,7 +1623,12 @@
    "method": "一本 2R 4:07",
    "opponent": "ブレイディ・ヒースタンド",
    "order": 20260926,
-   "outcome": "L"
+   "outcome": "L",
+   "fighterEn": "Rinya Nakamura",
+   "opponentEn": "Brady Hiestand",
+   "methodEn": "Submission R2 4:07",
+   "eventEn": "UFC Fight Night (Las Vegas)",
+   "dateNoteEn": "Local date"
   },
   {
    "id": "2026-08-29-tsuruya",
@@ -1355,7 +1638,11 @@
    "method": "一本 1R 4:14",
    "opponent": "ケビン・ボルハス",
    "order": 20260829.1,
-   "outcome": "W"
+   "outcome": "W",
+   "fighterEn": "Rei Tsuruya",
+   "opponentEn": "Kevin Borjas",
+   "methodEn": "Submission R1 4:14",
+   "eventEn": "UFC Fight Night (Shanghai)"
   },
   {
    "id": "2026-08-29-asakura",
@@ -1365,7 +1652,11 @@
    "method": "TKO 2R",
    "opponent": "アオリ・チロン",
    "order": 20260829,
-   "outcome": "W"
+   "outcome": "W",
+   "fighterEn": "Kai Asakura",
+   "opponentEn": "Aoriqileng",
+   "methodEn": "TKO R2",
+   "eventEn": "UFC Fight Night (Shanghai)"
   },
   {
    "id": "2026-08-28-suzuki-takaya",
@@ -1375,7 +1666,11 @@
    "method": "TKO 3R 0:15",
    "opponent": "ジョセフ・ラルシネス",
    "order": 20260828.2,
-   "outcome": "W"
+   "outcome": "W",
+   "fighterEn": "Takaya Suzuki",
+   "opponentEn": "Joseph Larcinese",
+   "methodEn": "TKO R3 0:15",
+   "eventEn": "ROAD TO UFC Season 5 semifinal"
   },
   {
    "id": "2026-08-28-tajima-ryo",
@@ -1385,7 +1680,11 @@
    "method": "判定 3-0",
    "opponent": "チュンレン・コレン",
    "order": 20260828.1,
-   "outcome": "W"
+   "outcome": "W",
+   "fighterEn": "Ryo Tajima",
+   "opponentEn": "Chungreng Koren",
+   "methodEn": "Unanimous decision",
+   "eventEn": "ROAD TO UFC Season 5 semifinal"
   }
  ],
  "videos": [],
@@ -1393,165 +1692,205 @@
   "sources": [
    {
     "label": "後藤丈治がペティスに判定勝ち（ゴング格闘技）",
+    "labelEn": "Joji Goto beats Pettis by decision (Gong Kakutogi)",
     "url": "https://gonkaku.jp/articles/25432"
    },
    {
     "label": "PFLとMVPの統合、2027年からMVP MMAに（ESPN）",
+    "labelEn": "PFL and MVP merge as MVP MMA from 2027 (ESPN)",
     "url": "https://www.espn.com/mma/story/_/id/49497896/pfl-mvp-mma-merger-jake-paul-nakisa-bidarian"
    },
    {
     "label": "トフィック・ムサエフの戦績（Ultimate Fighting Calendar）",
+    "labelEn": "Tofiq Musayev’s record (Ultimate Fighting Calendar)",
     "url": "https://www.ufcalendar.com/fighters/tofiq-musayev"
    },
    {
     "label": "RIZIN NYE in Nagoya（RIZIN.TV）",
+    "labelEn": "RIZIN NYE in Nagoya (RIZIN.TV)",
     "url": "https://watch.rizin.tv/products/rizin-nye-in-nagoya"
    },
    {
     "label": "UFC 大会一覧（UFC.com）",
+    "labelEn": "UFC events (UFC.com)",
     "url": "https://www.ufc.com/events"
    },
    {
     "label": "中村京一郎 選手ページ（UFC.com）",
+    "labelEn": "Keiichiro Nakamura’s athlete page (UFC.com)",
     "url": "https://www.ufc.com/athlete/keiichiro-nakamura"
    },
    {
     "label": "UFCとU-NEXTの放映権延長（UFC.com）",
+    "labelEn": "UFC and U-NEXT extend their media rights deal (UFC.com)",
     "url": "https://www.ufc.com/news/ufc-and-u-next-extend-media-rights-partnership-japan"
    },
    {
     "label": "プロフェッショナル修斗 大会スケジュール（修斗公式）",
+    "labelEn": "Professional Shooto schedule (Shooto official)",
     "url": "https://shooto-mma.com/schedule/"
    },
    {
     "label": "Lemino修斗 特設ページ（Lemino）",
+    "labelEn": "Lemino Shooto page (Lemino)",
     "url": "https://lemino.docomo.ne.jp/ft/0000182/"
    },
    {
     "label": "PANCRASE 2026年 大会スケジュール（PANCRASE公式）",
+    "labelEn": "PANCRASE 2026 schedule (PANCRASE official)",
     "url": "https://www.pancrase.co.jp/rls/2026/schedule.html"
    },
    {
     "label": "PANCRASE 369（PANCRASE公式）",
+    "labelEn": "PANCRASE 369 (PANCRASE official)",
     "url": "https://www.pancrase.co.jp/tour/2026/pancrase369/index.html"
    },
    {
     "label": "RIZIN甲子園 決勝は大晦日（RIZIN公式）",
+    "labelEn": "RIZIN Koshien final on New Year’s Eve (RIZIN official)",
     "url": "https://jp.rizinff.com/_ct/17870919"
    },
    {
-    "label": "ONE SAMURAI 6（ONE公式）",
-    "url": "https://www.onefc.com/jp/events/one-samurai-6/"
-   },
-   {
     "label": "UFC 336 ヴァン vs ケイプ（Cageside Press）",
+    "labelEn": "UFC 336: Van vs Kape (Cageside Press)",
     "url": "https://cagesidepress.com/2026/10/24/prates-vs-morales-for-interim-gold-van-vs-kape-announced-for-ufc-336/"
    },
    {
-    "label": "DEEP 135 IMPACT（DEEP公式）",
+    "label": "DEEP 135 IMPACT・知名 vs 新井は延期（DEEP公式）",
+    "labelEn": "DEEP 135 IMPACT; China vs Arai postponed (DEEP official)",
     "url": "https://www.deep2001.com/deep-135/"
    },
    {
     "label": "DEEP TOKYO IMPACT 2026 6th ROUND（DEEP公式）",
+    "labelEn": "DEEP TOKYO IMPACT 2026 6th ROUND (DEEP official)",
     "url": "https://www.deep2001.com/deep-tokyo-impact-2026-6th-round/"
    },
    {
     "label": "UFCシドニー大会・ROAD TO UFC決勝（UFC.com）",
+    "labelEn": "UFC Sydney and the ROAD TO UFC finals (UFC.com)",
     "url": "https://www.ufc.com/news/ufc-fight-night-sydney-main-event-set-quillan-salkilld-face-benoit-saint-denis"
    },
    {
     "label": "PANCRASE 370 は1月24日（Combat Press）",
+    "labelEn": "PANCRASE 370 set for January 24 (Combat Press)",
     "url": "https://combatpress.com/2026/10/pancrase-announces-2027-opener-first-january-event-in-11-years/"
    },
    {
     "label": "超RIZIN.6 大会概要（RIZIN公式）",
+    "labelEn": "Super RIZIN.6 event details (RIZIN official)",
     "url": "https://jp.rizinff.com/_ct/17870447"
    },
    {
     "label": "超RIZIN.6 対戦カード（RIZIN公式）",
+    "labelEn": "Super RIZIN.6 fight card (RIZIN official)",
     "url": "https://jp.rizinff.com/_ct/17874052"
    },
    {
     "label": "UFC 336（UFC.com）",
+    "labelEn": "UFC 336 (UFC.com)",
     "url": "https://www.ufc.com/event/ufc-336"
    },
    {
     "label": "LEGEND FIGHT 決勝はBD22（デイリー）",
+    "labelEn": "LEGEND FIGHT final at BreakingDown 22 (Daily Sports)",
     "url": "https://www.daily.co.jp/ring/2026/10/31/0020988289.shtml"
    },
    {
     "label": "大会一覧（ゴング格闘技）",
+    "labelEn": "Event list (Gong Kakutogi)",
     "url": "https://gonkaku.jp/events"
    },
    {
     "label": "ONE 現役選手一覧（Wikipedia）",
+    "labelEn": "List of current ONE fighters (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/List_of_current_ONE_fighters"
    },
    {
     "label": "PFL 現役選手一覧（Wikipedia）",
+    "labelEn": "List of current PFL fighters (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/List_of_current_PFL_fighters"
    },
    {
     "label": "堀口がアルマバエフに判定勝ち、UFCカタール大会の結果（ゴング格闘技）",
+    "labelEn": "Horiguchi beats Almabayev by decision: UFC Qatar results (Gong Kakutogi)",
     "url": "https://gonkaku.jp/articles/25476/outline"
    },
    {
     "label": "スターリングがプロハースカをKO（Sherdog）",
+    "labelEn": "Stirling knocks out Procházka (Sherdog)",
     "url": "https://www.sherdog.com/fighter/news/Navajo-Stirling-413272"
    },
    {
     "label": "超RIZIN.6 バンタム級王座戦・下剋上マッチ決定（ゴング格闘技）",
+    "labelEn": "Super RIZIN.6 bantamweight title fight and Gekokujo matches set (Gong Kakutogi)",
     "url": "https://gonkaku.jp/articles/25470"
    },
    {
     "label": "ララミー vs 伊藤裕樹は来年3月へ（TOKYO HEADLINE）",
+    "labelEn": "Laramie vs Yuki Ito moved to next March (TOKYO HEADLINE)",
     "url": "https://www.tokyoheadline.com/880049/"
    },
    {
     "label": "UFCダラス大会に風間 vs ガーザ（Cageside Press）",
+    "labelEn": "Kazama vs Garza added to UFC Dallas (Cageside Press)",
     "url": "https://cagesidepress.com/2026/11/19/fights-join-rodriguez-garcia-ufc-dallas-card/"
    },
    {
     "label": "那須川天心、1月11日にバルガスと再起戦（デイリー）",
+    "labelEn": "Tenshin Nasukawa returns against Vargas on January 11 (Daily Sports)",
     "url": "https://www.daily.co.jp/ring/2026/11/18/0021047733.shtml"
    },
    {
     "label": "KINGレイナがBD参戦、宮本禮と対戦（サンケイスポーツ／SmartNews）",
+    "labelEn": "KING Reina joins BreakingDown to face Rei Miyamoto (Sankei Sports / SmartNews)",
     "url": "https://www.smartnews.com/news/article/5017119538043424616-KING%E3%83%AC%E3%82%A4%E3%83%8A%E3%81%8CBD%E5%8F%82%E6%88%A6%E8%A1%A8%E6%98%8E%E3%80%80%E5%AE%AE%E6%9C%AC%E7%A6%AE%E3%81%A8%E3%81%AE%E5%AF%BE%E6%88%A6%E6%B1%BA%E5%AE%9A"
    },
    {
     "label": "超RIZIN.6 全カード（Ultimate Fighting Calendar）",
+    "labelEn": "Super RIZIN.6 full card (Ultimate Fighting Calendar)",
     "url": "https://www.ufcalendar.com/events/rizin-2026-12-31"
    },
    {
     "label": "修斗 12.20 大阪大会 全18カード（修斗公式）",
+    "labelEn": "Shooto in Osaka on December 20: all 18 bouts (Shooto official)",
     "url": "https://www.shooto-mma.com/topics/?id=7352"
    },
    {
     "label": "ミルコ・クロコップがFNC 37でハテフ・モエイルと対戦（MiddleEasy）",
+    "labelEn": "Mirko Cro Cop faces Hatef Moeil at FNC 37 (MiddleEasy)",
     "url": "https://middleeasy.com/mma-news/mirko-cro-cop-hatef-moeil-fnc37-february6/"
    },
    {
-    "label": "ONE SAMURAI 6 全試合結果（ONE公式）",
-    "url": "https://www.onefc.com/news/one-samurai-6-results-and-video-highlights-from-every-fight/"
-   },
-   {
-    "label": "修斗TORAO41 試合順（ゴング格闘技）",
-    "url": "https://gonkaku.jp/articles/25559"
-   },
-   {
-    "label": "TORAO41 配信（ツイキャス・プレミア）",
-    "url": "https://premier.twitcasting.tv/c:toraonationstate/shopcart/464736"
-   },
-   {
     "label": "BreakingDown 22 大会情報（ゴング格闘技）",
+    "labelEn": "BreakingDown 22 event info (Gong Kakutogi)",
     "url": "https://gonkaku.jp/events/HywQNvKCJv"
    },
    {
     "label": "関原翔さん死去、RIZINが発表（Cageside Press）",
+    "labelEn": "RIZIN announces the death of Sho Sekihara (Cageside Press)",
     "url": "https://cagesidepress.com/2026/12/01/rizins-sho-sekihara-passes-away-following-slam-knockout/"
+   },
+   {
+    "label": "若松 vs ホルミルザエフの再戦がONE SAMURAI 7に（MyKhel）",
+    "labelEn": "Wakamatsu vs Kholmirzaev rematch set for ONE SAMURAI 7 (MyKhel)",
+    "url": "https://www.mykhel.com/more-sports/one-samurai-7-kholmirzaev-and-wakamatsu-set-for-high-stakes-world-title-rematch-460727.html"
+   },
+   {
+    "label": "ONE SAMURAI 7 大会情報（ONE公式）",
+    "labelEn": "ONE SAMURAI 7 event page (ONE official)",
+    "url": "https://www.onefc.com/jp/events/one-samurai-7/"
+   },
+   {
+    "label": "ONE SAMURAI 7 日程・会場・時刻（Jasumo）",
+    "labelEn": "ONE SAMURAI 7 date, venue and times (Jasumo)",
+    "url": "https://jasumo.com/?p=67265"
+   },
+   {
+    "label": "BreakingDown22 全39試合発表（PR TIMES）",
+    "labelEn": "BreakingDown 22 full 39-bout card (PR TIMES)",
+    "url": "https://prtimes.jp/main/html/rd/p/000000219.000090289.html"
    }
   ],
-  "updated": "2026-12-05"
+  "updated": "2026-12-07"
  }
 }
