@@ -666,11 +666,11 @@
     },
     {
      "a": "万智",
-     "aEn": "Machi",
+     "aEn": "Machi Fukuda",
      "b": "ののか",
-     "bEn": "Nonoka",
+     "bEn": "Nonoka Sakamoto",
      "note": "DEEP JEWELSストロー級タイトルマッチ（万智が王者）",
-     "noteEn": "DEEP JEWELS strawweight title fight (Machi is the champion)",
+     "noteEn": "DEEP JEWELS strawweight title fight (Fukuda is the champion)",
      "title": true
     },
     {
@@ -771,9 +771,9 @@
      "b": "猿飛流",
      "note": "フライ級タイトルマッチ（時田が王者）",
      "title": true,
-     "aEn": "Ryusei Tokita",
-     "bEn": "Sarutobi Ryu",
-     "noteEn": "Flyweight title fight (Tokita is the champion)"
+     "aEn": "Ryusei Tokida",
+     "bEn": "Satoru",
+     "noteEn": "Flyweight title fight (Tokida is the champion)"
     }
    ],
    "category": "domestic",
@@ -832,7 +832,7 @@
      "note": "女子スーパーアトム級タイトルマッチ",
      "title": true,
      "aEn": "Saori Oshima",
-     "bEn": "Natalia Kuziutina",
+     "bEn": "Natasha Kuziutina",
      "noteEn": "Women’s super atomweight title fight"
     },
     {
@@ -851,7 +851,7 @@
      "jp": true,
      "note": "ヘビー級GP JAPAN 決勝",
      "aEn": "Tsuyoshi Sudario",
-     "bEn": "Edokpolo King",
+     "bEn": "King Edokpolo",
      "noteEn": "Heavyweight GP Japan final"
     },
     {
@@ -879,7 +879,7 @@
      "b": "ホセ・トーレス",
      "jp": true,
      "note": "57kg・下剋上マッチ",
-     "aEn": "Enzo Masami Yamazato",
+     "aEn": "Enzo Massami Iamazato",
      "bEn": "Jose Torres",
      "noteEn": "57 kg · Gekokujo (underdog) match"
     }
@@ -1688,6 +1688,276 @@
   }
  ],
  "videos": [],
+ "news": [
+  {
+   "id": "2026-12-07-deep-135-china-arai-off",
+   "at": "2026-12-07T06:54:10+09:00",
+   "body": "12/13のストロー級タイトルマッチは来年に延期。大会はライト級とJEWELSストロー級の2つのタイトルマッチを軸に行う。",
+   "bodyEn": "The Dec 13 strawweight title fight is pushed to next year. The show goes ahead with the lightweight and JEWELS strawweight title fights on top.",
+   "date": "2026-12-07",
+   "eventId": "2026-12-13-deep-135",
+   "fighterIds": [],
+   "kind": "change",
+   "source": {
+    "name": "DEEP公式",
+    "nameEn": "DEEP official",
+    "url": "https://www.deep2001.com/deep-135/"
+   },
+   "title": "DEEP135の知名昴海 vs 新井丈が延期、知名が練習中に負傷",
+   "titleEn": "Sukai China vs Jo Arai off DEEP 135 after China is injured in training"
+  },
+  {
+   "id": "2026-12-06-breakingdown-22-full-card",
+   "at": "2026-12-07T06:54:10+09:00",
+   "body": "12/13の神戸大会のメインはYURA vs 細川一颯。本戦は12:30開始で、公式サイトのPPVで配信。",
+   "bodyEn": "YURA faces Kazusa Hosokawa in the Dec 13 main event in Kobe. The main card starts at 12:30, on PPV from the official site.",
+   "date": "2026-12-06",
+   "eventId": "2026-12-13-breakingdown-22",
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "BreakingDown（PR TIMES）",
+    "nameEn": "BreakingDown (PR TIMES)",
+    "url": "https://prtimes.jp/main/html/rd/p/000000219.000090289.html"
+   },
+   "title": "BreakingDown22の全39試合が決定、メインはYURAの引退試合",
+   "titleEn": "BreakingDown 22 sets its 39-bout card, headlined by YURA’s retirement fight"
+  },
+  {
+   "id": "2026-12-03-wakamatsu-one-samurai-7",
+   "at": "2026-12-07T06:54:10+09:00",
+   "body": "ONEフライ級MMA世界タイトルマッチ。4月に王座を奪われた相手との再戦で、会場は大田区総合体育館。",
+   "bodyEn": "The ONE flyweight MMA world title is on the line against the man who took his belt in April. The show is at Ota City General Gymnasium in Tokyo.",
+   "date": "2026-12-03",
+   "eventId": "2027-01-16-one-samurai-7",
+   "fighterIds": [
+    "wakamatsu"
+   ],
+   "kind": "booking",
+   "source": {
+    "name": "MyKhel",
+    "url": "https://www.mykhel.com/more-sports/one-samurai-7-kholmirzaev-and-wakamatsu-set-for-high-stakes-world-title-rematch-460727.html"
+   },
+   "title": "若松佑弥がホルミルザエフと王座再戦、1/16のONE SAMURAI 7で",
+   "titleEn": "Yuya Wakamatsu gets a title rematch with Kholmirzaev at ONE SAMURAI 7 on Jan 16"
+  },
+  {
+   "id": "2026-12-03-breakingdown-22-time",
+   "at": "2026-12-03T23:27:44+09:00",
+   "body": "開場は11:00。会場はGLION ARENA KOBE。LEGEND FIGHT決勝やKINGレイナ vs 宮本禮などを予定。",
+   "bodyEn": "Doors open at 11:00 at GLION ARENA KOBE. The card includes the LEGEND FIGHT final and KING Reina vs Rei Miyamoto.",
+   "date": "2026-12-03",
+   "eventId": "2026-12-13-breakingdown-22",
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "ゴング格闘技",
+    "nameEn": "Gong Kakutogi",
+    "url": "https://gonkaku.jp/events/HywQNvKCJv"
+   },
+   "title": "BreakingDown22神戸大会は12/13の11:45開始、BreakingDown LIVEで配信",
+   "titleEn": "BreakingDown 22 in Kobe starts at 11:45 on Dec 13, streamed on BreakingDown LIVE"
+  },
+  {
+   "id": "2026-12-01-sekihara-passes-away",
+   "at": "2026-12-05T23:27:29+09:00",
+   "body": "11/8のRIZIN.55で濱田巧と戦い急性硬膜下血腫で入院、11/29に亡くなった。33歳。RIZINは事故検証委員会を設ける。",
+   "bodyEn": "He was taken to hospital with an acute subdural hematoma after fighting Takumi Hamada at RIZIN.55 on Nov 8, and died on Nov 29, aged 33. RIZIN is setting up a committee to review the accident.",
+   "date": "2026-12-01",
+   "eventId": "2026-11-08-rizin-55",
+   "fighterIds": [],
+   "kind": "topic",
+   "source": {
+    "name": "Cageside Press",
+    "url": "https://cagesidepress.com/2026/12/01/rizins-sho-sekihara-passes-away-following-slam-knockout/"
+   },
+   "title": "関原翔さんが死去、RIZIN.55の試合で負傷",
+   "titleEn": "Sho Sekihara has died after an injury in his RIZIN.55 bout"
+  },
+  {
+   "id": "2026-12-01-shooto-torao41-order",
+   "at": "2026-12-03T23:27:44+09:00",
+   "body": "ライト級のメインほか、セミはフライ級の若宮龍斗 vs 山本壮馬。全14試合で15:00開始、ツイキャスで配信。",
+   "bodyEn": "A lightweight main event, with a flyweight co-main. 14 bouts from 15:00, streamed on TwitCasting.",
+   "date": "2026-12-01",
+   "eventId": "2026-12-06-shooto-yamaguchi",
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "ゴング格闘技",
+    "nameEn": "Gong Kakutogi",
+    "url": "https://gonkaku.jp/articles/25559"
+   },
+   "title": "修斗12/6山口大会TORAO41の試合順決定、メインは結城大樹 vs KENZO",
+   "titleEn": "Bout order set for Shooto TORAO 41 in Yamaguchi on Dec 6, headlined by Yuki vs KENZO"
+  },
+  {
+   "id": "2026-12-01-cro-cop-fnc-37",
+   "at": "2026-12-02T09:50:26+09:00",
+   "body": "ヘビー級・メインイベント。ドイツ・ミュンヘンのSAPガーデンで開催。相手は元FNCヘビー級王者。日本での配信は未発表。",
+   "bodyEn": "A heavyweight main event at SAP Garden in Munich, Germany. His opponent is a former FNC heavyweight champion. Streaming in Japan not announced yet.",
+   "date": "2026-12-01",
+   "eventId": "2027-02-06-fnc-37",
+   "fighterIds": [
+    "cro-cop"
+   ],
+   "kind": "booking",
+   "source": {
+    "name": "MiddleEasy",
+    "url": "https://middleeasy.com/mma-news/mirko-cro-cop-hatef-moeil-fnc37-february6/"
+   },
+   "title": "ミルコ・クロコップが約8年ぶりMMA復帰、2/6のFNC 37でモエイルと",
+   "titleEn": "Mirko Cro Cop returns to MMA after about eight years, facing Moeil at FNC 37 on Feb 6"
+  },
+  {
+   "id": "2026-11-29-shooto-cooper-champion",
+   "at": "2026-11-30T06:52:18+09:00",
+   "body": "11/29後楽園ホール。デソウザ・マルセルに勝利。同じ大会の世界ストロー級次期挑戦者決定戦は当真佳直が内藤頌貴に判定3-0で勝った。",
+   "bodyEn": "He beat Marcel de Souza at Korakuen Hall on Nov 29. On the same card, Toma beat Naito by unanimous decision in the world strawweight title eliminator.",
+   "date": "2026-11-29",
+   "eventId": "2026-11-29-shooto-korakuen",
+   "fighterIds": [],
+   "kind": "result",
+   "source": {
+    "name": "TOKYO HEADLINE",
+    "url": "https://www.tokyoheadline.com/880958/"
+   },
+   "title": "修斗世界ウェルター級王座決定戦、マコア・クーパーが2R TKOで新王者に",
+   "titleEn": "Makoa Cooper wins the vacant Shooto world welterweight title with a 2nd-round TKO"
+  },
+  {
+   "id": "2026-11-27-shooto-korakuen-changes",
+   "body": "吉村拓海 vs 関根累、脇輝男 vs 工藤優真の2試合がなくなり、大会は全10試合で行われる。",
+   "bodyEn": "Both of their bouts are off, so the show goes ahead with ten bouts.",
+   "date": "2026-11-27",
+   "eventId": "2026-11-29-shooto-korakuen",
+   "fighterIds": [],
+   "kind": "change",
+   "source": {
+    "name": "修斗公式",
+    "nameEn": "Shooto official",
+    "url": "https://www.shooto-mma.com/topics/?id=7398"
+   },
+   "title": "11/29 修斗・後楽園大会で2試合が中止、吉村拓海と工藤優真が負傷",
+   "titleEn": "Two bouts off Shooto’s Nov 29 Korakuen Hall show after injuries to Yoshimura and Kudo"
+  },
+  {
+   "id": "2026-11-27-one-samurai-6-title-off",
+   "body": "澤田千優との王座決定戦は代役を立てずに中止となり、ONEは後日あらためて組む予定。和島大海 vs モハメド・シアサラニがメインに繰り上がり、大会は全9試合。",
+   "bodyEn": "The vacant title fight with Chihiro Sawada was called off without a replacement; ONE plans to rebook it later. Hiromi Wajima vs Mohammad Siasarani moves up to the main event, and the card now has nine bouts.",
+   "date": "2026-11-27",
+   "eventId": "2026-12-02-one-samurai-6",
+   "fighterIds": [],
+   "kind": "change",
+   "source": {
+    "name": "ゴング格闘技",
+    "nameEn": "Gong Kakutogi",
+    "url": "https://gonkaku.jp/articles/25524"
+   },
+   "title": "ONE SAMURAI 6の女子アトム級王座決定戦が中止、ニコラカコスが負傷欠場",
+   "titleEn": "ONE SAMURAI 6 women’s atomweight title fight is off as Nikolakakos withdraws injured"
+  },
+  {
+   "id": "2026-11-24-shooto-osaka-card",
+   "at": "2026-11-30T06:52:18+09:00",
+   "body": "世界フライ級タイトルマッチで王者・亮我の初防衛戦。GORILLA HALL OSAKAで13:00開始、U-NEXTで全試合生中継。",
+   "bodyEn": "A world flyweight title fight and champion Arimoto’s first defense. Starts 13:00 at GORILLA HALL OSAKA, with every bout live on U-NEXT.",
+   "date": "2026-11-24",
+   "eventId": "2026-12-20-shooto-osaka",
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "修斗公式",
+    "nameEn": "Shooto official",
+    "url": "https://www.shooto-mma.com/topics/?id=7352"
+   },
+   "title": "修斗12/20大阪大会の全18カード決定、メインは亮我 vs 高岡宏気",
+   "titleEn": "All 18 bouts set for Shooto in Osaka on Dec 20, headlined by Ryoga Arimoto vs Hiroki Takaoka"
+  },
+  {
+   "id": "2026-11-19-kazama-ufc-dallas",
+   "body": "バンタム級。メインはヤイール・ロドリゲス vs スティーブ・ガルシア。風間の試合がプレリムかメインカードかは未発表。",
+   "bodyEn": "Bantamweight. The main event is Yair Rodríguez vs Steve Garcia. Not announced yet whether Kazama fights on the prelims or the main card.",
+   "date": "2026-11-19",
+   "eventId": "2027-01-16-ufc-dallas",
+   "fighterIds": [
+    "kazama"
+   ],
+   "kind": "booking",
+   "source": {
+    "name": "Cageside Press",
+    "url": "https://cagesidepress.com/2026/11/19/fights-join-rodriguez-garcia-ufc-dallas-card/"
+   },
+   "title": "風間敏臣の次戦が決定、1/17のUFCダラス大会でジョン・ガーザと",
+   "titleEn": "Toshiomi Kazama’s next fight is set: John Garza at UFC Dallas on Jan 17"
+  },
+  {
+   "id": "2026-11-18-nasukawa-vargas",
+   "body": "バンタム級10回戦（ノンタイトル）。井上拓真戦の判定負けからの再起戦で、会場はトヨタアリーナ東京。Prime Videoで配信予定。",
+   "bodyEn": "A 10-round non-title bantamweight fight, his first since losing on points to Takuma Inoue. At Toyota Arena Tokyo, to stream on Prime Video.",
+   "date": "2026-11-18",
+   "eventId": "2027-01-11-prime-video-boxing-17",
+   "fighterIds": [
+    "nasukawa"
+   ],
+   "kind": "booking",
+   "source": {
+    "name": "デイリースポーツ",
+    "nameEn": "Daily Sports",
+    "url": "https://www.daily.co.jp/ring/2026/11/18/0021047733.shtml"
+   },
+   "title": "那須川天心の再起戦が決定、1/11に元WBA世界王者アントニオ・バルガスと",
+   "titleEn": "Tenshin Nasukawa’s comeback fight is set: former WBA world champion Antonio Vargas on Jan 11"
+  }
+ ],
+ "channels": [
+  {
+   "id": "rizin",
+   "channelId": "UCZZ0UGjWsRdM8_5bsqtxYaQ",
+   "handle": "@RIZIN_FF",
+   "name": "RIZIN FIGHTING FEDERATION",
+   "official": true,
+   "on": true,
+   "order": 1,
+   "rizin": true
+  },
+  {
+   "id": "ufc-japan",
+   "channelId": "UCpeLGvz0uICdk9ILfHKiJOg",
+   "handle": "@UFCJapan",
+   "name": "UFC Japan",
+   "official": true,
+   "on": true,
+   "order": 2
+  },
+  {
+   "id": "one-japan",
+   "channelId": "UCymXmunl-HbqsXCcOSEZRqA",
+   "handle": "@onechampjp",
+   "name": "ONE Championship Japan",
+   "official": true,
+   "on": true,
+   "order": 3
+  },
+  {
+   "id": "unext-fight",
+   "channelId": "UCScVw1EElUAN1umaM5jfKvA",
+   "handle": "@UNEXT_fight",
+   "name": "U-NEXT格闘技公式",
+   "official": true,
+   "on": true,
+   "order": 4
+  },
+  {
+   "id": "tapout-tv",
+   "channelId": "UC2IkjyGuHZIoT-gMoBKlnKg",
+   "handle": "@tapout-tv",
+   "name": "タップアウトTV【総合格闘技】",
+   "official": false,
+   "on": false,
+   "order": 5
+  }
+ ],
  "meta": {
   "sources": [
    {
