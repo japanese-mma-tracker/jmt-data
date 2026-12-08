@@ -3,7 +3,9 @@
 usage: python3 scripts/export.py <export dir> data.json
 
 <export dir> is what ArtifactData list/get with out_dir writes:
-  events/*.json, fighters/*.json, results/*.json, videos/*.json (may be missing), meta/info.json
+  events/*.json, fighters/*.json, results/*.json, meta/info.json, and (each may be missing)
+  videos/*.json, news/*.json (the news tab: facts the update checked, in our own words) and
+  channels/*.json (the YouTube channels whose new videos mma-from.jp adds to the data it serves).
 Each file is one document; its file name (without .json) is the document id.
 The script refuses to write when the export looks broken, so a bad run never replaces good data.
 """
@@ -57,6 +59,36 @@ def check(data):
     return problems
 
 
+NEWS_KINDS = ("booking", "change", "event", "topic", "result")
+NEWS_MAX = 150
+
+
+def news_rows(src):
+    """The newest news items that are well formed; a broken item is left out (and named) instead of stopping the export."""
+    keep = []
+    for n in rows(src, "news"):
+        why = None
+        if not isinstance(n.get("title"), str) or not n["title"].strip():
+            why = "no title"
+        elif not DATE.match(str(n.get("date", ""))):
+            why = f"bad date {n.get('date')!r}"
+        elif n.get("kind") not in NEWS_KINDS:
+            why = f"bad kind {n.get('kind')!r}"
+        elif n.get("source") is not None and not (isinstance(n["source"], dict) and str(n["source"].get("url", "")).startswith("https://")):
+            why = "bad source"
+        if why:
+            print(f"news {n['id']}: left out ({why})", file=sys.stderr)
+            continue
+        keep.append(n)
+    keep.sort(key=lambda n: (n["date"], str(n.get("at") or ""), n["id"]), reverse=True)
+    return keep[:NEWS_MAX]
+
+
+def channel_rows(src):
+    ok = re.compile(r"^UC[A-Za-z0-9_-]{22}$")
+    return sorted([c for c in rows(src, "channels") if ok.match(str(c.get("channelId", ""))) and isinstance(c.get("name"), str)], key=order)
+
+
 def main():
     if len(sys.argv) != 3:
         raise SystemExit(__doc__)
@@ -67,6 +99,8 @@ def main():
         "fighters": sorted(rows(src, "fighters"), key=order),
         "results": sorted(rows(src, "results"), key=order, reverse=True),
         "videos": rows(src, "videos"),
+        "news": news_rows(src),
+        "channels": channel_rows(src),
         "meta": meta,
     }
     problems = check(data)
@@ -75,7 +109,8 @@ def main():
     with open(dst, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    print(f"wrote {dst}: {len(data['events'])} events, {len(data['fighters'])} fighters, {len(data['results'])} results, updated {meta['updated']}")
+    print(f"wrote {dst}: {len(data['events'])} events, {len(data['fighters'])} fighters, {len(data['results'])} results, "
+          f"{len(data['news'])} news, {len(data['channels'])} channels, updated {meta['updated']}")
 
 
 if __name__ == "__main__":
