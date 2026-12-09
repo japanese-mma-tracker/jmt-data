@@ -1690,6 +1690,22 @@
  "videos": [],
  "news": [
   {
+   "id": "2026-12-09-ufc-335-oliveira-lopes",
+   "at": "2026-12-09T12:58:12+09:00",
+   "body": "12/13（日本時間）にラスベガスで。ロペスはライト級初戦。セミはヘビー級2戦目のアレックス・ペレイラがセルゲイ・パブロビッチと戦う。",
+   "bodyEn": "In Las Vegas on Sun, Dec 13 (Japan time). It’s Lopes’s lightweight debut, and in the co-main event Alex Pereira meets Sergei Pavlovich in his second heavyweight fight.",
+   "date": "2026-12-09",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "UFC.com",
+    "url": "https://www.ufc.com/news/oliveira-defends-bmf-title-against-lopes-pereira-faces-pavlovich-ufc-335"
+   },
+   "title": "今週末のUFC 335、オリベイラ vs ロペスのBMF王座戦がメイン",
+   "titleEn": "UFC 335 this weekend: Charles Oliveira defends the BMF title against Diego Lopes"
+  },
+  {
    "id": "2026-12-07-deep-135-china-arai-off",
    "at": "2026-12-07T06:54:10+09:00",
    "body": "12/13のストロー級タイトルマッチは来年に延期。大会はライト級とJEWELSストロー級の2つのタイトルマッチを軸に行う。",
@@ -1705,6 +1721,22 @@
    },
    "title": "DEEP135の知名昴海 vs 新井丈が延期、知名が練習中に負傷",
    "titleEn": "Sukai China vs Jo Arai off DEEP 135 after China is injured in training"
+  },
+  {
+   "id": "2026-12-06-adesanya-kopylov",
+   "at": "2026-12-09T12:58:12+09:00",
+   "body": "12/5（現地）のUFCサウジアラビア大会のメイン（ミドル級）。マゴメドフの欠場で3日前に決まったロマン・コピロフが判定3-0で勝った。",
+   "bodyEn": "The middleweight main event of UFC Saudi Arabia on Dec 5 (local date). Kopylov stepped in for Shara Magomedov on three days’ notice and won a unanimous decision.",
+   "date": "2026-12-06",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "result",
+   "source": {
+    "name": "Cageside Press",
+    "url": "https://cagesidepress.com/2026/12/05/ufc-saudi-arabia-roman-kopylov-looks-strong-on-short-notice-beats-ex-champ-adesanya-soundly/"
+   },
+   "title": "アデサニヤが5連敗、代役のコピロフに判定負け",
+   "titleEn": "Israel Adesanya drops a fifth straight fight, outpointed by short-notice replacement Roman Kopylov"
   },
   {
    "id": "2026-12-06-breakingdown-22-full-card",
@@ -1740,23 +1772,6 @@
    },
    "title": "若松佑弥がホルミルザエフと王座再戦、1/16のONE SAMURAI 7で",
    "titleEn": "Yuya Wakamatsu gets a title rematch with Kholmirzaev at ONE SAMURAI 7 on Jan 16"
-  },
-  {
-   "id": "2026-12-03-breakingdown-22-time",
-   "at": "2026-12-03T23:27:44+09:00",
-   "body": "開場は11:00。会場はGLION ARENA KOBE。LEGEND FIGHT決勝やKINGレイナ vs 宮本禮などを予定。",
-   "bodyEn": "Doors open at 11:00 at GLION ARENA KOBE. The card includes the LEGEND FIGHT final and KING Reina vs Rei Miyamoto.",
-   "date": "2026-12-03",
-   "eventId": "2026-12-13-breakingdown-22",
-   "fighterIds": [],
-   "kind": "event",
-   "source": {
-    "name": "ゴング格闘技",
-    "nameEn": "Gong Kakutogi",
-    "url": "https://gonkaku.jp/events/HywQNvKCJv"
-   },
-   "title": "BreakingDown22神戸大会は12/13の11:45開始、BreakingDown LIVEで配信",
-   "titleEn": "BreakingDown 22 in Kobe starts at 11:45 on Dec 13, streamed on BreakingDown LIVE"
   },
   {
    "id": "2026-12-01-sekihara-passes-away",
