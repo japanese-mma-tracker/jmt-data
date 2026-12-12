@@ -623,8 +623,8 @@
      "aEn": "Daisuke Nakamura",
      "b": "透暉鷹",
      "bEn": "Tokitaka",
-     "note": "フェザー級",
-     "noteEn": "Featherweight"
+     "note": "フェザー級・中村が計量で1.45kgオーバー（減点3、透暉鷹が勝った場合のみ公式記録）",
+     "noteEn": "Featherweight · Nakamura missed weight by 1.45 kg (starts 3 points down; only a Tokitaka win counts as official)"
     },
     {
      "a": "杉山空",
@@ -637,8 +637,8 @@
    ],
    "category": "domestic",
    "dateJst": "2026-12-13",
-   "extra": "同じ日の夜、同じ会場でDEEP 135 IMPACTも開かれる。2大会とも関原翔さんの追悼大会として行う。",
-   "extraEn": "DEEP 135 IMPACT takes place at the same venue that evening; both shows are held in memory of Sho Sekihara.",
+   "extra": "同じ日の夜、同じ会場でDEEP 135 IMPACTも開かれる。2大会とも関原翔さんの追悼大会として行う。前日計量では中村大介とコビー・レオンが体重オーバー。",
+   "extraEn": "DEEP 135 IMPACT takes place at the same venue that evening; both shows are held in memory of Sho Sekihara. Daisuke Nakamura and Coby Leon missed weight at the weigh-ins.",
    "kind": "DEEP",
    "order": 20261213.114,
    "promo": "deep",
@@ -684,8 +684,8 @@
    ],
    "category": "domestic",
    "dateJst": "2026-12-13",
-   "extra": "知名昴海 vs 新井丈のストロー級タイトルマッチは、知名の練習中の負傷で来年に延期。同じ日の昼、同じ会場でDEEP TOKYO IMPACT 6th ROUNDも開かれ、2大会とも関原翔さんの追悼大会として行う。",
-   "extraEn": "The strawweight title fight Sukai China vs Jo Arai is postponed to next year after China was injured in training. DEEP TOKYO IMPACT 2026 6th ROUND takes place at the same venue earlier that day; both shows are held in memory of Sho Sekihara.",
+   "extra": "タイトルマッチ2試合の4選手は前日計量をパス。知名昴海 vs 新井丈のストロー級タイトルマッチは、知名の練習中の負傷で来年に延期。同じ日の昼、同じ会場でDEEP TOKYO IMPACT 6th ROUNDも開かれ、2大会とも関原翔さんの追悼大会として行う。",
+   "extraEn": "All four fighters in the two title fights made weight. The strawweight title fight Sukai China vs Jo Arai is postponed to next year after China was injured in training. DEEP TOKYO IMPACT 2026 6th ROUND takes place at the same venue earlier that day; both shows are held in memory of Sho Sekihara.",
    "kind": "DEEP",
    "order": 20261213.171,
    "promo": "deep",
@@ -947,8 +947,8 @@
    ],
    "category": "notable",
    "dateJst": "2027-01-16",
-   "extra": "4月のONE SAMURAI 1でホルミルザエフが若松をKOして王座を奪った試合の再戦。ほかにキックボクシングのHyu vs コントラニー・ソー・ソンマイ。配信は未発表。",
-   "extraEn": "A rematch of ONE SAMURAI 1 in April, where Kholmirzaev knocked out Wakamatsu to take the belt. Also on the card: Hyu vs Kongthoranee Sor Sommai in kickboxing. Streaming not announced yet.",
+   "extra": "4月のONE SAMURAI 1でホルミルザエフが若松をKOして王座を奪った試合の再戦。ほかにキックボクシングのHyu vs コントラニー・ソー・ソンマイ。",
+   "extraEn": "A rematch of ONE SAMURAI 1 in April, where Kholmirzaev knocked out Wakamatsu to take the belt. Also on the card: Hyu vs Kongthoranee Sor Sommai in kickboxing.",
    "kind": "ONE",
    "order": 20270116.173,
    "status": "confirmed",
@@ -958,7 +958,7 @@
    "title": "ONE SAMURAI 7",
    "venue": "大田区総合体育館（東京）",
    "venueEn": "Ota City General Gymnasium (Tokyo)",
-   "watch": null
+   "watch": "U-NEXT"
   },
   {
    "id": "2027-01-16-ufc-dallas",
@@ -1133,6 +1133,25 @@
    "venue": "Afterpay Arena（オーストラリア・シドニー）",
    "venueEn": "Afterpay Arena (Sydney, Australia)",
    "watch": "U-NEXT"
+  },
+  {
+   "id": "2027-03-13-breakingdown-23",
+   "bouts": [],
+   "category": "domestic",
+   "dateJst": "2027-03-13",
+   "extra": "BreakingDownの2027年初戦で、IGアリーナでの開催は2026年3月以来2回目。対戦カードは未発表（出場者オーディションの応募受付中）。",
+   "extraEn": "BreakingDown’s first show of 2027 and its second at IG Arena, after March 2026. Fight card not announced yet; fighter auditions are open.",
+   "kind": "BD",
+   "order": 20270313,
+   "promo": "breakingdown",
+   "status": "confirmed",
+   "timeJst": null,
+   "timeNote": "開始時刻は未発表",
+   "timeNoteEn": "Start time not announced",
+   "title": "BreakingDown23",
+   "venue": "IGアリーナ（愛知・名古屋）",
+   "venueEn": "IG Arena (Nagoya, Aichi)",
+   "watch": null
   }
  ],
  "fighters": [
@@ -1690,6 +1709,39 @@
  "videos": [],
  "news": [
   {
+   "id": "2026-12-12-ufc-335-tafa-weight-miss",
+   "at": "2026-12-12T23:27:29+09:00",
+   "body": "オリベイラとロペスは計量パス。タファはファイトマネーの40%を没収され、パスリー戦は222ポンド契約で行う。",
+   "bodyEn": "Oliveira and Lopes both made weight for the BMF title fight. Tafa forfeits 40% of his purse, and his bout with Quentin Pasley goes ahead at a 222-pound catchweight.",
+   "date": "2026-12-12",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "change",
+   "source": {
+    "name": "UFC.com",
+    "url": "https://www.ufc.com/news/official-weigh-in-results-ufc-335-oliveira-vs-lopes"
+   },
+   "title": "UFC 335の計量、ジュニア・タファが15.5ポンドの大幅オーバー",
+   "titleEn": "UFC 335 weigh-ins: Junior Tafa misses by 15.5 pounds"
+  },
+  {
+   "id": "2026-12-12-deep-nakamura-weight-miss",
+   "at": "2026-12-12T23:27:29+09:00",
+   "body": "12/13のDEEP TOKYO IMPACT 6thのセミ（フェザー級）。中村は1.45kgオーバーで、中村が勝てばノーコンテスト。",
+   "bodyEn": "Nakamura came in 1.45 kg over for Sunday’s featherweight co-main at DEEP TOKYO IMPACT. He starts three points down, and a Nakamura win would be a no contest.",
+   "date": "2026-12-12",
+   "eventId": "2026-12-13-deep-tokyo-impact-6",
+   "fighterIds": [],
+   "kind": "change",
+   "source": {
+    "name": "DEEP公式",
+    "nameEn": "DEEP official",
+    "url": "https://www.deep2001.com/%e6%b3%a8%e7%9b%ae%e3%81%ae%e4%b8%ad%e5%8b%99%e5%a4%aa%e9%99%bdvs-%e7%9f%b3%e5%9d%82%e7%a9%ba%e5%bf%97%e3%81%ab%e4%b8%ad%e6%9d%91%e5%a4%a7%e4%bb%8bvs%e9%80%8f%e6%9a%89%e9%b7%b9%e3%81%8c%e8%a1%8c/"
+   },
+   "title": "DEEP昼大会の中村大介が計量オーバー、透暉鷹戦は減点3から",
+   "titleEn": "Daisuke Nakamura misses weight for his DEEP bout with Tokitaka"
+  },
+  {
    "id": "2026-12-09-ufc-335-oliveira-lopes",
    "at": "2026-12-09T12:58:12+09:00",
    "body": "12/13（日本時間）にラスベガスで。ロペスはライト級初戦。セミはヘビー級2戦目のアレックス・ペレイラがセルゲイ・パブロビッチと戦う。",
@@ -1704,6 +1756,23 @@
    },
    "title": "今週末のUFC 335、オリベイラ vs ロペスのBMF王座戦がメイン",
    "titleEn": "UFC 335 this weekend: Charles Oliveira defends the BMF title against Diego Lopes"
+  },
+  {
+   "id": "2026-12-08-breakingdown-23-nagoya",
+   "at": "2026-12-12T23:27:29+09:00",
+   "body": "2027年の初戦。IGアリーナは2026年3月以来2回目。カードは未発表で、出場者オーディションを受付中。",
+   "bodyEn": "It’s BreakingDown’s first show of 2027 and its second at IG Arena. No fights are announced yet, and auditions are open.",
+   "date": "2026-12-08",
+   "eventId": "2027-03-13-breakingdown-23",
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "ゴング格闘技",
+    "nameEn": "Gong Kakutogi",
+    "url": "https://gonkaku.jp/articles/25619"
+   },
+   "title": "BreakingDown23は3/13に名古屋・IGアリーナで開催",
+   "titleEn": "BreakingDown 23 set for March 13 at IG Arena in Nagoya"
   },
   {
    "id": "2026-12-07-deep-135-china-arai-off",
@@ -1976,11 +2045,6 @@
  "meta": {
   "sources": [
    {
-    "label": "後藤丈治がペティスに判定勝ち（ゴング格闘技）",
-    "labelEn": "Joji Goto beats Pettis by decision (Gong Kakutogi)",
-    "url": "https://gonkaku.jp/articles/25432"
-   },
-   {
     "label": "PFLとMVPの統合、2027年からMVP MMAに（ESPN）",
     "labelEn": "PFL and MVP merge as MVP MMA from 2027 (ESPN)",
     "url": "https://www.espn.com/mma/story/_/id/49497896/pfl-mvp-mma-merger-jake-paul-nakisa-bidarian"
@@ -2096,16 +2160,6 @@
     "url": "https://en.wikipedia.org/wiki/List_of_current_PFL_fighters"
    },
    {
-    "label": "堀口がアルマバエフに判定勝ち、UFCカタール大会の結果（ゴング格闘技）",
-    "labelEn": "Horiguchi beats Almabayev by decision: UFC Qatar results (Gong Kakutogi)",
-    "url": "https://gonkaku.jp/articles/25476/outline"
-   },
-   {
-    "label": "スターリングがプロハースカをKO（Sherdog）",
-    "labelEn": "Stirling knocks out Procházka (Sherdog)",
-    "url": "https://www.sherdog.com/fighter/news/Navajo-Stirling-413272"
-   },
-   {
     "label": "超RIZIN.6 バンタム級王座戦・下剋上マッチ決定（ゴング格闘技）",
     "labelEn": "Super RIZIN.6 bantamweight title fight and Gekokujo matches set (Gong Kakutogi)",
     "url": "https://gonkaku.jp/articles/25470"
@@ -2166,16 +2220,31 @@
     "url": "https://www.onefc.com/jp/events/one-samurai-7/"
    },
    {
-    "label": "ONE SAMURAI 7 日程・会場・時刻（Jasumo）",
-    "labelEn": "ONE SAMURAI 7 date, venue and times (Jasumo)",
-    "url": "https://jasumo.com/?p=67265"
-   },
-   {
     "label": "BreakingDown22 全39試合発表（PR TIMES）",
     "labelEn": "BreakingDown 22 full 39-bout card (PR TIMES)",
     "url": "https://prtimes.jp/main/html/rd/p/000000219.000090289.html"
+   },
+   {
+    "label": "DEEP TOKYO IMPACT 6th ROUND 前日計量（DEEP公式）",
+    "labelEn": "DEEP TOKYO IMPACT 6th ROUND weigh-ins (DEEP official)",
+    "url": "https://www.deep2001.com/%e6%b3%a8%e7%9b%ae%e3%81%ae%e4%b8%ad%e5%8b%99%e5%a4%aa%e9%99%bdvs-%e7%9f%b3%e5%9d%82%e7%a9%ba%e5%bf%97%e3%81%ab%e4%b8%ad%e6%9d%91%e5%a4%a7%e4%bb%8bvs%e9%80%8f%e6%9a%89%e9%b7%b9%e3%81%8c%e8%a1%8c/"
+   },
+   {
+    "label": "DEEP 135 IMPACT 前日計量（ゴング格闘技）",
+    "labelEn": "DEEP 135 IMPACT weigh-ins (Gong Kakutogi)",
+    "url": "https://gonkaku.jp/articles/25673"
+   },
+   {
+    "label": "BreakingDown 23 は3月13日に名古屋で（ゴング格闘技）",
+    "labelEn": "BreakingDown 23 set for March 13 in Nagoya (Gong Kakutogi)",
+    "url": "https://gonkaku.jp/articles/25619"
+   },
+   {
+    "label": "ONE SAMURAI 7 日程・配信（BOUTREVIEW）",
+    "labelEn": "ONE SAMURAI 7 date and streaming (BOUTREVIEW)",
+    "url": "https://www.boutreview.com/3/events/event/270116one"
    }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-12"
  }
 }
