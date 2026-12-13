@@ -2168,6 +2168,7 @@
    "channelId": "UCScVw1EElUAN1umaM5jfKvA",
    "handle": "@UNEXT_fight",
    "name": "U-NEXT格闘技公式",
+   "noBoxing": true,
    "official": true,
    "on": true,
    "order": 4
