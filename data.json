@@ -1152,6 +1152,46 @@
    "venue": "IGアリーナ（愛知・名古屋）",
    "venueEn": "IG Arena (Nagoya, Aichi)",
    "watch": null
+  },
+  {
+   "id": "2027-03-27-rtu-nagoya",
+   "bouts": [],
+   "category": "abroad",
+   "dateJst": "2027-03-27",
+   "extra": "新しい形式のROAD TO UFCの初回。各選手が1試合だけ戦い、内容しだいで大会直後にUFCとの契約が与えられる。同じ日にUFC名古屋大会の公式計量セレモニーも行う。対戦カードとチケットは未発表（チケットは年明けに発表予定）。",
+   "extraEn": "The first ROAD TO UFC under its new format: each prospect fights once, and UFC can hand out contracts right after the event. The ceremonial weigh-ins for UFC Fight Night Nagoya are held the same day. Fights and tickets not announced yet (ticket details due in early January).",
+   "kind": "RTU",
+   "order": 20270327,
+   "status": "confirmed",
+   "timeJst": null,
+   "timeNote": "開始時刻は未発表",
+   "timeNoteEn": "Start time not announced",
+   "title": "ROAD TO UFC 名古屋",
+   "titleEn": "ROAD TO UFC Nagoya",
+   "venue": "IGアリーナ（愛知・名古屋）",
+   "venueEn": "IG Arena (Nagoya, Aichi)",
+   "watch": "U-NEXT（見放題でライブ配信）",
+   "watchEn": "U-NEXT (live, included with subscription)"
+  },
+  {
+   "id": "2027-03-28-ufc-nagoya",
+   "bouts": [],
+   "category": "abroad",
+   "dateJst": "2027-03-28",
+   "extra": "2017年9月のさいたま大会以来、約10年ぶりのUFC日本大会。対戦カードは未発表で、チケットの情報は年明けに発表予定。",
+   "extraEn": "UFC’s first event in Japan since Saitama in September 2017. No fights announced yet; ticket details are due in early January.",
+   "kind": "UFC",
+   "order": 20270328,
+   "status": "confirmed",
+   "timeJst": null,
+   "timeNote": "開始時刻は未発表",
+   "timeNoteEn": "Start time not announced",
+   "title": "UFC Fight Night 名古屋",
+   "titleEn": "UFC Fight Night Nagoya",
+   "venue": "IGアリーナ（愛知・名古屋）",
+   "venueEn": "IG Arena (Nagoya, Aichi)",
+   "watch": "U-NEXT（見放題でライブ配信）",
+   "watchEn": "U-NEXT (live, included with subscription)"
   }
  ],
  "fighters": [
@@ -1709,6 +1749,106 @@
  "videos": [],
  "news": [
   {
+   "id": "2026-12-13-ufc-nagoya-unext",
+   "at": "2026-12-13T16:21:39+09:00",
+   "body": "ROAD TO UFCとFight Nightの全試合を日本語実況つきで配信。U-NEXTは名古屋大会の公式パートナー。",
+   "bodyEn": "Both ROAD TO UFC and the Fight Night will stream in full with Japanese commentary. U-NEXT is the official partner for the Nagoya events.",
+   "date": "2026-12-13",
+   "eventId": "2027-03-28-ufc-nagoya",
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "オリコン",
+    "nameEn": "Oricon",
+    "url": "https://www.oricon.co.jp/news/2499361/full/"
+   },
+   "title": "UFC名古屋の2大会、U-NEXTが全試合を見放題でライブ配信",
+   "titleEn": "U-NEXT to stream every fight of both Nagoya events live at no extra cost"
+  },
+  {
+   "id": "2026-12-13-ufc-nagoya-tickets",
+   "at": "2026-12-13T16:21:39+09:00",
+   "body": "日本人のUFC選手は平良達郎・堀口恭司ら8人。名古屋大会に出る選手はまだ発表されていない。",
+   "bodyEn": "Japan has eight fighters on the UFC roster, including Tatsuro Taira and Kyoji Horiguchi, but nobody has been announced for Nagoya.",
+   "date": "2026-12-13",
+   "eventId": "2027-03-28-ufc-nagoya",
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "ゴング格闘技",
+    "nameEn": "Gong Kakutogi",
+    "url": "https://gonkaku.jp/articles/25687/outline"
+   },
+   "title": "UFC名古屋大会のチケットは年明けに発表、出場選手は未定",
+   "titleEn": "UFC Nagoya tickets to be announced in early January; no fighters named yet"
+  },
+  {
+   "id": "2026-12-13-ufc-japan-nagoya",
+   "at": "2026-12-13T16:21:39+09:00",
+   "body": "会場はIGアリーナ（最大1万7000人）。日本大会は2017年9月のさいたま大会以来。対戦カードは今後発表。",
+   "bodyEn": "The card is at IG Arena, which holds up to 17,000. UFC last ran in Japan in Saitama in September 2017, and fights will be announced in the coming months.",
+   "date": "2026-12-13",
+   "eventId": "2027-03-28-ufc-nagoya",
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "ゴング格闘技",
+    "nameEn": "Gong Kakutogi",
+    "url": "https://gonkaku.jp/articles/25687/outline"
+   },
+   "title": "UFCが約10年ぶりに日本へ、3/28に名古屋でFight Night",
+   "titleEn": "UFC returns to Japan for the first time in nearly 10 years, with a Fight Night in Nagoya on March 28"
+  },
+  {
+   "id": "2026-12-13-ufc-335-pereira-pavlovich",
+   "at": "2026-12-13T16:21:39+09:00",
+   "body": "UFC 335のセミで2R 2:28 KO。試合後は王者シリル・ガーヌとの再戦と3階級制覇を目標に挙げた。",
+   "bodyEn": "The finish came at 2:28 of the second round in the UFC 335 co-main event. Afterward Pereira set his sights on a rematch with champion Ciryl Gane and a third division title.",
+   "date": "2026-12-13",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "result",
+   "source": {
+    "name": "theScore",
+    "url": "https://thescore.com/mma/news/3682594/pereira-brutally-k-os-pavlovich-in-ufc-335-co-main-event"
+   },
+   "title": "アレックス・ペレイラがパブロビッチに2R KO勝ち、ヘビー級で初勝利",
+   "titleEn": "Alex Pereira knocks out Sergei Pavlovich in round 2 for his first heavyweight win"
+  },
+  {
+   "id": "2026-12-13-ufc-335-lopes-bmf",
+   "at": "2026-12-13T16:21:39+09:00",
+   "body": "ライト級初戦のディエゴ・ロペスが左フックで1R KO勝ち。チャールズ・オリベイラは王座を失った。",
+   "bodyEn": "In his lightweight debut, Lopes finished Oliveira with a left hook in the first round.",
+   "date": "2026-12-13",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "result",
+   "source": {
+    "name": "CBS Sports",
+    "url": "https://www.cbssports.com/ufc/news/ufc-335-fight-card-charles-oliveira-diego-lopes-results-winners/"
+   },
+   "title": "ロペスがオリベイラを58秒KO、UFC 335でBMF王座を獲得",
+   "titleEn": "Diego Lopes knocks out Charles Oliveira in 58 seconds to win the BMF title at UFC 335"
+  },
+  {
+   "id": "2026-12-13-rtu-nagoya-new-format",
+   "at": "2026-12-13T16:21:39+09:00",
+   "body": "トーナメントをやめ、各選手が1試合で評価される形に。内容しだいで大会直後にUFCと契約。公式計量セレモニーも同日。",
+   "bodyEn": "The tournament is replaced by single fights in the style of Dana White’s Contender Series, and UFC can sign winners right after the event. The ceremonial weigh-ins are the same day.",
+   "date": "2026-12-13",
+   "eventId": "2027-03-27-rtu-nagoya",
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "PR TIMES（愛知国際アリーナ）",
+    "nameEn": "PR TIMES (Aichi International Arena)",
+    "url": "https://prtimes.jp/main/html/rd/p/000000037.000136712.html"
+   },
+   "title": "前日の3/27は名古屋でROAD TO UFC、新形式の一発勝負に",
+   "titleEn": "ROAD TO UFC comes to Nagoya on March 27 with a new one-fight format"
+  },
+  {
    "id": "2026-12-12-ufc-335-tafa-weight-miss",
    "at": "2026-12-12T23:27:29+09:00",
    "body": "オリベイラとロペスは計量パス。タファはファイトマネーの40%を没収され、パスリー戦は222ポンド契約で行う。",
@@ -2060,11 +2200,6 @@
     "url": "https://watch.rizin.tv/products/rizin-nye-in-nagoya"
    },
    {
-    "label": "UFC 大会一覧（UFC.com）",
-    "labelEn": "UFC events (UFC.com)",
-    "url": "https://www.ufc.com/events"
-   },
-   {
     "label": "中村京一郎 選手ページ（UFC.com）",
     "labelEn": "Keiichiro Nakamura’s athlete page (UFC.com)",
     "url": "https://www.ufc.com/athlete/keiichiro-nakamura"
@@ -2150,16 +2285,6 @@
     "url": "https://gonkaku.jp/events"
    },
    {
-    "label": "ONE 現役選手一覧（Wikipedia）",
-    "labelEn": "List of current ONE fighters (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/List_of_current_ONE_fighters"
-   },
-   {
-    "label": "PFL 現役選手一覧（Wikipedia）",
-    "labelEn": "List of current PFL fighters (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/List_of_current_PFL_fighters"
-   },
-   {
     "label": "超RIZIN.6 バンタム級王座戦・下剋上マッチ決定（ゴング格闘技）",
     "labelEn": "Super RIZIN.6 bantamweight title fight and Gekokujo matches set (Gong Kakutogi)",
     "url": "https://gonkaku.jp/articles/25470"
@@ -2243,8 +2368,23 @@
     "label": "ONE SAMURAI 7 日程・配信（BOUTREVIEW）",
     "labelEn": "ONE SAMURAI 7 date and streaming (BOUTREVIEW)",
     "url": "https://www.boutreview.com/3/events/event/270116one"
+   },
+   {
+    "label": "UFCが約10年ぶりに日本大会、3月に名古屋で2大会（ゴング格闘技）",
+    "labelEn": "UFC returns to Japan with two Nagoya events in March (Gong Kakutogi)",
+    "url": "https://gonkaku.jp/articles/25687/outline"
+   },
+   {
+    "label": "ROAD TO UFC新形式・UFC名古屋大会の発表（PR TIMES）",
+    "labelEn": "New ROAD TO UFC format and UFC Nagoya announcement (PR TIMES)",
+    "url": "https://prtimes.jp/main/html/rd/p/000000037.000136712.html"
+   },
+   {
+    "label": "UFC名古屋大会はU-NEXTで見放題ライブ配信（オリコン）",
+    "labelEn": "U-NEXT to stream the UFC Nagoya events live (Oricon)",
+    "url": "https://www.oricon.co.jp/news/2499361/full/"
    }
   ],
-  "updated": "2026-12-12"
+  "updated": "2026-12-13"
  }
 }
