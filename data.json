@@ -794,6 +794,94 @@
    "watchEn": "U-NEXT (exclusive in Japan)"
   },
   {
+   "id": "2026-12-26-deep-osaka-impact-6",
+   "bouts": [
+    {
+     "a": "切嶋龍輝",
+     "aEn": "Ryuki Kirishima",
+     "b": "大空斗",
+     "bEn": "Takuto",
+     "note": "バンタム級・WEST JAPAN バンタム級GP 2026 決勝",
+     "noteEn": "Bantamweight, West Japan Bantamweight GP 2026 final"
+    },
+    {
+     "a": "延命そら",
+     "aEn": "Sora Enmei",
+     "b": "小川道的",
+     "bEn": "Doteki Ogawa",
+     "note": "フェザー級",
+     "noteEn": "Featherweight"
+    },
+    {
+     "a": "松場貴志",
+     "aEn": "Takashi Matsuba",
+     "b": "八尋大輝",
+     "bEn": "Daiki Yahiro",
+     "note": "フライ級",
+     "noteEn": "Flyweight"
+    }
+   ],
+   "category": "domestic",
+   "dateJst": "2026-12-26",
+   "extra": "同じ日の夕方、同じ会場で7th ROUNDも開かれる。配信は未発表。",
+   "extraEn": "The 7th ROUND takes place at the same venue that evening. Streaming not announced yet.",
+   "kind": "DEEP",
+   "order": 20261226.114,
+   "promo": "deep",
+   "status": "confirmed",
+   "timeJst": "11:40",
+   "timeNote": "開場 11:30／オープニングファイト 11:40／本戦 12:00",
+   "timeNoteEn": "Doors 11:30 / Opening fights 11:40 / Main card 12:00",
+   "title": "DEEP OSAKA IMPACT 2026 6th ROUND",
+   "venue": "錦秀会 住吉区民センター大ホール（大阪）",
+   "venueEn": "Kinshukai Sumiyoshi Kumin Center Main Hall (Osaka)",
+   "watch": null
+  },
+  {
+   "id": "2026-12-26-deep-osaka-impact-7",
+   "bouts": [
+    {
+     "a": "ストラッサー起一",
+     "aEn": "Kiichi Kunimoto",
+     "b": "真野アミル",
+     "bEn": "Amiru Mano",
+     "note": "ウェルター級・メインイベント（ストラッサーの地元での復帰戦）",
+     "noteEn": "Welterweight, main event (Kunimoto’s return in his hometown)"
+    },
+    {
+     "a": "堂園悠",
+     "aEn": "Yu Dozono",
+     "b": "矢野武蔵",
+     "bEn": "Musashi Yano",
+     "note": "バンタム級",
+     "noteEn": "Bantamweight"
+    },
+    {
+     "a": "大澤将司",
+     "aEn": "Masashi Osawa",
+     "b": "田中雄大",
+     "bEn": "Yudai Tanaka",
+     "note": "ライト級",
+     "noteEn": "Lightweight"
+    }
+   ],
+   "category": "domestic",
+   "dateJst": "2026-12-26",
+   "extra": "DEEPの2026年最後の大阪大会。同じ日の昼、同じ会場で6th ROUNDも開かれる。配信は未発表。",
+   "extraEn": "DEEP’s last Osaka show of 2026; the 6th ROUND takes place at the same venue earlier that day. Streaming not announced yet.",
+   "kind": "DEEP",
+   "order": 20261226.164,
+   "promo": "deep",
+   "status": "confirmed",
+   "timeJst": "16:40",
+   "timeNote": "開場 16:30／オープニングファイト 16:40／本戦 17:00",
+   "timeNoteEn": "Doors 16:30 / Opening fights 16:40 / Main card 17:00",
+   "title": "DEEP OSAKA IMPACT 2026 7th ROUND",
+   "venue": "錦秀会 住吉区民センター大ホール（大阪）",
+   "venueEn": "Kinshukai Sumiyoshi Kumin Center Main Hall (Osaka)",
+   "watch": null
+  },
+  {
    "id": "2026-12-31-rizin-nye",
    "bouts": [
     {
@@ -886,8 +974,8 @@
    ],
    "category": "rizin",
    "dateJst": "2026-12-31",
-   "extra": "ほかにRIZINバンタム級タイトルマッチ ダニー・サバテロ vs イリスベク・ティレノフ、村元友太郎 vs 山本アーセン、火の鳥 vs 篠塚辰樹、ヒロヤ vs 平本丈、冨澤大智 vs ドンマイ川端など全17試合（オープニングの狼煙三番勝負を含む）。ララミー vs 伊藤裕樹のフライ級王座戦はララミーの負傷で見送り、来年3月ごろの開催を目指す。配信は未発表。",
-   "extraEn": "Also on the 17-bout card, including the three opening “Noroshi” bouts: the RIZIN bantamweight title fight Danny Sabatello vs Yrysbek Tilenov, Yutaro Muramoto vs Erson Yamamoto, Hinotori vs Tatsuki Shinotsuka, Hiroya vs Joe Hiramoto and Daichi Tomizawa vs Donmai Kawabata. The flyweight title fight Laramie vs Yuki Ito is off after Laramie’s injury; RIZIN aims to hold it around March. Streaming not announced yet.",
+   "extra": "ほかにRIZINバンタム級タイトルマッチ ダニー・サバテロ vs イリスベク・ティレノフ、村元友太郎 vs 山本アーセン、火の鳥 vs 篠塚辰樹、ヒロヤ vs 平本丈、冨澤大智 vs ドンマイ川端など全17試合（オープニングの狼煙三番勝負を含む）。ララミー vs 伊藤裕樹のフライ級王座戦はララミーの負傷で見送り、来年3月ごろの開催を目指す。配信は未発表。前王者・伊澤星花の出場は、関原翔さんの事故を受けてRIZINが取りやめた。",
+   "extraEn": "Also on the 17-bout card, including the three opening “Noroshi” bouts: the RIZIN bantamweight title fight Danny Sabatello vs Yrysbek Tilenov, Yutaro Muramoto vs Erson Yamamoto, Hinotori vs Tatsuki Shinotsuka, Hiroya vs Joe Hiramoto and Daichi Tomizawa vs Donmai Kawabata. The flyweight title fight Laramie vs Yuki Ito is off after Laramie’s injury; RIZIN aims to hold it around March. Streaming not announced yet. RIZIN also called off former champion Seika Izawa’s planned appearance after Sho Sekihara’s death.",
    "kind": "RIZIN",
    "order": 20261231.13,
    "status": "confirmed",
@@ -1135,6 +1223,27 @@
    "watch": "U-NEXT"
   },
   {
+   "id": "2027-03-08-lemino-shooto-12",
+   "bouts": [],
+   "category": "domestic",
+   "dateJst": "2027-03-08",
+   "extra": "プロフェッショナル修斗公式戦。対戦カードは未発表。",
+   "extraEn": "A Professional Shooto show. Fight card not announced yet.",
+   "kind": "SHOOTO",
+   "order": 20270308,
+   "promo": "shooto",
+   "status": "confirmed",
+   "timeJst": null,
+   "timeNote": "開始時刻は未発表",
+   "timeNoteEn": "Start time not announced",
+   "title": "Lemino修斗.12",
+   "titleEn": "Lemino Shooto.12",
+   "venue": "東京（会場は未発表）",
+   "venueEn": "Tokyo (venue not announced)",
+   "watch": "Lemino（配信予定）",
+   "watchEn": "Lemino (planned)"
+  },
+  {
    "id": "2027-03-13-breakingdown-23",
    "bouts": [],
    "category": "domestic",
@@ -1178,8 +1287,8 @@
    "bouts": [],
    "category": "abroad",
    "dateJst": "2027-03-28",
-   "extra": "2017年9月のさいたま大会以来、約10年ぶりのUFC日本大会。対戦カードは未発表で、チケットの情報は年明けに発表予定。",
-   "extraEn": "UFC’s first event in Japan since Saitama in September 2017. No fights announced yet; ticket details are due in early January.",
+   "extra": "2017年9月のさいたま大会以来、約10年ぶりのUFC日本大会。対戦カードは未発表で、チケットの情報は年明けに発表予定。プロモーターはAEG Presents。チケットの先行販売はufc.com/japanで事前登録した人が対象。",
+   "extraEn": "UFC’s first event in Japan since Saitama in September 2017. No fights announced yet; ticket details are due in early January. AEG Presents is the promoter, and the ticket presale is for fans who register at ufc.com/japan.",
    "kind": "UFC",
    "order": 20270328,
    "status": "confirmed",
@@ -1749,6 +1858,71 @@
  "videos": [],
  "news": [
   {
+   "id": "2026-12-13-ufc-nagoya-presale",
+   "at": "2026-12-14T06:52:54+09:00",
+   "body": "チケットの詳細は年明けに発表。Fight NightのプロモーターはAEG Presents。先行販売はufc.com/japanで登録した人が対象。",
+   "bodyEn": "Ticket details come after the new year, and fans who sign up at ufc.com/japan get presale access. AEG Presents is promoting the Fight Night.",
+   "date": "2026-12-13",
+   "eventId": "2027-03-28-ufc-nagoya",
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "UFC.com",
+    "url": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years"
+   },
+   "title": "UFC名古屋のチケット先行はUFC公式の事前登録者向け",
+   "titleEn": "UFC Nagoya presale will go to fans who register on UFC’s Japan page"
+  },
+  {
+   "id": "2026-12-13-ufc-337-strickland-imavov",
+   "at": "2026-12-14T06:52:54+09:00",
+   "body": "2/21(日・日本時間)のオーランド大会。セミはホルヘ・マスヴィダル vs マイク・ペリー。",
+   "bodyEn": "The Orlando card is on February 20 (local time). Jorge Masvidal vs Mike Perry is the co-main event.",
+   "date": "2026-12-13",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "booking",
+   "source": {
+    "name": "Khel Now",
+    "url": "https://khelnow.com/ufc/ufc-337-full-card-announced-202612"
+   },
+   "title": "UFC 337はストリックランド vs イマボフ2のミドル級王座戦",
+   "titleEn": "Strickland vs Imavov 2 for the middleweight title headlines UFC 337"
+  },
+  {
+   "id": "2026-12-13-izawa-nye-off",
+   "at": "2026-12-14T06:52:54+09:00",
+   "body": "関原翔さんの死去を受け、榊原CEOが「一旦立ち止まる」と説明。事故検証委員会の設置や救急車の常駐などを行う。",
+   "bodyEn": "After Sho Sekihara’s death, CEO Nobuyuki Sakakibara said the promotion would pause her return. The measures include an independent accident review panel and private ambulances on site.",
+   "date": "2026-12-13",
+   "eventId": "2026-12-31-rizin-nye",
+   "fighterIds": [],
+   "kind": "change",
+   "source": {
+    "name": "BOUTREVIEW",
+    "url": "https://www.boutreview.com/3/news/item_156437.html"
+   },
+   "title": "伊澤星花の大晦日出場をRIZINが取りやめ、安全対策7項目も発表",
+   "titleEn": "RIZIN pulls Seika Izawa from its New Year’s Eve show and announces seven safety measures"
+  },
+  {
+   "id": "2026-12-13-deep-135-new-champions",
+   "at": "2026-12-14T06:52:54+09:00",
+   "body": "ライト級はケンシロウが大原樹理に判定5-0で勝ち7戦無敗で戴冠。女子ストロー級はののかが万智に1R一本勝ち。",
+   "bodyEn": "Kenshiro stayed unbeaten at 7-0 with a unanimous decision over Juri Ohara for the lightweight title, and Nonoka submitted Machi Fukuda in the first round for the women’s strawweight belt.",
+   "date": "2026-12-13",
+   "eventId": "2026-12-13-deep-135",
+   "fighterIds": [],
+   "kind": "result",
+   "source": {
+    "name": "ゴング格闘技",
+    "nameEn": "Gong Kakutogi",
+    "url": "https://gonkaku.jp/articles/25688"
+   },
+   "title": "DEEP 135で王座が2つ移動、ケンシロウとののかが新王者に",
+   "titleEn": "Two DEEP belts change hands at DEEP 135: Kenshiro and Nonoka are the new champions"
+  },
+  {
    "id": "2026-12-13-ufc-nagoya-unext",
    "at": "2026-12-13T16:21:39+09:00",
    "body": "ROAD TO UFCとFight Nightの全試合を日本語実況つきで配信。U-NEXTは名古屋大会の公式パートナー。",
@@ -2247,11 +2421,6 @@
     "url": "https://www.deep2001.com/deep-135/"
    },
    {
-    "label": "DEEP TOKYO IMPACT 2026 6th ROUND（DEEP公式）",
-    "labelEn": "DEEP TOKYO IMPACT 2026 6th ROUND (DEEP official)",
-    "url": "https://www.deep2001.com/deep-tokyo-impact-2026-6th-round/"
-   },
-   {
     "label": "UFCシドニー大会・ROAD TO UFC決勝（UFC.com）",
     "labelEn": "UFC Sydney and the ROAD TO UFC finals (UFC.com)",
     "url": "https://www.ufc.com/news/ufc-fight-night-sydney-main-event-set-quillan-salkilld-face-benoit-saint-denis"
@@ -2307,11 +2476,6 @@
     "url": "https://www.daily.co.jp/ring/2026/11/18/0021047733.shtml"
    },
    {
-    "label": "KINGレイナがBD参戦、宮本禮と対戦（サンケイスポーツ／SmartNews）",
-    "labelEn": "KING Reina joins BreakingDown to face Rei Miyamoto (Sankei Sports / SmartNews)",
-    "url": "https://www.smartnews.com/news/article/5017119538043424616-KING%E3%83%AC%E3%82%A4%E3%83%8A%E3%81%8CBD%E5%8F%82%E6%88%A6%E8%A1%A8%E6%98%8E%E3%80%80%E5%AE%AE%E6%9C%AC%E7%A6%AE%E3%81%A8%E3%81%AE%E5%AF%BE%E6%88%A6%E6%B1%BA%E5%AE%9A"
-   },
-   {
     "label": "超RIZIN.6 全カード（Ultimate Fighting Calendar）",
     "labelEn": "Super RIZIN.6 full card (Ultimate Fighting Calendar)",
     "url": "https://www.ufcalendar.com/events/rizin-2026-12-31"
@@ -2327,11 +2491,6 @@
     "url": "https://middleeasy.com/mma-news/mirko-cro-cop-hatef-moeil-fnc37-february6/"
    },
    {
-    "label": "BreakingDown 22 大会情報（ゴング格闘技）",
-    "labelEn": "BreakingDown 22 event info (Gong Kakutogi)",
-    "url": "https://gonkaku.jp/events/HywQNvKCJv"
-   },
-   {
     "label": "関原翔さん死去、RIZINが発表（Cageside Press）",
     "labelEn": "RIZIN announces the death of Sho Sekihara (Cageside Press)",
     "url": "https://cagesidepress.com/2026/12/01/rizins-sho-sekihara-passes-away-following-slam-knockout/"
@@ -2345,21 +2504,6 @@
     "label": "ONE SAMURAI 7 大会情報（ONE公式）",
     "labelEn": "ONE SAMURAI 7 event page (ONE official)",
     "url": "https://www.onefc.com/jp/events/one-samurai-7/"
-   },
-   {
-    "label": "BreakingDown22 全39試合発表（PR TIMES）",
-    "labelEn": "BreakingDown 22 full 39-bout card (PR TIMES)",
-    "url": "https://prtimes.jp/main/html/rd/p/000000219.000090289.html"
-   },
-   {
-    "label": "DEEP TOKYO IMPACT 6th ROUND 前日計量（DEEP公式）",
-    "labelEn": "DEEP TOKYO IMPACT 6th ROUND weigh-ins (DEEP official)",
-    "url": "https://www.deep2001.com/%e6%b3%a8%e7%9b%ae%e3%81%ae%e4%b8%ad%e5%8b%99%e5%a4%aa%e9%99%bdvs-%e7%9f%b3%e5%9d%82%e7%a9%ba%e5%bf%97%e3%81%ab%e4%b8%ad%e6%9d%91%e5%a4%a7%e4%bb%8bvs%e9%80%8f%e6%9a%89%e9%b7%b9%e3%81%8c%e8%a1%8c/"
-   },
-   {
-    "label": "DEEP 135 IMPACT 前日計量（ゴング格闘技）",
-    "labelEn": "DEEP 135 IMPACT weigh-ins (Gong Kakutogi)",
-    "url": "https://gonkaku.jp/articles/25673"
    },
    {
     "label": "BreakingDown 23 は3月13日に名古屋で（ゴング格闘技）",
@@ -2385,8 +2529,38 @@
     "label": "UFC名古屋大会はU-NEXTで見放題ライブ配信（オリコン）",
     "labelEn": "U-NEXT to stream the UFC Nagoya events live (Oricon)",
     "url": "https://www.oricon.co.jp/news/2499361/full/"
+   },
+   {
+    "label": "DEEP 135 結果・ケンシロウとののかが新王者（ゴング格闘技）",
+    "labelEn": "DEEP 135 results: Kenshiro and Nonoka win titles (Gong Kakutogi)",
+    "url": "https://gonkaku.jp/articles/25688"
+   },
+   {
+    "label": "伊澤星花の大晦日出場取りやめ・安全対策7項目（BOUTREVIEW）",
+    "labelEn": "Izawa pulled from New Year’s Eve; seven safety measures (BOUTREVIEW)",
+    "url": "https://www.boutreview.com/3/news/item_156437.html"
+   },
+   {
+    "label": "UFC 337 対戦カード（Khel Now）",
+    "labelEn": "UFC 337 fight card (Khel Now)",
+    "url": "https://khelnow.com/ufc/ufc-337-full-card-announced-202612"
+   },
+   {
+    "label": "DEEP OSAKA IMPACT 6th・7th ROUND（BOUTREVIEW）",
+    "labelEn": "DEEP OSAKA IMPACT 6th and 7th ROUND (BOUTREVIEW)",
+    "url": "https://www.boutreview.com/3/events/event/261226deep"
+   },
+   {
+    "label": "UFCが10年ぶりに日本へ（UFC.com）",
+    "labelEn": "UFC returns to Japan for the first time in 10 years (UFC.com)",
+    "url": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years"
+   },
+   {
+    "label": "2027年3月の大会一覧（ゴング格闘技）",
+    "labelEn": "March 2027 event list (Gong Kakutogi)",
+    "url": "https://gonkaku.jp/events?event%5Bmonth%5D=3&event%5Byear%5D=2027"
    }
   ],
-  "updated": "2026-12-13"
+  "updated": "2026-12-14"
  }
 }
