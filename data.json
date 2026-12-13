@@ -2175,10 +2175,11 @@
   {
    "id": "tapout-tv",
    "channelId": "UC2IkjyGuHZIoT-gMoBKlnKg",
+   "everyDays": 7,
    "handle": "@tapout-tv",
    "name": "タップアウトTV【総合格闘技】",
    "official": false,
-   "on": false,
+   "on": true,
    "order": 5
   }
  ],
