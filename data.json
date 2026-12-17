@@ -900,8 +900,9 @@
      "b": "ルイス・グスタボ",
      "bEn": "Luiz Gustavo",
      "jp": true,
-     "note": "71kg",
-     "noteEn": "71 kg"
+     "note": "ライト級タイトルマッチ（グスタボが王者）",
+     "noteEn": "Lightweight title fight (Gustavo is the champion)",
+     "title": true
     },
     {
      "a": "鈴木千裕",
@@ -943,6 +944,15 @@
      "noteEn": "Heavyweight GP Japan final"
     },
     {
+     "a": "三井俊希",
+     "aEn": "Shunki Mitsui",
+     "b": "ヴガール・ケラモフ",
+     "bEn": "Vugar Karamov",
+     "jp": true,
+     "note": "下剋上マッチ",
+     "noteEn": "Gekokujo (underdog) match"
+    },
+    {
      "a": "青木真也",
      "aEn": "Shinya Aoki",
      "b": "桜庭大世",
@@ -974,8 +984,8 @@
    ],
    "category": "rizin",
    "dateJst": "2026-12-31",
-   "extra": "ほかにRIZINバンタム級タイトルマッチ ダニー・サバテロ vs イリスベク・ティレノフ、村元友太郎 vs 山本アーセン、火の鳥 vs 篠塚辰樹、ヒロヤ vs 平本丈、冨澤大智 vs ドンマイ川端など全17試合（オープニングの狼煙三番勝負を含む）。ララミー vs 伊藤裕樹のフライ級王座戦はララミーの負傷で見送り、来年3月ごろの開催を目指す。配信は未発表。前王者・伊澤星花の出場は、関原翔さんの事故を受けてRIZINが取りやめた。",
-   "extraEn": "Also on the 17-bout card, including the three opening “Noroshi” bouts: the RIZIN bantamweight title fight Danny Sabatello vs Yrysbek Tilenov, Yutaro Muramoto vs Erson Yamamoto, Hinotori vs Tatsuki Shinotsuka, Hiroya vs Joe Hiramoto and Daichi Tomizawa vs Donmai Kawabata. The flyweight title fight Laramie vs Yuki Ito is off after Laramie’s injury; RIZIN aims to hold it around March. Streaming not announced yet. RIZIN also called off former champion Seika Izawa’s planned appearance after Sho Sekihara’s death.",
+   "extra": "ほかにRIZINバンタム級タイトルマッチ ダニー・サバテロ vs イリスベク・ティレノフ、村元友太郎 vs 山本アーセン、火の鳥 vs 篠塚辰樹、ヒロヤ vs 平本丈、冨澤大智 vs ドンマイ川端、梅野源治 vs 井原良太郎（MMAルール）など全19試合（オープニングの狼煙三番勝負を含む）。ララミー vs 伊藤裕樹のフライ級王座戦はララミーの負傷で見送り、来年3月ごろの開催を目指す。前王者・伊澤星花の出場は、関原翔さんの事故を受けてRIZINが取りやめた。",
+   "extraEn": "Also on the 19-bout card, including the three opening “Noroshi” bouts: the RIZIN bantamweight title fight Danny Sabatello vs Yrysbek Tilenov, Yutaro Muramoto vs Erson Yamamoto, Hinotori vs Tatsuki Shinotsuka, Hiroya vs Joe Hiramoto, Daichi Tomizawa vs Donmai Kawabata and Genji Umeno vs Ryotaro Ihara (MMA rules). The flyweight title fight Laramie vs Yuki Ito is off after Laramie’s injury; RIZIN aims to hold it around March. RIZIN also called off former champion Seika Izawa’s planned appearance after Sho Sekihara’s death.",
    "kind": "RIZIN",
    "order": 20261231.13,
    "status": "confirmed",
@@ -986,7 +996,8 @@
    "titleEn": "Super RIZIN.6: NYE in Nagoya",
    "venue": "バンテリンドーム ナゴヤ（愛知）",
    "venueEn": "Vantelin Dome Nagoya (Aichi)",
-   "watch": null
+   "watch": "PPV：ABEMA",
+   "watchEn": "PPV: ABEMA"
   },
   {
    "id": "2027-01-11-prime-video-boxing-17",
@@ -1035,8 +1046,8 @@
    ],
    "category": "notable",
    "dateJst": "2027-01-16",
-   "extra": "4月のONE SAMURAI 1でホルミルザエフが若松をKOして王座を奪った試合の再戦。ほかにキックボクシングのHyu vs コントラニー・ソー・ソンマイ。",
-   "extraEn": "A rematch of ONE SAMURAI 1 in April, where Kholmirzaev knocked out Wakamatsu to take the belt. Also on the card: Hyu vs Kongthoranee Sor Sommai in kickboxing.",
+   "extra": "4月のONE SAMURAI 1でホルミルザエフが若松をKOして王座を奪った試合の再戦。ほかにMMAストロー級の黒澤亮平 vs 田上こゆる（新旧修斗王者対決）、キックボクシングの陽勇 vs ゴントーラニー、ムエタイ2試合（小森真琴の初参戦など）。",
+   "extraEn": "A rematch of ONE SAMURAI 1 in April, where Kholmirzaev knocked out Wakamatsu to take the belt. Also on the card: Ryohei Kurosawa vs Koyuru Tagami at strawweight MMA (former vs. current Shooto champion), Hyu vs Kongthoranee Sor Sommai in kickboxing, and two Muay Thai bouts, including Makoto Komori’s ONE debut.",
    "kind": "ONE",
    "order": 20270116.173,
    "status": "confirmed",
@@ -1044,8 +1055,8 @@
    "timeNote": "開場 16:00／開始 17:30",
    "timeNoteEn": "Doors 16:00 / Start 17:30",
    "title": "ONE SAMURAI 7",
-   "venue": "大田区総合体育館（東京）",
-   "venueEn": "Ota City General Gymnasium (Tokyo)",
+   "venue": "EBARA WAVEアリーナおおた（旧・大田区総合体育館、東京）",
+   "venueEn": "EBARA WAVE Arena Ota (formerly Ota City General Gymnasium, Tokyo)",
    "watch": "U-NEXT"
   },
   {
@@ -1858,6 +1869,108 @@
  "videos": [],
  "news": [
   {
+   "id": "2026-12-16-ufc-kazakhstan",
+   "at": "2026-12-17T23:55:00+09:00",
+   "body": "TKOとカザフスタン政府が複数年の契約を結び、2大会を開く。日程と会場は2027年初めに発表予定。",
+   "bodyEn": "TKO and Kazakhstan’s sports ministry signed a multi-year deal for two Fight Night events. Dates and venues are due in early 2027.",
+   "date": "2026-12-16",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "topic",
+   "source": {
+    "name": "EssentiallySports",
+    "url": "https://www.essentiallysports.com/ufc-mma-news-dana-white-announces-ufc-s-major-kazakhstan-move-with-fight-night-card-planned-for-two-thousand-twenty-seven/"
+   },
+   "title": "UFCがカザフスタン進出へ、2027年にアルマトイでFight Night",
+   "titleEn": "UFC heads to Kazakhstan, with a Fight Night in Almaty planned for 2027"
+  },
+  {
+   "id": "2026-12-15-rizin-nye-two-added",
+   "at": "2026-12-17T23:55:00+09:00",
+   "body": "下剋上マッチ第3弾は三井俊希 vs ヴガール・ケラモフ。梅野 vs 井原はMMAルール。全19試合に。",
+   "bodyEn": "The third Gekokujo match is Shunki Mitsui vs Vugar Karamov, and Umeno vs Ihara is under MMA rules. The card now has 19 bouts.",
+   "date": "2026-12-15",
+   "eventId": "2026-12-31-rizin-nye",
+   "fighterIds": [],
+   "kind": "booking",
+   "source": {
+    "name": "オリコンニュース",
+    "nameEn": "ORICON NEWS",
+    "url": "https://www.oricon.co.jp/news/2499982/full/"
+   },
+   "title": "超RIZIN.6に2試合追加、梅野源治 vs 井原良太郎など",
+   "titleEn": "Two bouts added to Super RIZIN.6, including Genji Umeno vs Ryotaro Ihara"
+  },
+  {
+   "id": "2026-12-15-rizin-nye-asakura-title",
+   "at": "2026-12-17T23:55:00+09:00",
+   "body": "大晦日の名古屋大会。王者グスタボの強い希望で、71kg契約からRIZINライト級タイトルマッチに変わった。",
+   "bodyEn": "At Gustavo’s own request, the New Year’s Eve bout in Nagoya is now for his RIZIN lightweight title.",
+   "date": "2026-12-15",
+   "eventId": "2026-12-31-rizin-nye",
+   "fighterIds": [],
+   "kind": "change",
+   "source": {
+    "name": "オリコンニュース",
+    "nameEn": "ORICON NEWS",
+    "url": "https://www.oricon.co.jp/news/2499982/full/"
+   },
+   "title": "朝倉未来 vs グスタボがライト級タイトル戦に、超RIZIN.6",
+   "titleEn": "Mikuru Asakura vs Luiz Gustavo becomes a lightweight title fight at Super RIZIN.6"
+  },
+  {
+   "id": "2026-12-14-ufc-336-main-card",
+   "at": "2026-12-17T23:55:00+09:00",
+   "body": "1/31(日・日本時間)のトロント大会。セミは暫定ウェルター級王座戦プラテス vs モラレス、ゲーブル・スティーブソンも出場。",
+   "bodyEn": "Toronto, January 31 Japan time. Prates vs Morales for the interim welterweight title is the co-main, and Gable Steveson also fights.",
+   "date": "2026-12-14",
+   "eventId": "2027-01-30-ufc-336",
+   "fighterIds": [
+    "kape"
+   ],
+   "kind": "event",
+   "source": {
+    "name": "MMA Fighting",
+    "url": "https://www.mmafighting.com/ufc/526318/ufc-336-main-card-announced"
+   },
+   "title": "UFC 336のメインカード決定、ケイプがヴァンのフライ級王座に挑戦",
+   "titleEn": "UFC 336 main card set, led by Manel Kape’s flyweight title shot against Joshua Van"
+  },
+  {
+   "id": "2026-12-14-pancrase-369-order",
+   "at": "2026-12-17T23:55:00+09:00",
+   "body": "12/20(日)立川。フェザー級王座統一戦がメイン、セミはライト級王座戦バルボーザ vs 神谷大智。全14試合、U-NEXT配信。",
+   "bodyEn": "Sunday, December 20 in Tachikawa: the featherweight title unification headlines, and Barbosa vs Kamiya for the lightweight title is the co-main. 14 bouts, live on U-NEXT.",
+   "date": "2026-12-14",
+   "eventId": "2026-12-20-pancrase-369",
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "ゴング格闘技",
+    "nameEn": "Gong Kakutogi",
+    "url": "https://gonkaku.jp/articles/25694"
+   },
+   "title": "PANCRASE 369の試合順決定、メインは栁川唯人 vs ラジャボフ",
+   "titleEn": "PANCRASE 369 bout order set, with Yanagawa vs Rajabov in the main event"
+  },
+  {
+   "id": "2026-12-14-one-samurai-7-kurosawa-tagami",
+   "at": "2026-12-17T23:55:00+09:00",
+   "body": "1/16の東京大会、ストロー級MMA 5分3R。ムエタイでは小森真琴の初参戦なども決まった。",
+   "bodyEn": "A strawweight MMA bout on January 16 in Tokyo. Makoto Komori’s ONE debut in Muay Thai was also added.",
+   "date": "2026-12-14",
+   "eventId": "2027-01-16-one-samurai-7",
+   "fighterIds": [],
+   "kind": "booking",
+   "source": {
+    "name": "ゴング格闘技",
+    "nameEn": "Gong Kakutogi",
+    "url": "https://gonkaku.jp/articles/25695"
+   },
+   "title": "ONE SAMURAI 7で黒澤亮平 vs 田上こゆる、新旧修斗王者が対戦",
+   "titleEn": "Ryohei Kurosawa vs Koyuru Tagami, a clash of Shooto champions, set for ONE SAMURAI 7"
+  },
+  {
    "id": "2026-12-13-ufc-nagoya-presale",
    "at": "2026-12-14T06:52:54+09:00",
    "body": "チケットの詳細は年明けに発表。Fight NightのプロモーターはAEG Presents。先行販売はufc.com/japanで登録した人が対象。",
@@ -2366,11 +2479,6 @@
     "url": "https://www.espn.com/mma/story/_/id/49497896/pfl-mvp-mma-merger-jake-paul-nakisa-bidarian"
    },
    {
-    "label": "トフィック・ムサエフの戦績（Ultimate Fighting Calendar）",
-    "labelEn": "Tofiq Musayev’s record (Ultimate Fighting Calendar)",
-    "url": "https://www.ufcalendar.com/fighters/tofiq-musayev"
-   },
-   {
     "label": "RIZIN NYE in Nagoya（RIZIN.TV）",
     "labelEn": "RIZIN NYE in Nagoya (RIZIN.TV)",
     "url": "https://watch.rizin.tv/products/rizin-nye-in-nagoya"
@@ -2416,11 +2524,6 @@
     "url": "https://cagesidepress.com/2026/10/24/prates-vs-morales-for-interim-gold-van-vs-kape-announced-for-ufc-336/"
    },
    {
-    "label": "DEEP 135 IMPACT・知名 vs 新井は延期（DEEP公式）",
-    "labelEn": "DEEP 135 IMPACT; China vs Arai postponed (DEEP official)",
-    "url": "https://www.deep2001.com/deep-135/"
-   },
-   {
     "label": "UFCシドニー大会・ROAD TO UFC決勝（UFC.com）",
     "labelEn": "UFC Sydney and the ROAD TO UFC finals (UFC.com)",
     "url": "https://www.ufc.com/news/ufc-fight-night-sydney-main-event-set-quillan-salkilld-face-benoit-saint-denis"
@@ -2444,16 +2547,6 @@
     "label": "UFC 336（UFC.com）",
     "labelEn": "UFC 336 (UFC.com)",
     "url": "https://www.ufc.com/event/ufc-336"
-   },
-   {
-    "label": "LEGEND FIGHT 決勝はBD22（デイリー）",
-    "labelEn": "LEGEND FIGHT final at BreakingDown 22 (Daily Sports)",
-    "url": "https://www.daily.co.jp/ring/2026/10/31/0020988289.shtml"
-   },
-   {
-    "label": "大会一覧（ゴング格闘技）",
-    "labelEn": "Event list (Gong Kakutogi)",
-    "url": "https://gonkaku.jp/events"
    },
    {
     "label": "超RIZIN.6 バンタム級王座戦・下剋上マッチ決定（ゴング格闘技）",
@@ -2531,11 +2624,6 @@
     "url": "https://www.oricon.co.jp/news/2499361/full/"
    },
    {
-    "label": "DEEP 135 結果・ケンシロウとののかが新王者（ゴング格闘技）",
-    "labelEn": "DEEP 135 results: Kenshiro and Nonoka win titles (Gong Kakutogi)",
-    "url": "https://gonkaku.jp/articles/25688"
-   },
-   {
     "label": "伊澤星花の大晦日出場取りやめ・安全対策7項目（BOUTREVIEW）",
     "labelEn": "Izawa pulled from New Year’s Eve; seven safety measures (BOUTREVIEW)",
     "url": "https://www.boutreview.com/3/news/item_156437.html"
@@ -2556,11 +2644,31 @@
     "url": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years"
    },
    {
-    "label": "2027年3月の大会一覧（ゴング格闘技）",
-    "labelEn": "March 2027 event list (Gong Kakutogi)",
-    "url": "https://gonkaku.jp/events?event%5Bmonth%5D=3&event%5Byear%5D=2027"
+    "label": "超RIZIN.6 追加2試合・朝倉未来 vs グスタボはタイトル戦に（オリコン）",
+    "labelEn": "Super RIZIN.6 adds two bouts; Asakura vs Gustavo becomes a title fight (ORICON)",
+    "url": "https://www.oricon.co.jp/news/2499982/full/"
+   },
+   {
+    "label": "ONE SAMURAI 7 黒澤 vs 田上（ゴング格闘技）",
+    "labelEn": "Kurosawa vs Tagami at ONE SAMURAI 7 (Gong Kakutogi)",
+    "url": "https://gonkaku.jp/articles/25695"
+   },
+   {
+    "label": "PANCRASE 369 全試合順（ゴング格闘技）",
+    "labelEn": "PANCRASE 369 bout order (Gong Kakutogi)",
+    "url": "https://gonkaku.jp/articles/25694"
+   },
+   {
+    "label": "UFC 336 メインカード（MMA Fighting）",
+    "labelEn": "UFC 336 main card (MMA Fighting)",
+    "url": "https://www.mmafighting.com/ufc/526318/ufc-336-main-card-announced"
+   },
+   {
+    "label": "UFCのカザフスタン大会計画（EssentiallySports）",
+    "labelEn": "UFC’s Kazakhstan plans (EssentiallySports)",
+    "url": "https://www.essentiallysports.com/ufc-mma-news-dana-white-announces-ufc-s-major-kazakhstan-move-with-fight-night-card-planned-for-two-thousand-twenty-seven/"
    }
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-17"
  }
 }
