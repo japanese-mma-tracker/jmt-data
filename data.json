@@ -778,8 +778,8 @@
    ],
    "category": "domestic",
    "dateJst": "2026-12-20",
-   "extra": "PANCRASEの2026年最終戦。タイトルマッチ3試合。",
-   "extraEn": "PANCRASE’s last show of 2026, with three title fights.",
+   "extra": "PANCRASEの2026年最終戦。タイトルマッチ3試合。12/19の前日計量で、タイトルマッチの6選手は全員パスした。",
+   "extraEn": "PANCRASE’s last show of 2026, with three title fights. All six title-fight competitors made weight at the December 19 weigh-ins.",
    "kind": "PANCRASE",
    "order": 20261220.133,
    "promo": "pancrase",
@@ -2667,8 +2667,13 @@
     "label": "UFCのカザフスタン大会計画（EssentiallySports）",
     "labelEn": "UFC’s Kazakhstan plans (EssentiallySports)",
     "url": "https://www.essentiallysports.com/ufc-mma-news-dana-white-announces-ufc-s-major-kazakhstan-move-with-fight-night-card-planned-for-two-thousand-twenty-seven/"
+   },
+   {
+    "label": "PANCRASE 369 前日計量（イーファイト）",
+    "labelEn": "PANCRASE 369 weigh-ins (eFight)",
+    "url": "https://efight.jp/news-20261219_1764303"
    }
   ],
-  "updated": "2026-12-17"
+  "updated": "2026-12-19"
  }
 }
