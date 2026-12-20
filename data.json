@@ -1325,7 +1325,9 @@
    "note": "2026年5月にUFCフライ級王座へ挑戦し、王者ジョシュア・ヴァンに5R TKO負け。",
    "noteEn": "Challenged for the UFC flyweight title in May 2026 and lost to champion Joshua Van by TKO in the 5th round.",
    "order": 1,
-   "promo": "UFC"
+   "promo": "UFC",
+   "wiki": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E8%89%AF%E9%81%94%E9%83%8E",
+   "wikiEn": "https://en.wikipedia.org/wiki/Tatsuro_Taira"
   },
   {
    "id": "horiguchi",
@@ -1337,7 +1339,9 @@
    "note": "6月にマネル・ケイプにTKO負け。11月21日（現地）のカタール大会でアスー・アルマバエフに判定3-0で勝ち、UFC通算10勝目。試合後「ケイプかヴァン、勝った方に挑戦」と王座挑戦を希望。",
    "noteEn": "Lost to Manel Kape by TKO in June. Beat Asu Almabayev by unanimous decision in Qatar on November 21 (local date) for his 10th UFC win, then asked for a title shot against “Kape or Van, whoever wins.”",
    "order": 2,
-   "promo": "UFC"
+   "promo": "UFC",
+   "wiki": "https://ja.wikipedia.org/wiki/%E5%A0%80%E5%8F%A3%E6%81%AD%E5%8F%B8",
+   "wikiEn": "https://en.wikipedia.org/wiki/Kyoji_Horiguchi"
   },
   {
    "id": "asakura",
@@ -1349,7 +1353,9 @@
    "note": "バンタム級でUFC2連勝中。8月の上海大会でアオリ・チロンに2R TKO勝ち。",
    "noteEn": "On a two-fight UFC win streak at bantamweight. Stopped Aoriqileng by TKO in the 2nd round in Shanghai in August.",
    "order": 3,
-   "promo": "UFC"
+   "promo": "UFC",
+   "wiki": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E5%80%89%E6%B5%B7",
+   "wikiEn": "https://en.wikipedia.org/wiki/Kai_Asakura"
   },
   {
    "id": "tsuruya",
@@ -1361,7 +1367,8 @@
    "note": "ROAD TO UFC シーズン2のフライ級優勝者。8月の上海大会でケビン・ボルハスに1R一本勝ち。",
    "noteEn": "Flyweight winner of ROAD TO UFC Season 2. Submitted Kevin Borjas in the 1st round in Shanghai in August.",
    "order": 4,
-   "promo": "UFC"
+   "promo": "UFC",
+   "wiki": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E5%B1%8B%E6%80%9C"
   },
   {
    "id": "nakamura-rinya",
@@ -1373,7 +1380,9 @@
    "note": "9月、約1年ぶりの復帰戦でブレイディ・ヒースタンドに2R一本負け。",
    "noteEn": "Back after about a year out in September, he was submitted by Brady Hiestand in the 2nd round.",
    "order": 5,
-   "promo": "UFC"
+   "promo": "UFC",
+   "wiki": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E5%80%AB%E4%B9%9F_(%E6%A0%BC%E9%97%98%E5%AE%B6)",
+   "wikiEn": "https://en.wikipedia.org/wiki/Rinya_Nakamura"
   },
   {
    "id": "nakamura-keiichiro",
@@ -1385,7 +1394,8 @@
    "note": "ROAD TO UFC シーズン4のフェザー級優勝者。11月7日（現地）のラスベガス大会でオリー・シュミッドに判定0-3で敗れた。次戦は未定。",
    "noteEn": "Featherweight winner of ROAD TO UFC Season 4. Lost to Ollie Schmid by unanimous decision in Las Vegas on November 7 (local date). Next fight not set.",
    "order": 6,
-   "promo": "UFC"
+   "promo": "UFC",
+   "wiki": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E4%BA%AC%E4%B8%80%E9%83%8E"
   },
   {
    "id": "mizuki",
@@ -1397,7 +1407,9 @@
    "note": "UFC女子ストロー級15位。2025年10月にジャクリーン・アモリムに判定勝ち。",
    "noteEn": "No. 15 in the UFC women’s strawweight rankings. Beat Jaqueline Amorim by decision in October 2025.",
    "order": 7,
-   "promo": "UFC"
+   "promo": "UFC",
+   "wiki": "https://ja.wikipedia.org/wiki/%E9%AD%85%E6%B4%A5%E5%B8%8C",
+   "wikiEn": "https://en.wikipedia.org/wiki/Mizuki_Inoue"
   },
   {
    "id": "suzuki-takaya",
@@ -1436,7 +1448,9 @@
    "noteEn": "Lost his September 27 rematch with WBC champion Takuma Inoue on points. His comeback is a 10-round non-title fight with former WBA champion Antonio Vargas at Toyota Arena Tokyo on January 11, 2027.",
    "order": 10,
    "promo": "ボクシング",
-   "promoEn": "Boxing"
+   "promoEn": "Boxing",
+   "wiki": "https://ja.wikipedia.org/wiki/%E9%82%A3%E9%A0%88%E5%B7%9D%E5%A4%A9%E5%BF%83",
+   "wikiEn": "https://en.wikipedia.org/wiki/Tenshin_Nasukawa"
   },
   {
    "id": "prochazka",
@@ -1449,7 +1463,9 @@
    "noteEn": "RIZIN’s first light heavyweight champion, and later UFC light heavyweight champion too. Lost twice in a row in 2026: knocked out by Carlos Ulberg in the 1st round at UFC 327 in April, and by unbeaten Navajo Stirling in the 2nd round in Qatar on November 21 (local date).",
    "order": 11,
    "origin": "rizin",
-   "promo": "UFC"
+   "promo": "UFC",
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%97%E3%83%AD%E3%83%8F%E3%83%BC%E3%82%B9%E3%82%AB",
+   "wikiEn": "https://en.wikipedia.org/wiki/Ji%C5%99%C3%AD_Proch%C3%A1zka"
   },
   {
    "id": "kape",
@@ -1462,7 +1478,9 @@
    "noteEn": "Beat Kai Asakura on New Year’s Eve 2019 to become RIZIN bantamweight champion. Has four straight KO wins in the UFC, including over Kyoji Horiguchi in June. Challenges champion Joshua Van at UFC 336 on January 30, 2027.",
    "order": 12,
    "origin": "rizin",
-   "promo": "UFC"
+   "promo": "UFC",
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%8D%E3%83%AB%E3%83%BB%E3%82%B1%E3%82%A4%E3%83%97",
+   "wikiEn": "https://en.wikipedia.org/wiki/Manel_Kape"
   },
   {
    "id": "goto-joji",
@@ -1475,7 +1493,8 @@
    "noteEn": "Came over from RIZIN and beat former Bellator champion Sergio Pettis by unanimous decision at PFL Dubai on November 14 (local date). Next fight not set.",
    "order": 13,
    "promo": "RIZIN・PFL",
-   "promoEn": "RIZIN · PFL"
+   "promoEn": "RIZIN · PFL",
+   "wiki": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E8%97%A4%E4%B8%88%E6%B2%BB"
   },
   {
    "id": "musayev",
@@ -1488,7 +1507,9 @@
    "noteEn": "Won the 2019 RIZIN lightweight Grand Prix. Two UFC wins in 2026: a decision over Ignacio Bahamondes in March and a 2nd-round TKO of Ľudovít Klein in August. Next fight not set.",
    "order": 14,
    "origin": "rizin",
-   "promo": "UFC"
+   "promo": "UFC",
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%83%A0%E3%82%B5%E3%82%A8%E3%83%95",
+   "wikiEn": "https://en.wikipedia.org/wiki/Tofiq_Musayev"
   },
   {
    "id": "kazama",
@@ -1500,7 +1521,8 @@
    "note": "2025年8月のラスベガス大会でイライジャ・スミスに1R KO負け。2027年1月16日（現地）のUFCダラス大会でジョン・ガーザと対戦する。",
    "noteEn": "Knocked out by Elijah Smith in the 1st round in Las Vegas in August 2025. Faces John Garza at UFC Dallas on January 16, 2027 (local date).",
    "order": 15,
-   "promo": "UFC"
+   "promo": "UFC",
+   "wiki": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E9%96%93%E6%95%8F%E8%87%A3"
   },
   {
    "id": "inoue-naoki",
@@ -1513,7 +1535,9 @@
    "noteEn": "Former RIZIN bantamweight champion. Came over from RIZIN and beat 2025 PFL World Tournament winner Marcirley Alves by split decision at PFL Brussels in May. Next fight not set.",
    "order": 16,
    "promo": "RIZIN・PFL",
-   "promoEn": "RIZIN · PFL"
+   "promoEn": "RIZIN · PFL",
+   "wiki": "https://ja.wikipedia.org/wiki/%E4%BA%95%E4%B8%8A%E7%9B%B4%E6%A8%B9_(%E6%A0%BC%E9%97%98%E5%AE%B6)",
+   "wikiEn": "https://en.wikipedia.org/wiki/Naoki_Inoue"
   },
   {
    "id": "watanabe-kana",
@@ -1525,7 +1549,9 @@
    "note": "PFLでは5勝5敗。4月のシカゴ大会でパウリナ・ヴィシニェフスカに2R TKO負け。次戦は未定。",
    "noteEn": "5-5 in the PFL. Lost to Paulina Wiśniewska by TKO in the 2nd round in Chicago in April. Next fight not set.",
    "order": 17,
-   "promo": "PFL"
+   "promo": "PFL",
+   "wiki": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E8%BE%BA%E8%8F%AF%E5%A5%88",
+   "wikiEn": "https://en.wikipedia.org/wiki/Kana_Watanabe"
   },
   {
    "id": "sasuke",
@@ -1537,7 +1563,8 @@
    "note": "第11代修斗世界フェザー級王者。PFLと複数年の独占契約を結び、5月のブリュッセル大会でデビューしたが、アサエル・アジュージに2R KO負け。次戦は未定。",
    "noteEn": "The 11th Shooto world featherweight champion. Signed a multi-fight exclusive deal with the PFL and debuted in Brussels in May, but was knocked out by Asaël Adjoudj in the 2nd round. Next fight not set.",
    "order": 18,
-   "promo": "PFL"
+   "promo": "PFL",
+   "wiki": "https://ja.wikipedia.org/wiki/SASUKE_(%E6%A0%BC%E9%97%98%E5%AE%B6)"
   },
   {
    "id": "wakamatsu",
@@ -1549,7 +1576,9 @@
    "note": "2025年にONEフライ級MMA王者になったが、2026年4月のONE SAMURAI 1でアバズベク・ホルミルザエフに2R KO負けし王座を失った。9月のONE SAMURAI 3でウィリー・ファン・ローエンにTKO勝ち。2027年1月16日のONE SAMURAI 7でホルミルザエフとの王座再戦が決まった。",
    "noteEn": "Became ONE flyweight MMA champion in 2025, then lost the belt to Avazbek Kholmirzaev by KO in the 2nd round at ONE SAMURAI 1 in April 2026. Beat Willie van Rooyen by TKO at ONE SAMURAI 3 in September. Gets a title rematch with Kholmirzaev at ONE SAMURAI 7 on January 16, 2027.",
    "order": 19,
-   "promo": "ONE"
+   "promo": "ONE",
+   "wiki": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E6%9D%BE%E4%BD%91%E5%BC%A5",
+   "wikiEn": "https://en.wikipedia.org/wiki/Yuya_Wakamatsu"
   },
   {
    "id": "sawada",
@@ -1561,7 +1590,9 @@
    "note": "元修斗アトム級王者。2026年は1月にナタリー・サルセドに判定勝ち、4月のONE SAMURAI 1で三浦彩佳に1R一本勝ち。12月2日のONE SAMURAI 6でONEアトム級MMA王座決定戦に臨む予定だったが、相手ニコラカコスの負傷欠場で試合は中止。ONEは後日の再設定を予定。",
    "noteEn": "Former Shooto atomweight champion. In 2026 she beat Natalie Salcedo by decision in January and submitted Ayaka Miura in the 1st round at ONE SAMURAI 1 in April. Her ONE atomweight MMA title fight at ONE SAMURAI 6 on December 2 was called off when opponent Nikolakakos withdrew injured; ONE plans to reschedule it.",
    "order": 20,
-   "promo": "ONE"
+   "promo": "ONE",
+   "wiki": "https://ja.wikipedia.org/wiki/%E6%BE%A4%E7%94%B0%E5%8D%83%E5%84%AA",
+   "wikiEn": "https://en.wikipedia.org/wiki/Chihiro_Sawada"
   },
   {
    "id": "yamakita",
@@ -1573,7 +1604,9 @@
    "note": "5連勝でONEストロー級MMA王座に挑戦したが、11月18日のONE SAMURAI 5で王者ジョシュア・パシオに4R一本負け。次戦は未定。",
    "noteEn": "Earned a ONE strawweight MMA title shot with five straight wins, but was submitted by champion Joshua Pacio in the 4th round at ONE SAMURAI 5 on November 18. Next fight not set.",
    "order": 21,
-   "promo": "ONE"
+   "promo": "ONE",
+   "wiki": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8C%97%E6%B8%93%E4%BA%BA",
+   "wikiEn": "https://en.wikipedia.org/wiki/Keito_Yamakita"
   },
   {
    "id": "minowa",
@@ -1585,7 +1618,8 @@
    "note": "元修斗ストロー級王者。9月のONE SAMURAI 3で宮澤雄大に判定勝ち。12月2日のONE SAMURAI 6ではファビオ・ヘンリケに3R一本勝ち。次戦は未定。",
    "noteEn": "Former Shooto strawweight champion. Beat Yudai Miyazawa by decision at ONE SAMURAI 3 in September, then submitted Fabio Henrique in the 3rd round at ONE SAMURAI 6 on December 2. Next fight not set.",
    "order": 22,
-   "promo": "ONE"
+   "promo": "ONE",
+   "wiki": "https://ja.wikipedia.org/wiki/%E7%AE%95%E8%BC%AA%E3%81%B2%E3%82%8D%E3%81%B0"
   },
   {
    "id": "wada",
@@ -1597,7 +1631,8 @@
    "note": "元DEEPフライ級王者。4月のONE SAMURAI 1で伊藤盛一郎に判定2-1で勝ったが、11月18日のONE SAMURAI 5では元王者ジャレッド・ブルックスに判定1-2で敗れた。次戦は未定。",
    "noteEn": "Former DEEP flyweight champion. Beat Seiichiro Ito by split decision at ONE SAMURAI 1 in April, but lost to former champion Jarred Brooks by split decision at ONE SAMURAI 5 on November 18. Next fight not set.",
    "order": 23,
-   "promo": "ONE"
+   "promo": "ONE",
+   "wiki": "https://ja.wikipedia.org/wiki/%E5%92%8C%E7%94%B0%E7%AB%9C%E5%85%89"
   },
   {
    "id": "hirata",
@@ -1609,7 +1644,9 @@
    "note": "10月のONE SAMURAI 4でジヒン・ラズワンに判定3-0で勝った。次戦は未定。",
    "noteEn": "Beat Jihin Radzuan by unanimous decision at ONE SAMURAI 4 in October. Next fight not set.",
    "order": 24,
-   "promo": "ONE"
+   "promo": "ONE",
+   "wiki": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%94%B0%E6%A8%B9",
+   "wikiEn": "https://en.wikipedia.org/wiki/Itsuki_Hirata"
   },
   {
    "id": "miura",
@@ -1621,7 +1658,8 @@
    "note": "元ONE女子ストロー級MMA世界王座挑戦者。2026年は4月のONE SAMURAI 1で澤田千優に1R一本負け、7月にヴィクトリア・ソウザに判定負け。次戦は未定。",
    "noteEn": "Former ONE women’s strawweight MMA world title challenger. In 2026 she was submitted by Chihiro Sawada in the 1st round at ONE SAMURAI 1 in April, then lost to Victoria Souza by decision in July. Next fight not set.",
    "order": 25,
-   "promo": "ONE"
+   "promo": "ONE",
+   "wiki": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%B5%A6%E5%BD%A9%E4%BD%B3"
   },
   {
    "id": "orii",
@@ -1646,7 +1684,9 @@
    "noteEn": "Won the 2016 RIZIN openweight Grand Prix. Retired after beating Roy Nelson by decision at Bellator in February 2019, partly because of a stroke. Returns to MMA after about eight years at FNC 37 on February 6, 2027 (local date).",
    "order": 27,
    "origin": "rizin",
-   "promo": "FNC"
+   "promo": "FNC",
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%AB%E3%82%B3%E3%83%BB%E3%82%AF%E3%83%AD%E3%82%B3%E3%83%83%E3%83%97",
+   "wikiEn": "https://en.wikipedia.org/wiki/Mirko_Cro_Cop"
   }
  ],
  "results": [

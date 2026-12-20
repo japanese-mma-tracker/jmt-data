@@ -3,7 +3,8 @@
 usage: python3 scripts/export.py <export dir> data.json
 
 <export dir> is what ArtifactData list/get with out_dir writes:
-  events/*.json, fighters/*.json, results/*.json, meta/info.json, and (each may be missing)
+  events/*.json, fighters/*.json (with wiki / wikiEn: the fighter's Wikipedia pages), results/*.json, meta/info.json,
+  and (each may be missing)
   videos/*.json, news/*.json (the news tab: facts the update checked, in our own words) and
   channels/*.json (the YouTube channels whose new videos mma-from.jp adds to the data it serves).
 Each file is one document; its file name (without .json) is the document id.
@@ -84,6 +85,22 @@ def news_rows(src):
     return keep[:NEWS_MAX]
 
 
+WIKI = {"wiki": re.compile(r"^https://ja\.wikipedia\.org/wiki/[^\s\"'<>]+$"), "wikiEn": re.compile(r"^https://en\.wikipedia\.org/wiki/[^\s\"'<>]+$")}
+
+
+def fighter_rows(src):
+    """The fighters; a Wikipedia link (wiki: Japanese, wikiEn: English) that is not a plain https link to that
+    Wikipedia is left out (and named), the fighter stays."""
+    out = []
+    for f in sorted(rows(src, "fighters"), key=order):
+        for k, ok in WIKI.items():
+            if k in f and not (isinstance(f[k], str) and ok.match(f[k])):
+                print(f"fighter {f['id']}: {k} left out ({f[k]!r})", file=sys.stderr)
+                del f[k]
+        out.append(f)
+    return out
+
+
 def channel_rows(src):
     ok = re.compile(r"^UC[A-Za-z0-9_-]{22}$")
     return sorted([c for c in rows(src, "channels") if ok.match(str(c.get("channelId", ""))) and isinstance(c.get("name"), str)], key=order)
@@ -96,7 +113,7 @@ def main():
     meta = json.load(open(os.path.join(src, "meta", "info.json"), encoding="utf-8"))
     data = {
         "events": sorted(rows(src, "events"), key=order),
-        "fighters": sorted(rows(src, "fighters"), key=order),
+        "fighters": fighter_rows(src),
         "results": sorted(rows(src, "results"), key=order, reverse=True),
         "videos": rows(src, "videos"),
         "news": news_rows(src),
