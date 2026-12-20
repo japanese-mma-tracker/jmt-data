@@ -1687,9 +1687,38 @@
    "promo": "FNC",
    "wiki": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%AB%E3%82%B3%E3%83%BB%E3%82%AF%E3%83%AD%E3%82%B3%E3%83%83%E3%83%97",
    "wikiEn": "https://en.wikipedia.org/wiki/Mirko_Cro_Cop"
+  },
+  {
+   "id": "ham-seohee",
+   "division": "女子ストロー級",
+   "divisionEn": "Women’s Strawweight",
+   "en": "Seo Hee Ham",
+   "group": "alum",
+   "name": "ハム・ソヒ",
+   "note": "元RIZIN王者。2026年12月19日のZFN 05（韓国・仁川）で3年3か月ぶりに試合をし、ケイト・ロータスに判定2-0で勝った。次戦は未定。",
+   "noteEn": "Former RIZIN champion. Fought for the first time in three years and three months at ZFN 05 in Incheon, South Korea on December 19, 2026, beating Kate Lotus by majority decision. Next fight not set.",
+   "order": 28,
+   "origin": "rizin",
+   "promo": "ZFN",
+   "wiki": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%A0%E3%83%BB%E3%82%BD%E3%83%92",
+   "wikiEn": "https://en.wikipedia.org/wiki/Seo_Hee_Ham"
   }
  ],
  "results": [
+  {
+   "id": "2026-12-19-ham-seohee",
+   "date": "2026-12-19",
+   "event": "ZFN 05（韓国・仁川）",
+   "eventEn": "ZFN 05 (Incheon, South Korea)",
+   "fighter": "ハム・ソヒ",
+   "fighterEn": "Seo Hee Ham",
+   "method": "判定 2-0",
+   "methodEn": "Majority decision",
+   "opponent": "ケイト・ロータス",
+   "opponentEn": "Kate Lotus",
+   "order": 20261219,
+   "outcome": "W"
+  },
   {
    "id": "2026-12-02-orii",
    "date": "2026-12-02",
@@ -1909,6 +1938,58 @@
  "videos": [],
  "news": [
   {
+   "id": "2026-12-20-shooto-ryoga-defends",
+   "at": "2026-12-21T06:57:35+09:00",
+   "body": "12/20の大阪大会のメイン。再戦を5R 2:37のTKOで制した亮我は、3月のUFC日本大会への出場を希望した。",
+   "bodyEn": "In the December 20 main event in Osaka, Arimoto won the rematch by TKO at 2:37 of round 5, then asked for a spot on UFC’s March card in Japan.",
+   "date": "2026-12-20",
+   "eventId": "2026-12-20-shooto-osaka",
+   "fighterIds": [],
+   "kind": "result",
+   "source": {
+    "name": "MMAPLANET",
+    "url": "https://mmaplanet.jp/2979/"
+   },
+   "title": "修斗世界フライ級王者・亮我が初防衛、高岡宏気を5RでTKO",
+   "titleEn": "Shooto flyweight champion Ryoga Arimoto defends his title with a fifth-round TKO of Hiroki Takaoka"
+  },
+  {
+   "id": "2026-12-20-pancrase-369-titles",
+   "at": "2026-12-21T06:57:34+09:00",
+   "body": "ラジャボフが栁川唯人を1R TKO、神谷がバルボーザに2R一本勝ち。フライ級王者・時田隆成は猿飛流に2R一本勝ちで防衛した。",
+   "bodyEn": "Otabek Rajabov stopped Yuito Yanagawa in round 1, and Kamiya submitted Rafael Barbosa in round 2. Flyweight champion Ryusei Tokida kept his belt with a second-round submission of Satoru.",
+   "date": "2026-12-20",
+   "eventId": "2026-12-20-pancrase-369",
+   "fighterIds": [],
+   "kind": "result",
+   "source": {
+    "name": "ゴング格闘技",
+    "nameEn": "Gong Kakutogi",
+    "url": "https://news.yahoo.co.jp/articles/0c03057a5cfa863e39eb6fd2b88a5e807d44cdd7"
+   },
+   "title": "PANCRASE 369、ラジャボフが統一王者に。神谷大智はライト級新王者",
+   "titleEn": "PANCRASE 369: Rajabov unifies the featherweight title, Daichi Kamiya is the new lightweight champion"
+  },
+  {
+   "id": "2026-12-19-zfn-05-japanese",
+   "at": "2026-12-20T10:20:00+09:00",
+   "body": "12/19の仁川大会。元RIZIN王者ハム・ソヒは3年ぶりの試合でケイト・ロータスに判定2-0で勝った。配信はUFC Fight Pass。",
+   "bodyEn": "At the December 19 card in Incheon, former RIZIN champion Seo Hee Ham beat Kate Lotus by majority decision in her first fight in three years. Streamed on UFC Fight Pass.",
+   "date": "2026-12-19",
+   "eventId": null,
+   "fighterIds": [
+    "ham-seohee"
+   ],
+   "kind": "result",
+   "source": {
+    "name": "ゴング格闘技",
+    "nameEn": "Gong Kakutogi",
+    "url": "https://gonkaku.jp/articles/25744"
+   },
+   "title": "韓国のZFN 05、河名マストが判定勝ち。木下憂朔と原口伸は敗れる",
+   "titleEn": "ZFN 05 in Korea: Masuto Kawana wins on the cards, Yusaku Kinoshita and Shin Haraguchi lose"
+  },
+  {
    "id": "2026-12-16-ufc-kazakhstan",
    "at": "2026-12-17T23:55:00+09:00",
    "body": "TKOとカザフスタン政府が複数年の契約を結び、2大会を開く。日程と会場は2027年初めに発表予定。",
@@ -1923,6 +2004,22 @@
    },
    "title": "UFCがカザフスタン進出へ、2027年にアルマトイでFight Night",
    "titleEn": "UFC heads to Kazakhstan, with a Fight Night in Almaty planned for 2027"
+  },
+  {
+   "id": "2026-12-15-ufc-cleveland-fiorot-wang",
+   "at": "2026-12-21T06:57:36+09:00",
+   "body": "2月13日（現地）のUFC Fight Nightクリーブランド大会（メインはパイファー vs ニッカル）で、王座挑戦権をかけて戦う。",
+   "bodyEn": "The two meet for a shot at the title at UFC Fight Night Cleveland on February 13 (local date), headlined by Joe Pyfer vs Bo Nickal.",
+   "date": "2026-12-15",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "booking",
+   "source": {
+    "name": "Cageside Press",
+    "url": "https://cagesidepress.com/2026/12/15/manon-fiorot-wang-cong-announced-ufc-cleveland/"
+   },
+   "title": "女子フライ級の挑戦者決定戦、フィオロ vs ワン・ツォンがUFCクリーブランド大会に",
+   "titleEn": "Manon Fiorot vs Wang Cong, a women’s flyweight title eliminator, set for UFC Cleveland"
   },
   {
    "id": "2026-12-15-rizin-nye-two-added",
@@ -2549,11 +2646,6 @@
     "url": "https://www.pancrase.co.jp/rls/2026/schedule.html"
    },
    {
-    "label": "PANCRASE 369（PANCRASE公式）",
-    "labelEn": "PANCRASE 369 (PANCRASE official)",
-    "url": "https://www.pancrase.co.jp/tour/2026/pancrase369/index.html"
-   },
-   {
     "label": "RIZIN甲子園 決勝は大晦日（RIZIN公式）",
     "labelEn": "RIZIN Koshien final on New Year’s Eve (RIZIN official)",
     "url": "https://jp.rizinff.com/_ct/17870919"
@@ -2612,11 +2704,6 @@
     "label": "超RIZIN.6 全カード（Ultimate Fighting Calendar）",
     "labelEn": "Super RIZIN.6 full card (Ultimate Fighting Calendar)",
     "url": "https://www.ufcalendar.com/events/rizin-2026-12-31"
-   },
-   {
-    "label": "修斗 12.20 大阪大会 全18カード（修斗公式）",
-    "labelEn": "Shooto in Osaka on December 20: all 18 bouts (Shooto official)",
-    "url": "https://www.shooto-mma.com/topics/?id=7352"
    },
    {
     "label": "ミルコ・クロコップがFNC 37でハテフ・モエイルと対戦（MiddleEasy）",
@@ -2694,11 +2781,6 @@
     "url": "https://gonkaku.jp/articles/25695"
    },
    {
-    "label": "PANCRASE 369 全試合順（ゴング格闘技）",
-    "labelEn": "PANCRASE 369 bout order (Gong Kakutogi)",
-    "url": "https://gonkaku.jp/articles/25694"
-   },
-   {
     "label": "UFC 336 メインカード（MMA Fighting）",
     "labelEn": "UFC 336 main card (MMA Fighting)",
     "url": "https://www.mmafighting.com/ufc/526318/ufc-336-main-card-announced"
@@ -2709,11 +2791,21 @@
     "url": "https://www.essentiallysports.com/ufc-mma-news-dana-white-announces-ufc-s-major-kazakhstan-move-with-fight-night-card-planned-for-two-thousand-twenty-seven/"
    },
    {
-    "label": "PANCRASE 369 前日計量（イーファイト）",
-    "labelEn": "PANCRASE 369 weigh-ins (eFight)",
-    "url": "https://efight.jp/news-20261219_1764303"
+    "label": "PANCRASE 369 結果（ゴング格闘技）",
+    "labelEn": "PANCRASE 369 results (Gong Kakutogi)",
+    "url": "https://news.yahoo.co.jp/articles/0c03057a5cfa863e39eb6fd2b88a5e807d44cdd7"
+   },
+   {
+    "label": "修斗 大阪大会 亮我が防衛（MMAPLANET）",
+    "labelEn": "Ryoga Arimoto defends the Shooto title in Osaka (MMAPLANET)",
+    "url": "https://mmaplanet.jp/2979/"
+   },
+   {
+    "label": "UFCクリーブランド大会 フィオロ vs ワン・ツォン（Cageside Press）",
+    "labelEn": "Fiorot vs Wang Cong set for UFC Cleveland (Cageside Press)",
+    "url": "https://cagesidepress.com/2026/12/15/manon-fiorot-wang-cong-announced-ufc-cleveland/"
    }
   ],
-  "updated": "2026-12-19"
+  "updated": "2026-12-21"
  }
 }
