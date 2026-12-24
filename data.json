@@ -984,20 +984,20 @@
    ],
    "category": "rizin",
    "dateJst": "2026-12-31",
-   "extra": "ほかにRIZINバンタム級タイトルマッチ ダニー・サバテロ vs イリスベク・ティレノフ、村元友太郎 vs 山本アーセン、火の鳥 vs 篠塚辰樹、ヒロヤ vs 平本丈、冨澤大智 vs ドンマイ川端、梅野源治 vs 井原良太郎（MMAルール）など全19試合（オープニングの狼煙三番勝負を含む）。ララミー vs 伊藤裕樹のフライ級王座戦はララミーの負傷で見送り、来年3月ごろの開催を目指す。前王者・伊澤星花の出場は、関原翔さんの事故を受けてRIZINが取りやめた。",
-   "extraEn": "Also on the 19-bout card, including the three opening “Noroshi” bouts: the RIZIN bantamweight title fight Danny Sabatello vs Yrysbek Tilenov, Yutaro Muramoto vs Erson Yamamoto, Hinotori vs Tatsuki Shinotsuka, Hiroya vs Joe Hiramoto, Daichi Tomizawa vs Donmai Kawabata and Genji Umeno vs Ryotaro Ihara (MMA rules). The flyweight title fight Laramie vs Yuki Ito is off after Laramie’s injury; RIZIN aims to hold it around March. RIZIN also called off former champion Seika Izawa’s planned appearance after Sho Sekihara’s death.",
+   "extra": "ほかにRIZINバンタム級タイトルマッチ ダニー・サバテロ vs イリスベク・ティレノフ、村元友太郎 vs 山本アーセン、火の鳥 vs 篠塚辰樹、ヒロヤ vs 平本丈、冨澤大智 vs ドンマイ川端、梅野源治 vs 井原良太郎（MMAルール）など全19試合（オープニングの狼煙三番勝負を含む）。公開計量は12/30 15:30から。ララミー vs 伊藤裕樹のフライ級王座戦はララミーの負傷で見送り、来年3月ごろの開催を目指す。前王者・伊澤星花の出場は、関原翔さんの事故を受けてRIZINが取りやめた。",
+   "extraEn": "Also on the 19-bout card, including the three opening “Noroshi” bouts: the RIZIN bantamweight title fight Danny Sabatello vs Yrysbek Tilenov, Yutaro Muramoto vs Erson Yamamoto, Hinotori vs Tatsuki Shinotsuka, Hiroya vs Joe Hiramoto, Daichi Tomizawa vs Donmai Kawabata and Genji Umeno vs Ryotaro Ihara (MMA rules). The public weigh-in starts Dec 30 at 15:30. The flyweight title fight Laramie vs Yuki Ito is off after Laramie’s injury; RIZIN aims to hold it around March. RIZIN also called off former champion Seika Izawa’s planned appearance after Sho Sekihara’s death.",
    "kind": "RIZIN",
-   "order": 20261231.13,
+   "order": 20261231.113,
    "status": "confirmed",
-   "timeJst": "13:00",
-   "timeNote": "開場 11:00／開始 13:00（予定）",
-   "timeNoteEn": "Doors 11:00 / Start 13:00 (planned)",
+   "timeJst": "11:30",
+   "timeNote": "開場 11:00／狼煙三番勝負 11:30〜／本戦 13:00（予定）",
+   "timeNoteEn": "Doors 11:00 / Opening “Noroshi” bouts 11:30 / Main show 13:00 (planned)",
    "title": "超RIZIN.6 師走の尾張名古屋下剋上祭り",
    "titleEn": "Super RIZIN.6: NYE in Nagoya",
    "venue": "バンテリンドーム ナゴヤ（愛知）",
    "venueEn": "Vantelin Dome Nagoya (Aichi)",
-   "watch": "PPV：ABEMA",
-   "watchEn": "PPV: ABEMA"
+   "watch": "PPV：ABEMA、RIZIN LIVE、RIZIN 100 CLUB、スカパー!",
+   "watchEn": "PPV: ABEMA, RIZIN LIVE, RIZIN 100 CLUB, SKY PerfecTV!"
   },
   {
    "id": "2027-01-11-prime-video-boxing-17",
@@ -1938,6 +1938,22 @@
  "videos": [],
  "news": [
   {
+   "id": "2026-12-21-ufc-337-andrade-black",
+   "at": "2026-12-24T23:35:17+09:00",
+   "body": "女子ストロー級。大会は2月21日（日本時間）の米オーランドで、メインはストリックランド vs イマボフのミドル級王座戦。",
+   "bodyEn": "The women’s strawweight bout is set for Orlando on February 20 (local), under the Strickland vs Imavov middleweight title fight.",
+   "date": "2026-12-21",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "booking",
+   "source": {
+    "name": "Cageside Press",
+    "url": "https://cagesidepress.com/2026/12/21/jessica-andrade-tina-black-officially-confirmed-ufc-337/"
+   },
+   "title": "UFC 337でジェシカ・アンドラージ vs ティナ・ブラックが正式決定",
+   "titleEn": "Jessica Andrade vs Tina Black confirmed for UFC 337"
+  },
+  {
    "id": "2026-12-20-shooto-ryoga-defends",
    "at": "2026-12-21T06:57:35+09:00",
    "body": "12/20の大阪大会のメイン。再戦を5R 2:37のTKOで制した亮我は、3月のUFC日本大会への出場を希望した。",
@@ -2791,11 +2807,6 @@
     "url": "https://www.essentiallysports.com/ufc-mma-news-dana-white-announces-ufc-s-major-kazakhstan-move-with-fight-night-card-planned-for-two-thousand-twenty-seven/"
    },
    {
-    "label": "PANCRASE 369 結果（ゴング格闘技）",
-    "labelEn": "PANCRASE 369 results (Gong Kakutogi)",
-    "url": "https://news.yahoo.co.jp/articles/0c03057a5cfa863e39eb6fd2b88a5e807d44cdd7"
-   },
-   {
     "label": "修斗 大阪大会 亮我が防衛（MMAPLANET）",
     "labelEn": "Ryoga Arimoto defends the Shooto title in Osaka (MMAPLANET)",
     "url": "https://mmaplanet.jp/2979/"
@@ -2804,8 +2815,13 @@
     "label": "UFCクリーブランド大会 フィオロ vs ワン・ツォン（Cageside Press）",
     "labelEn": "Fiorot vs Wang Cong set for UFC Cleveland (Cageside Press)",
     "url": "https://cagesidepress.com/2026/12/15/manon-fiorot-wang-cong-announced-ufc-cleveland/"
+   },
+   {
+    "label": "UFC 337 アンドラージ vs ティナ・ブラック（Cageside Press）",
+    "labelEn": "Andrade vs Tina Black confirmed for UFC 337 (Cageside Press)",
+    "url": "https://cagesidepress.com/2026/12/21/jessica-andrade-tina-black-officially-confirmed-ufc-337/"
    }
   ],
-  "updated": "2026-12-21"
+  "updated": "2026-12-24"
  }
 }
