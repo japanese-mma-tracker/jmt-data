@@ -2108,6 +2108,22 @@
  "videos": [],
  "news": [
   {
+   "id": "2026-12-26-strasser-return-win",
+   "at": "2026-12-26T21:22:00+09:00",
+   "body": "12/26のDEEP OSAKA IMPACT 7th ROUNDのウェルター級で、真野アミルを1R 4分11秒、肩固めで下した。一度はスイープされたが、返して再び極めた。",
+   "bodyEn": "In the welterweight main event of DEEP OSAKA IMPACT 7th ROUND on December 26, he submitted Amiru Mano with an arm-triangle choke at 4:11 of Round 1, finishing on his second attempt after being swept.",
+   "date": "2026-12-26",
+   "eventId": "2026-12-26-deep-osaka-impact-7",
+   "fighterIds": [],
+   "kind": "result",
+   "source": {
+    "name": "MMAPLANET",
+    "url": "https://mmaplanet.jp/3485/"
+   },
+   "title": "ストラッサー起一が9か月ぶりの復帰戦で一本勝ち、DEEP大阪のメイン",
+   "titleEn": "Kiichi Kunimoto wins by submission in his first fight in nine months, headlining DEEP in Osaka"
+  },
+  {
    "id": "2026-12-26-deep-osaka-gp-takuto",
    "at": "2026-12-26T18:30:00+09:00",
    "body": "決勝は1R 2分30秒、リアネイキッドチョークで決着。同じ昼の大会では、小川道的も延命そらに1Rで一本勝ちした。",
@@ -2176,6 +2192,22 @@
    },
    "title": "UFC公式の年間最優秀選手、スタッフ投票1位はジョシュア・ヴァン",
    "titleEn": "Joshua Van tops UFC.com’s staff vote for 2026 Fighter of the Year"
+  },
+  {
+   "id": "2026-12-26-urbina-out-ufc-dallas",
+   "at": "2026-12-26T00:35:00+09:00",
+   "body": "1/17（日本時間）のダラス大会で予定していたロバート・バレンティンとのミドル級戦がなくなった。代役は未発表。風間敏臣 vs ジョン・ガーザには影響なし。",
+   "bodyEn": "His middleweight bout with Robert Valentin at UFC Dallas (January 17 in Japan) is off, with no replacement named yet. Toshiomi Kazama vs John Garza is unaffected.",
+   "date": "2026-12-26",
+   "eventId": "2027-01-16-ufc-dallas",
+   "fighterIds": [],
+   "kind": "change",
+   "source": {
+    "name": "MiddleEasy",
+    "url": "https://middleeasy.com/mma-news/gilbert-urbina-ufc-dallas-withdrawal-training-injuries/"
+   },
+   "title": "ギルバート・ウルビナがUFCダラス大会を欠場、練習中に肩と肘を負傷",
+   "titleEn": "Gilbert Urbina out of UFC Dallas after shoulder and elbow injuries in camp"
   },
   {
    "id": "2026-12-25-rizin-nye-weigh-in",
@@ -2440,6 +2472,23 @@
    },
    "title": "平良達郎、王座戦に敗れたあとの苦しい時期と立ち直りを語る",
    "titleEn": "Tatsuro Taira talks about finding himself again after his title-fight loss"
+  },
+  {
+   "id": "2026-12-22-rizin-kinshachi-fan-event",
+   "at": "2026-12-22T12:00:00+09:00",
+   "body": "「RIZIN真冬の金鯱祭り」を名駅南のMeieki Parkletで開催。ステージやトークショー、子ども向け教室などがあり、入場は無料（一部有料）。",
+   "bodyEn": "The “RIZIN Midwinter Kinshachi Festival” at Meieki Parklet features stage shows, talk events and kids’ classes. Entry is free, with some paid extras.",
+   "date": "2026-12-22",
+   "eventId": "2026-12-31-rizin-nye",
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "RIZIN公式",
+    "nameEn": "RIZIN official",
+    "url": "https://jp.rizinff.com/_ct/17883733"
+   },
+   "title": "超RIZIN.6を前に名古屋駅前で無料のファンイベント、12/26・27",
+   "titleEn": "Free RIZIN fan event near Nagoya Station on December 26–27, ahead of Super RIZIN.6"
   },
   {
    "id": "2026-12-22-ufc-cleveland-luque",
