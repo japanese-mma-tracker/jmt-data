@@ -1102,24 +1102,57 @@
   },
   {
    "id": "2027-01-22-lemino-shooto-11",
-   "bouts": [],
+   "bouts": [
+    {
+     "a": "中島陸",
+     "aEn": "Riku Nakajima",
+     "b": "ユン・ソンウク",
+     "bEn": "Yoon Sung-wook",
+     "note": "フェザー級・日本 vs 韓国 対抗戦",
+     "noteEn": "Featherweight, Japan vs Korea"
+    },
+    {
+     "a": "上久保周哉",
+     "aEn": "Shuya Kamikubo",
+     "b": "新井拓巳",
+     "bEn": "Takumi Arai",
+     "note": "バンタム級",
+     "noteEn": "Bantamweight"
+    },
+    {
+     "a": "南友之輔",
+     "aEn": "Yunosuke Minami",
+     "b": "藤田ムネノリ",
+     "bEn": "Munenori Fujita",
+     "note": "バンタム級",
+     "noteEn": "Bantamweight"
+    },
+    {
+     "a": "中池武寛",
+     "aEn": "Takehiro Nakaike",
+     "b": "山本壮馬",
+     "bEn": "Soma Yamamoto",
+     "note": "フライ級",
+     "noteEn": "Flyweight"
+    }
+   ],
    "category": "domestic",
    "dateJst": "2027-01-22",
-   "extra": "プロフェッショナル修斗公式戦の後楽園大会。対戦カードは未発表。",
-   "extraEn": "A Professional Shooto show at Korakuen Hall. Fight card not announced yet.",
-   "kind": "SHOOTO",
-   "order": 20270122,
+   "extra": "Lemino修斗から生まれた新団体THE ACEの旗揚げ戦。UFCと同じ大きさのケージを使う。日本 vs 韓国の対抗戦はほかに有馬鉄太 vs ユ・ドウ、井上理久 vs キム・ヒョンウ。発表済みは全9試合。",
+   "extraEn": "The first show of THE ACE, the new promotion born from Lemino Shooto, in a UFC-size cage. Nine bouts are announced, including three Japan vs Korea bouts.",
+   "kind": "THE ACE",
+   "order": 20270122.18,
    "promo": "shooto",
    "status": "confirmed",
-   "timeJst": null,
-   "timeNote": "開始時刻は未発表",
-   "timeNoteEn": "Start time not announced",
-   "title": "Lemino修斗.11",
-   "titleEn": "Lemino Shooto.11",
+   "timeJst": "18:00",
+   "timeNote": "18:00 配信開始（予定）",
+   "timeNoteEn": "Stream starts 18:00 (planned)",
+   "title": "THE ACE.1",
+   "titleEn": "THE ACE.1",
    "venue": "後楽園ホール（東京）",
    "venueEn": "Korakuen Hall (Tokyo)",
-   "watch": "Lemino（配信予定）",
-   "watchEn": "Lemino (planned)"
+   "watch": "Leminoプレミアム（独占）",
+   "watchEn": "Lemino Premium (exclusive)"
   },
   {
    "id": "2027-01-24-pancrase-370",
@@ -1244,25 +1277,110 @@
    "watch": "U-NEXT"
   },
   {
+   "id": "2027-02-07-pancrase-blood-13",
+   "bouts": [],
+   "category": "domestic",
+   "dateJst": "2027-02-07",
+   "extra": "対戦カードと配信は未発表。",
+   "extraEn": "Fight card and streaming not announced yet.",
+   "kind": "PANCRASE",
+   "order": 20270207.5,
+   "promo": "pancrase",
+   "status": "confirmed",
+   "timeJst": null,
+   "timeNote": "開始時刻は未発表",
+   "timeNoteEn": "Start time not announced",
+   "title": "PANCRASE BLOOD.13",
+   "venue": "品川インターシティホール（東京）",
+   "venueEn": "Shinagawa Intercity Hall (Tokyo)",
+   "watch": null
+  },
+  {
+   "id": "2027-02-11-deep-136",
+   "bouts": [
+    {
+     "a": "新井丈",
+     "aEn": "Jo Arai",
+     "b": "杉山空",
+     "bEn": "Sora Sugiyama",
+     "note": "DEEPストロー級暫定王座決定戦",
+     "noteEn": "DEEP interim strawweight title fight",
+     "title": true
+    },
+    {
+     "a": "水野新太",
+     "aEn": "Arata Mizuno",
+     "b": "直樹",
+     "bEn": "Naoki",
+     "note": "フェザー級",
+     "noteEn": "Featherweight"
+    },
+    {
+     "a": "鈴木槙吾",
+     "aEn": "Shingo Suzuki",
+     "b": "奥野泰舗",
+     "bEn": "Taisuke Okuno",
+     "note": "ウェルター級・奥野の引退試合",
+     "noteEn": "Welterweight, Okuno’s retirement fight"
+    }
+   ],
+   "category": "domestic",
+   "dateJst": "2027-02-11",
+   "extra": "全11試合。ストロー級王者の知名昴海が負傷で欠場し、暫定王座戦を行う。ほかにライト級の山田聖真 vs 山崎弥十朗、フライ級の秋元優志（秋元強真の兄）vs ショーエイなど。配信は未発表。",
+   "extraEn": "Eleven bouts. Strawweight champion Sukai China is out injured, so an interim title is on the line. Streaming not announced yet.",
+   "kind": "DEEP",
+   "order": 20270211,
+   "promo": "deep",
+   "status": "confirmed",
+   "timeJst": null,
+   "timeNote": "開始時刻は未発表",
+   "timeNoteEn": "Start time not announced",
+   "title": "DEEP 136 IMPACT",
+   "venue": "後楽園ホール（東京）",
+   "venueEn": "Korakuen Hall (Tokyo)",
+   "watch": null
+  },
+  {
+   "id": "2027-02-21-the-ace-chiba",
+   "bouts": [],
+   "category": "domestic",
+   "dateJst": "2027-02-21",
+   "extra": "Lemino修斗から生まれた新団体THE ACEの大会。対戦カードは未発表。",
+   "extraEn": "A show by THE ACE, the new promotion born from Lemino Shooto. Fight card not announced yet.",
+   "kind": "THE ACE",
+   "order": 20270221,
+   "promo": "shooto",
+   "status": "confirmed",
+   "timeJst": null,
+   "timeNote": "開始時刻は未発表",
+   "timeNoteEn": "Start time not announced",
+   "title": "THE ACE 2/21 千葉大会",
+   "titleEn": "THE ACE in Chiba (February 21)",
+   "venue": "TKPガーデンシティ千葉（千葉）",
+   "venueEn": "TKP Garden City Chiba (Chiba)",
+   "watch": "Leminoプレミアム（配信予定）",
+   "watchEn": "Lemino Premium (planned)"
+  },
+  {
    "id": "2027-03-08-lemino-shooto-12",
    "bouts": [],
    "category": "domestic",
    "dateJst": "2027-03-08",
-   "extra": "プロフェッショナル修斗公式戦。対戦カードは未発表。",
-   "extraEn": "A Professional Shooto show. Fight card not announced yet.",
-   "kind": "SHOOTO",
+   "extra": "Lemino修斗から生まれた新団体THE ACEの大会。対戦カードは未発表。",
+   "extraEn": "A show by THE ACE, the new promotion born from Lemino Shooto. Fight card not announced yet.",
+   "kind": "THE ACE",
    "order": 20270308,
    "promo": "shooto",
    "status": "confirmed",
    "timeJst": null,
    "timeNote": "開始時刻は未発表",
    "timeNoteEn": "Start time not announced",
-   "title": "Lemino修斗.12",
-   "titleEn": "Lemino Shooto.12",
-   "venue": "東京（会場は未発表）",
-   "venueEn": "Tokyo (venue not announced)",
-   "watch": "Lemino（配信予定）",
-   "watchEn": "Lemino (planned)"
+   "title": "THE ACE 3/8 後楽園大会",
+   "titleEn": "THE ACE at Korakuen Hall (March 8)",
+   "venue": "後楽園ホール（東京）",
+   "venueEn": "Korakuen Hall (Tokyo)",
+   "watch": "Leminoプレミアム（配信予定）",
+   "watchEn": "Lemino Premium (planned)"
   },
   {
    "id": "2027-03-13-breakingdown-23",
@@ -1281,6 +1399,35 @@
    "title": "BreakingDown23",
    "venue": "IGアリーナ（愛知・名古屋）",
    "venueEn": "IG Arena (Nagoya, Aichi)",
+   "watch": null
+  },
+  {
+   "id": "2027-03-20-pancrase-371",
+   "bouts": [
+    {
+     "a": "宮澤雄大",
+     "aEn": "Yudai Miyazawa",
+     "b": "船田電池",
+     "bEn": "Denchi Funada",
+     "note": "ストロー級タイトルマッチ（宮澤が王者）",
+     "noteEn": "Strawweight title fight (Miyazawa is the champion)",
+     "title": true
+    }
+   ],
+   "category": "domestic",
+   "dateJst": "2027-03-20",
+   "extra": "今年3月に同じ会場で行われた王座決定戦の再戦。宮澤の初防衛戦になる。ほかのカードと配信は未発表。",
+   "extraEn": "A rematch of the title fight at the same venue in March 2026, and Miyazawa’s first defense. Other bouts and streaming not announced yet.",
+   "kind": "PANCRASE",
+   "order": 20270320,
+   "promo": "pancrase",
+   "status": "confirmed",
+   "timeJst": null,
+   "timeNote": "開始時刻は未発表",
+   "timeNoteEn": "Start time not announced",
+   "title": "PANCRASE 371",
+   "venue": "横浜武道館（神奈川）",
+   "venueEn": "Yokohama Budokan (Kanagawa)",
    "watch": null
   },
   {
@@ -1378,6 +1525,7 @@
    "noteEn": "Flyweight winner of ROAD TO UFC Season 2. Submitted Kevin Borjas in the 1st round in Shanghai in August.",
    "order": 4,
    "promo": "UFC",
+   "sherdog": "https://www.sherdog.com/fighter/Rei-Tsuruya-380465",
    "wiki": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E5%B1%8B%E6%80%9C"
   },
   {
@@ -1405,6 +1553,7 @@
    "noteEn": "Featherweight winner of ROAD TO UFC Season 4. Lost to Ollie Schmid by unanimous decision in Las Vegas on November 7 (local date). Next fight not set.",
    "order": 6,
    "promo": "UFC",
+   "sherdog": "https://www.sherdog.com/fighter/Keiichiro-Nakamura-403670",
    "wiki": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E4%BA%AC%E4%B8%80%E9%83%8E"
   },
   {
@@ -1433,6 +1582,7 @@
    "noteEn": "22 years old. Won his Season 5 semifinal by TKO in the 3rd round. Faces Jiniushiyue in the final in Sydney on February 7, 2027.",
    "order": 8,
    "promo": "ROAD TO UFC",
+   "sherdog": "https://www.sherdog.com/fighter/Takaya-Suzuki-392953",
    "wiki": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E5%B4%87%E7%9F%A2"
   },
   {
@@ -1447,6 +1597,7 @@
    "noteEn": "Won his Season 5 semifinal by unanimous decision. Faces Rabindra Dhant in the final in Sydney on February 7, 2027.",
    "order": 9,
    "promo": "ROAD TO UFC",
+   "sherdog": "https://www.sherdog.com/fighter/Ryo-Tajima-386537",
    "wiki": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%B6%8B%E6%A4%8B"
   },
   {
@@ -1506,6 +1657,7 @@
    "order": 13,
    "promo": "RIZIN・PFL",
    "promoEn": "RIZIN · PFL",
+   "sherdog": "https://www.sherdog.com/fighter/Joji-Goto-220099",
    "wiki": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E8%97%A4%E4%B8%88%E6%B2%BB"
   },
   {
@@ -1534,6 +1686,7 @@
    "noteEn": "Knocked out by Elijah Smith in the 1st round in Las Vegas in August 2025. Faces John Garza at UFC Dallas on January 16, 2027 (local date).",
    "order": 15,
    "promo": "UFC",
+   "sherdog": "https://www.sherdog.com/fighter/Toshiomi-Kazama-373059",
    "wiki": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E9%96%93%E6%95%8F%E8%87%A3"
   },
   {
@@ -1576,6 +1729,7 @@
    "noteEn": "The 11th Shooto world featherweight champion. Signed a multi-fight exclusive deal with the PFL and debuted in Brussels in May, but was knocked out by Asaël Adjoudj in the 2nd round. Next fight not set.",
    "order": 18,
    "promo": "PFL",
+   "sherdog": "https://www.sherdog.com/fighter/Keisuke-Sasu-228117",
    "wiki": "https://ja.wikipedia.org/wiki/SASUKE_(%E6%A0%BC%E9%97%98%E5%AE%B6)"
   },
   {
@@ -1631,6 +1785,7 @@
    "noteEn": "Former Shooto strawweight champion. Beat Yudai Miyazawa by decision at ONE SAMURAI 3 in September, then submitted Fabio Henrique in the 3rd round at ONE SAMURAI 6 on December 2. Next fight not set.",
    "order": 22,
    "promo": "ONE",
+   "sherdog": "https://www.sherdog.com/fighter/Koha-Minowa-211597",
    "wiki": "https://ja.wikipedia.org/wiki/%E7%AE%95%E8%BC%AA%E3%81%B2%E3%82%8D%E3%81%B0"
   },
   {
@@ -1644,6 +1799,7 @@
    "noteEn": "Former DEEP flyweight champion. Beat Seiichiro Ito by split decision at ONE SAMURAI 1 in April, but lost to former champion Jarred Brooks by split decision at ONE SAMURAI 5 on November 18. Next fight not set.",
    "order": 23,
    "promo": "ONE",
+   "sherdog": "https://www.sherdog.com/fighter/Tatsumitsu-Wada-28152",
    "wiki": "https://ja.wikipedia.org/wiki/%E5%92%8C%E7%94%B0%E7%AB%9C%E5%85%89"
   },
   {
@@ -1671,6 +1827,7 @@
    "noteEn": "Former ONE women’s strawweight MMA world title challenger. In 2026 she was submitted by Chihiro Sawada in the 1st round at ONE SAMURAI 1 in April, then lost to Victoria Souza by decision in July. Next fight not set.",
    "order": 25,
    "promo": "ONE",
+   "sherdog": "https://www.sherdog.com/fighter/Ayaka-Miura-164697",
    "wiki": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%B5%A6%E5%BD%A9%E4%BD%B3"
   },
   {
@@ -1683,7 +1840,8 @@
    "note": "日本とガーナにルーツを持つ無敗のバンタム級。6月にジュリアン・マヨルガを1R TKOで下してONEと契約。12月2日のONE SAMURAI 6で平山諒に2R TKO勝ち。次戦は未定。",
    "noteEn": "Unbeaten bantamweight with Japanese and Ghanaian roots. Signed with ONE after stopping Julian Mayorga in the 1st round in June. Beat Ryo Hirayama by TKO in the 2nd round at ONE SAMURAI 6 on December 2. Next fight not set.",
    "order": 26,
-   "promo": "ONE"
+   "promo": "ONE",
+   "sherdog": "https://www.sherdog.com/fighter/Taiga-Orii-484993"
   },
   {
    "id": "cro-cop",
@@ -1950,6 +2108,372 @@
  "videos": [],
  "news": [
   {
+   "id": "2026-12-26-deep-osaka-gp-takuto",
+   "at": "2026-12-26T18:30:00+09:00",
+   "body": "決勝は1R 2分30秒、リアネイキッドチョークで決着。同じ昼の大会では、小川道的も延命そらに1Rで一本勝ちした。",
+   "bodyEn": "The final ended by rear-naked choke at 2:30 of Round 1. On the same afternoon card in Osaka, Ogawa beat Sora Enmei by first-round submission.",
+   "date": "2026-12-26",
+   "eventId": "2026-12-26-deep-osaka-impact-6",
+   "fighterIds": [],
+   "kind": "result",
+   "source": {
+    "name": "DEEP公式",
+    "nameEn": "DEEP official",
+    "url": "https://www.deep2001.com/deep%E8%A5%BF%E6%97%A5%E6%9C%AC%E3%83%90%E3%83%B3%E3%82%BF%E3%83%A0%E7%B4%9Agp%E6%B1%BA%E5%8B%9D%E6%88%A6%E3%81%AE%E8%A1%8C%E3%82%8F%E3%82%8C%E3%82%8Bdeep-osaka-impact-2026-6th-round%E8%A9%A6%E5%90%88/"
+   },
+   "title": "大空斗がDEEP西日本バンタム級GPを制覇、切嶋龍輝を1Rで絞め落とす",
+   "titleEn": "Takuto wins DEEP’s West Japan bantamweight GP, choking out Ryuki Kirishima in Round 1"
+  },
+  {
+   "id": "2026-12-26-shaydullaev-mvp-deal",
+   "at": "2026-12-26T14:10:00+09:00",
+   "body": "RIZINとの契約は大晦日の試合まで。王座を守れば、来年以降もRIZINで防衛戦をする可能性があるという。",
+   "bodyEn": "His RIZIN contract runs through New Year’s Eve. If he keeps the belt, he could still come back to defend it in RIZIN, Nobuyuki Sakakibara said.",
+   "date": "2026-12-26",
+   "eventId": "2026-12-31-rizin-nye",
+   "fighterIds": [],
+   "kind": "topic",
+   "source": {
+    "name": "MiddleEasy",
+    "url": "https://middleeasy.com/mma-news/sakakibara-shaidullaev-mvp-contract-rizin-fighter-exchange/"
+   },
+   "title": "シェイドゥラエフのMVP契約は2年4試合、RIZINの榊原CEOが説明",
+   "titleEn": "Shaydullaev’s MVP deal is two years and four fights, says RIZIN’s CEO"
+  },
+  {
+   "id": "2026-12-26-rizin-nye-how-to-watch",
+   "at": "2026-12-26T12:00:00+09:00",
+   "body": "当日は7,900円。RIZIN LIVE、RIZIN 100 CLUB、スカパー!でも中継する。狼煙三番勝負は11:30、本戦は13:00開始の予定。",
+   "bodyEn": "It’s ¥7,900 on the day. RIZIN LIVE, RIZIN 100 CLUB and SKY PerfecTV! also carry the show. The opening bouts are due to start at 11:30 and the main show at 13:00.",
+   "date": "2026-12-26",
+   "eventId": "2026-12-31-rizin-nye",
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "イーファイト",
+    "nameEn": "eFight",
+    "url": "https://efight.jp/news-20261226_1766106"
+   },
+   "title": "超RIZIN.6の配信チケット、ABEMAの前売りは12/30まで7,500円",
+   "titleEn": "Super RIZIN.6 streams: ABEMA’s advance price of ¥7,500 ends December 30"
+  },
+  {
+   "id": "2026-12-26-ufc-awards-joshua-van",
+   "at": "2026-12-26T02:00:00+09:00",
+   "body": "今年は平良達郎とパントージャを退け、フライ級王座を2度防衛。次は来年1月のUFC 336で、マネル・ケイプの挑戦を受ける。",
+   "bodyEn": "The flyweight champion made two defenses this year, against Tatsuro Taira and Alexandre Pantoja. Next is Manel Kape at UFC 336 in January.",
+   "date": "2026-12-26",
+   "eventId": "2027-01-30-ufc-336",
+   "fighterIds": [
+    "taira",
+    "kape"
+   ],
+   "kind": "topic",
+   "source": {
+    "name": "UFC.com 日本版",
+    "nameEn": "UFC.com Japan",
+    "url": "https://jp.ufc.com/news/fighters-ufccom-2026-awards"
+   },
+   "title": "UFC公式の年間最優秀選手、スタッフ投票1位はジョシュア・ヴァン",
+   "titleEn": "Joshua Van tops UFC.com’s staff vote for 2026 Fighter of the Year"
+  },
+  {
+   "id": "2026-12-25-rizin-nye-weigh-in",
+   "at": "2026-12-26T18:30:00+09:00",
+   "body": "15:30開始で申し込みは不要。ABEMAとRIZIN公式YouTubeでも無料で生配信する。ABEMAは大晦日の冒頭4試合も無料。",
+   "bodyEn": "It starts at 15:30 at the Higashi Betsuin temple, no sign-up needed, and streams free on ABEMA and RIZIN’s YouTube. ABEMA also shows the first four bouts of New Year’s Eve for free.",
+   "date": "2026-12-25",
+   "eventId": "2026-12-31-rizin-nye",
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "MediaDogs",
+    "url": "https://mediadogs.jp/2026/12/25/chorizin6-weigh-in-tv-special/"
+   },
+   "title": "超RIZIN.6の公開計量は12/30、名古屋の東別院で観覧無料",
+   "titleEn": "Super RIZIN.6’s public weigh-in is December 30 in Nagoya, free to attend"
+  },
+  {
+   "id": "2026-12-25-sabatello-tilenov",
+   "at": "2026-12-26T18:29:00+09:00",
+   "body": "RIZINバンタム級王座の3度目の防衛戦。サバテロは井上直樹から王座を奪い、後藤丈治と鹿志村仁之介を退けている。",
+   "bodyEn": "It’s his third defense of the RIZIN bantamweight title. He took it from Naoki Inoue and has since beaten Joji Goto and Jinnosuke Kashimura.",
+   "date": "2026-12-25",
+   "eventId": "2026-12-31-rizin-nye",
+   "fighterIds": [],
+   "kind": "topic",
+   "source": {
+    "name": "MMAPLANET",
+    "url": "https://mmaplanet.jp/3459/"
+   },
+   "title": "サバテロ、大晦日の挑戦者ティレノフのレスリングを酷評",
+   "titleEn": "Sabatello dismisses challenger Tilenov’s wrestling before New Year’s Eve"
+  },
+  {
+   "id": "2026-12-25-doumbe-jake-paul",
+   "at": "2026-12-26T18:28:00+09:00",
+   "body": "12/24（現地）のドバイ大会。ポールの団体MVPは1月にPFLを引き継いで「MVP MMA」を始めるが、来年の日程はこの日も発表されなかった。",
+   "bodyEn": "At the December 24 show in Dubai, Paul’s company MVP, which takes over from the PFL as MVP MMA in January, still didn’t announce its 2027 schedule.",
+   "date": "2026-12-25",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "result",
+   "source": {
+    "name": "MMAPLANET",
+    "url": "https://mmaplanet.jp/3420/"
+   },
+   "title": "PFLのドゥンベがジェイク・ポールに6R KO勝ち、ボクシング戦で",
+   "titleEn": "PFL’s Cédric Doumbè knocks out Jake Paul in Round 6 of their boxing match"
+  },
+  {
+   "id": "2026-12-25-usman-nurmagomedov-free-agent",
+   "at": "2026-12-26T18:27:00+09:00",
+   "body": "PFLで戦ってきたライト級の強豪で、22勝無敗（1無効試合）。契約は終わっていて、マネジャーは驚きの行き先をほのめかしている。",
+   "bodyEn": "The lightweight (22-0, 1 NC) has finished his PFL contract. His manager is hinting at a surprise move.",
+   "date": "2026-12-25",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "topic",
+   "source": {
+    "name": "MMA News",
+    "url": "https://www.mmanews.com/article/mma-news-today-december-25-2026"
+   },
+   "title": "無敗のウスマン・ヌルマゴメドフがフリーに、次の団体は未発表",
+   "titleEn": "Unbeaten Usman Nurmagomedov is a free agent with no new promotion announced"
+  },
+  {
+   "id": "2026-12-25-ufc-honors-vote",
+   "at": "2026-12-26T18:26:00+09:00",
+   "body": "ファンが選ぶのは5部門で、候補は20。KO賞にはグラッソやオマリー、一本賞にはピンブレットやハリソンが入った。",
+   "bodyEn": "Fans choose five awards from 20 nominees, including Alexa Grasso and Sean O’Malley for best knockout and Paddy Pimblett and Kayla Harrison for best submission.",
+   "date": "2026-12-25",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "MMA News",
+    "url": "https://www.mmanews.com/article/mma-news-today-december-25-2026"
+   },
+   "title": "UFCの年間表彰「UFC Honors」、ファン投票は12/27から",
+   "titleEn": "Fan voting for the 2026 UFC Honors opens December 27"
+  },
+  {
+   "id": "2026-12-25-deep-136-card",
+   "at": "2026-12-25T22:09:00+09:00",
+   "body": "王者の知名昴海は負傷で欠場。秋元強真の兄・優志や水野新太、山崎弥十朗も出場し、奥野泰舗は引退試合に臨む。",
+   "bodyEn": "Champion Sukai China is out injured. Kyoma Akimoto’s older brother is also on the card at Korakuen Hall, and Taisuke Okuno has his retirement fight.",
+   "date": "2026-12-25",
+   "eventId": "2027-02-11-deep-136",
+   "fighterIds": [],
+   "kind": "booking",
+   "source": {
+    "name": "ゴング格闘技",
+    "nameEn": "Gong Kakutogi",
+    "url": "https://gonkaku.jp/articles/25806/outline"
+   },
+   "title": "DEEP 136は2/11後楽園、新井丈 vs 杉山空のストロー級暫定王座戦",
+   "titleEn": "DEEP 136 set for February 11: Jo Arai vs Sora Sugiyama for the interim strawweight belt"
+  },
+  {
+   "id": "2026-12-25-aoki-last-fight",
+   "at": "2026-12-25T19:07:00+09:00",
+   "body": "大晦日の超RIZIN.6で桜庭大世と71kgで対戦。青木はここまで63戦49勝で、今年9月には朝倉未来に1Rで敗れた。大世は2勝2敗。",
+   "bodyEn": "He faces Taisei Sakuraba, son of Kazushi, at Super RIZIN.6 on New Year’s Eve. Aoki has 49 wins in 63 fights; Sakuraba is 2-2.",
+   "date": "2026-12-25",
+   "eventId": "2026-12-31-rizin-nye",
+   "fighterIds": [],
+   "kind": "topic",
+   "source": {
+    "name": "ゴング格闘技",
+    "nameEn": "Gong Kakutogi",
+    "url": "https://gonkaku.jp/articles/25796"
+   },
+   "title": "青木真也のMMA引退試合、相手は11年前に勝った桜庭和志の息子",
+   "titleEn": "Shinya Aoki’s last MMA fight is against the son of a man he beat 11 years ago"
+  },
+  {
+   "id": "2026-12-25-pancrase-371-miyazawa-funada",
+   "at": "2026-12-25T15:19:00+09:00",
+   "body": "来年3/20の横浜武道館大会。宮澤は今年3月、同じ会場で船田に判定2-1で勝って王座に就いた。今回が初防衛戦。",
+   "bodyEn": "It’s set for March 20 at Yokohama Budokan, where Miyazawa won the belt from Funada by split decision this March. This is his first defense.",
+   "date": "2026-12-25",
+   "eventId": "2027-03-20-pancrase-371",
+   "fighterIds": [],
+   "kind": "booking",
+   "source": {
+    "name": "ゴング格闘技",
+    "nameEn": "Gong Kakutogi",
+    "url": "https://gonkaku.jp/articles/25801/outline"
+   },
+   "title": "PANCRASE 371でストロー級王座戦、宮澤雄大が船田電池と再戦",
+   "titleEn": "PANCRASE 371: Yudai Miyazawa defends the strawweight belt in a rematch with Denchi Funada"
+  },
+  {
+   "id": "2026-12-25-ufc-awards-van-taira",
+   "at": "2026-12-25T01:00:00+09:00",
+   "body": "5月のUFC 328での一戦。平良は序盤の9分を組みで支配し、5R序盤に止められた。1位はゲイジー vs トプリア。",
+   "bodyEn": "Taira controlled the first nine minutes of the UFC 328 title fight before being stopped early in Round 5. Gaethje vs Topuria was No. 1.",
+   "date": "2026-12-25",
+   "eventId": null,
+   "fighterIds": [
+    "taira"
+   ],
+   "kind": "topic",
+   "source": {
+    "name": "UFC.com",
+    "url": "https://www.ufc.com/news/the-fights-ufccom-2026-awards"
+   },
+   "title": "平良達郎 vs ヴァンのフライ級王座戦、UFC公式の年間名勝負2位に",
+   "titleEn": "Taira vs Van ranked No. 2 among UFC.com’s fights of the year"
+  },
+  {
+   "id": "2026-12-24-hiramoto-jo-hiroya",
+   "at": "2026-12-26T18:25:00+09:00",
+   "body": "超RIZIN.6のフライ級戦。平本は今年、5月と8月のRIZINで連勝している。まだ見せていない部分がたくさんあるとも話した。",
+   "bodyEn": "The flyweight has won twice in RIZIN this year, in May and August, and says there’s a lot he hasn’t shown yet.",
+   "date": "2026-12-24",
+   "eventId": "2026-12-31-rizin-nye",
+   "fighterIds": [],
+   "kind": "topic",
+   "source": {
+    "name": "MMAPLANET",
+    "url": "https://mmaplanet.jp/3414/"
+   },
+   "title": "平本丈、大晦日のヒロヤ戦に勝って来年の王座挑戦へ",
+   "titleEn": "Jo Hiramoto wants a title shot next year if he beats Hiroya on New Year’s Eve"
+  },
+  {
+   "id": "2026-12-24-road-to-ufc-nagoya-candidates",
+   "at": "2026-12-24T18:25:00+09:00",
+   "body": "3/27の大会は、1試合の内容しだいでその場でUFCと契約できる。ケンシロウ、ののか、亮我ら、12月に国内で勝った王者の名前が挙がる。",
+   "bodyEn": "Fighters can earn a UFC contract on the spot on March 27. Names mentioned include Kenshiro, Nonoka and Ryoga, all champions who won in December. Nobody is announced yet.",
+   "date": "2026-12-24",
+   "eventId": "2027-03-27-rtu-nagoya",
+   "fighterIds": [],
+   "kind": "topic",
+   "source": {
+    "name": "ゴング格闘技",
+    "nameEn": "Gong Kakutogi",
+    "url": "https://gonkaku.jp/articles/25793/outline"
+   },
+   "title": "ROAD TO UFC名古屋の出場選手はこれから、国内王者に注目",
+   "titleEn": "Who will fight at ROAD TO UFC Nagoya? Japan’s champions are in the conversation"
+  },
+  {
+   "id": "2026-12-23-grachan-88-titles",
+   "at": "2026-12-26T18:25:00+09:00",
+   "body": "ウェルター級は王者・林RICE陽太 vs 青木忠秀、バンタム級暫定王座は野尻定由 vs 徳弘拓馬。会場は豊中市の176BOX。",
+   "bodyEn": "Champion Hayashi defends the welterweight belt against Aoki, and Nojiri meets Tokuhiro for the interim bantamweight title.",
+   "date": "2026-12-23",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "booking",
+   "source": {
+    "name": "MMAPLANET",
+    "url": "https://mmaplanet.jp/3431/"
+   },
+   "title": "GRACHAN 88は2/14大阪、ウェルター級とバンタム級暫定の2大王座戦",
+   "titleEn": "GRACHAN 88 set for February 14 in Osaka with two title fights"
+  },
+  {
+   "id": "2026-12-23-dvalishvili-song",
+   "at": "2026-12-23T14:00:00+09:00",
+   "body": "バンタム級の元王者が、UFCからそう聞いたと配信で明かした。日程は決まっておらず、1月か2月にも戦えるという。",
+   "bodyEn": "No date is set, but the former bantamweight champion says he’s ready to fight in January or February.",
+   "date": "2026-12-23",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "topic",
+   "source": {
+    "name": "Sherdog",
+    "url": "https://www.sherdog.com/news/news/Merab-Dvalishvili-says-UFC-considering-Yadong-Song-fight-in-China-204098"
+   },
+   "title": "ドバリシビリの次の相手はソン・ヤドンか、中国開催の可能性も",
+   "titleEn": "Merab Dvalishvili says the UFC told him Song Yadong is next, possibly in China"
+  },
+  {
+   "id": "2026-12-22-rizin-nye-bout-order",
+   "at": "2026-12-26T18:30:00+09:00",
+   "body": "メインは朝倉未来 vs グスタボ、セミは秋元強真 vs シェイドゥラエフ。入れ替わったのはオープニングの狼煙三番勝負だけ。",
+   "bodyEn": "Asakura vs Gustavo is the main event and Akimoto vs Shaydullaev the co-main. Only the opening bouts were reshuffled.",
+   "date": "2026-12-22",
+   "eventId": "2026-12-31-rizin-nye",
+   "fighterIds": [],
+   "kind": "change",
+   "source": {
+    "name": "ENCOUNT",
+    "url": "https://encount.press/archives/1121065/2/"
+   },
+   "title": "超RIZIN.6の全19試合の順番が決定、本戦の並びはそのまま",
+   "titleEn": "Super RIZIN.6: the order of all 19 bouts is set, main card unchanged"
+  },
+  {
+   "id": "2026-12-22-oshima-kuziutina",
+   "at": "2026-12-26T18:29:00+09:00",
+   "body": "伊澤星花が返上した王座の決定戦。大島はイ・イェジ、クジュティナはRENAに勝って進んだ。2人とも柔道の出身。",
+   "bodyEn": "Seika Izawa gave up the title. Both women come from judo; Oshima beat Lee Ye-ji and Kuziutina beat RENA to get here.",
+   "date": "2026-12-22",
+   "eventId": "2026-12-31-rizin-nye",
+   "fighterIds": [],
+   "kind": "topic",
+   "source": {
+    "name": "MMAPLANET",
+    "url": "https://mmaplanet.jp/2495/"
+   },
+   "title": "大島沙緒里、大晦日にクジュティナと空位の女子スーパーアトム級王座戦",
+   "titleEn": "Saori Oshima meets Natasha Kuziutina for the vacant super atomweight belt on New Year’s Eve"
+  },
+  {
+   "id": "2026-12-22-taira-interview",
+   "at": "2026-12-26T18:28:00+09:00",
+   "body": "12/23発売のFight&Life誌のインタビュー。福田龍彌と練習するようになり、気持ちが戻ったという。次戦はまだ発表されていない。",
+   "bodyEn": "In an interview with Fight & Life magazine, he says training with Ryuya Fukuda brought him back. His next fight isn’t announced yet.",
+   "date": "2026-12-22",
+   "eventId": null,
+   "fighterIds": [
+    "taira"
+   ],
+   "kind": "topic",
+   "source": {
+    "name": "MMAPLANET",
+    "url": "https://mmaplanet.jp/3274/"
+   },
+   "title": "平良達郎、王座戦に敗れたあとの苦しい時期と立ち直りを語る",
+   "titleEn": "Tatsuro Taira talks about finding himself again after his title-fight loss"
+  },
+  {
+   "id": "2026-12-22-ufc-cleveland-luque",
+   "at": "2026-12-22T01:07:00+09:00",
+   "body": "ミドル級戦。ルーケはUFCで26戦のベテラン。大会は2/14（日本時間）で、メインはパイファー vs ニッカル。",
+   "bodyEn": "Luque, a veteran of 26 UFC fights, meets him at middleweight on February 13. Joe Pyfer vs Bo Nickal is the main event.",
+   "date": "2026-12-22",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "booking",
+   "source": {
+    "name": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/mma/articles/ufc-cleveland-adds-matchup-featuring-160744574.html"
+   },
+   "title": "ビセンテ・ルーケがUFCクリーブランド大会へ、相手はオレクシェイチュク",
+   "titleEn": "Vicente Luque faces Michał Oleksiejczuk at UFC Cleveland"
+  },
+  {
+   "id": "2026-12-21-independent-mma-commission",
+   "at": "2026-12-26T18:25:00+09:00",
+   "body": "選手の安全管理やルール、ライセンス、ランキングの認定を、特定の団体に属さずに行うという。参加する団体はまだ示されていない。",
+   "bodyEn": "Ouchi says it will handle fighter safety, rules, licences and rankings without belonging to any promotion. No promotions have been named yet.",
+   "date": "2026-12-21",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "topic",
+   "source": {
+    "name": "MMAPLANET",
+    "url": "https://mmaplanet.jp/3230/"
+   },
+   "title": "独立したMMAコミッションを来年新設へ、アマ修斗の大内敬氏が発表",
+   "titleEn": "Amateur Shooto official plans a new independent MMA commission in 2027"
+  },
+  {
    "id": "2026-12-21-ufc-337-andrade-black",
    "at": "2026-12-24T23:35:17+09:00",
    "body": "女子ストロー級。大会は2月21日（日本時間）の米オーランドで、メインはストリックランド vs イマボフのミドル級王座戦。",
@@ -1964,6 +2488,23 @@
    },
    "title": "UFC 337でジェシカ・アンドラージ vs ティナ・ブラックが正式決定",
    "titleEn": "Jessica Andrade vs Tina Black confirmed for UFC 337"
+  },
+  {
+   "id": "2026-12-21-rizin-hawaii-2027",
+   "at": "2026-12-21T12:21:00+09:00",
+   "body": "現地のテレビ局が伝えた。榊原CEOは12/20（現地）にハワイで公開トライアウトを開き、出場する地元選手を選ぶ。日程と会場はまだ発表されていない。",
+   "bodyEn": "Local TV reports it. CEO Nobuyuki Sakakibara held open tryouts in Hawaii on December 20 to pick local fighters for the card. The date and venue aren’t announced yet.",
+   "date": "2026-12-21",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "KHON2（ハワイ）",
+    "nameEn": "KHON2 (Hawaii)",
+    "url": "https://www.khon2.com/local-news/rizin-hawaii-debut-march-2027/"
+   },
+   "title": "RIZINが初の米国大会へ、来年3月にハワイで",
+   "titleEn": "RIZIN plans its first US event, in Hawaii in March 2027"
   },
   {
    "id": "2026-12-20-shooto-ryoga-defends",
@@ -1999,6 +2540,72 @@
    "titleEn": "PANCRASE 369: Rajabov unifies the featherweight title, Daichi Kamiya is the new lightweight champion"
   },
   {
+   "id": "2026-12-20-asakura-gustavo-main-event",
+   "at": "2026-12-20T19:00:00+09:00",
+   "body": "12/20のABEMAの番組で発表。公開練習で朝倉は必ず勝つと宣言した。2019年の初対戦は朝倉の判定勝ち。",
+   "bodyEn": "It was announced on ABEMA on December 20. Asakura, who won their first fight by decision in 2019, promised to win again.",
+   "date": "2026-12-20",
+   "eventId": "2026-12-31-rizin-nye",
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "MediaDogs",
+    "url": "https://mediadogs.jp/2026/12/20/mikuru-asakura-chorizin6-main-event/"
+   },
+   "title": "朝倉未来 vs グスタボが大晦日のメインに、朝倉は2年連続の最終試合",
+   "titleEn": "Asakura vs Gustavo will close New Year’s Eve; Asakura headlines for the second year running"
+  },
+  {
+   "id": "2026-12-20-sakakibara-nye-announcement",
+   "at": "2026-12-20T18:30:00+09:00",
+   "body": "UFCの日本大会に触れ、向こうが来るならRIZINも行くと話した。ハワイ大会の正式発表ではないかとの見方も出ている。",
+   "bodyEn": "Asked about the UFC’s return to Japan, Nobuyuki Sakakibara said RIZIN will go there too. Some expect the formal announcement of a Hawaii event.",
+   "date": "2026-12-20",
+   "eventId": "2026-12-31-rizin-nye",
+   "fighterIds": [],
+   "kind": "topic",
+   "source": {
+    "name": "スポーティングニュース",
+    "nameEn": "The Sporting News Japan",
+    "url": "https://news.yahoo.co.jp/articles/da62f517f20d28c44d79939ac88e513e6f9e3ffa"
+   },
+   "title": "RIZINの榊原CEO、大晦日ごろの新たな発表を予告",
+   "titleEn": "RIZIN’s CEO teases an announcement around New Year’s Eve"
+  },
+  {
+   "id": "2026-12-20-akimoto-shaydullaev-workout",
+   "at": "2026-12-20T17:42:00+09:00",
+   "body": "20歳の秋元は6連勝中。同じジムの朝倉未来と、2人そろってベルトを巻くことを目標に挙げた。",
+   "bodyEn": "On a six-fight winning streak, he wants to win a belt on the same night as his teammate Mikuru Asakura. Shaydullaev is 20-0.",
+   "date": "2026-12-20",
+   "eventId": "2026-12-31-rizin-nye",
+   "fighterIds": [],
+   "kind": "topic",
+   "source": {
+    "name": "MediaDogs",
+    "url": "https://mediadogs.jp/2026/12/20/kyoma-akimoto-asakura-belts-open-workout/"
+   },
+   "title": "秋元強真、20戦全勝のシェイドゥラエフ戦へ公開練習で自信",
+   "titleEn": "Kyoma Akimoto, 20, shows confidence before facing the unbeaten Shaydullaev"
+  },
+  {
+   "id": "2026-12-20-pfl-lyon-lapilus",
+   "at": "2026-12-20T08:00:00+09:00",
+   "body": "フランスのリヨンで開催。無敗だったミッチ・マッキーを止めた。PFLは来年1月からMVP MMAに変わる。",
+   "bodyEn": "He stopped the previously unbeaten Mitch McKee in Lyon, France. The PFL becomes MVP MMA in January.",
+   "date": "2026-12-20",
+   "eventId": null,
+   "fighterIds": [],
+   "kind": "result",
+   "source": {
+    "name": "PFL公式",
+    "nameEn": "PFL official",
+    "url": "https://pflmma.com/news/complete-pfl-lyon-results"
+   },
+   "title": "PFL最後の大会、ラピルースが16秒KOで初代バンタム級王者に",
+   "titleEn": "Taylor Lapilus wins the first PFL bantamweight title in 16 seconds at the last PFL show"
+  },
+  {
    "id": "2026-12-19-zfn-05-japanese",
    "at": "2026-12-20T10:20:00+09:00",
    "body": "12/19の仁川大会。元RIZIN王者ハム・ソヒは3年ぶりの試合でケイト・ロータスに判定2-0で勝った。配信はUFC Fight Pass。",
@@ -2016,6 +2623,42 @@
    },
    "title": "韓国のZFN 05、河名マストが判定勝ち。木下憂朔と原口伸は敗れる",
    "titleEn": "ZFN 05 in Korea: Masuto Kawana wins on the cards, Yusaku Kinoshita and Shin Haraguchi lose"
+  },
+  {
+   "id": "2026-12-17-future-gate",
+   "at": "2026-12-26T18:30:00+09:00",
+   "body": "プロ3戦未満の18〜26歳の男性が対象で、2月にオーディションを開く。朝倉海と秋元強真もコーチとして加わる予定。",
+   "bodyEn": "Auditions in February are open to men aged 18–26 with fewer than three pro fights. Kai Asakura and Kyoma Akimoto are set to coach.",
+   "date": "2026-12-17",
+   "eventId": null,
+   "fighterIds": [
+    "asakura"
+   ],
+   "kind": "topic",
+   "source": {
+    "name": "イーファイト",
+    "nameEn": "eFight",
+    "url": "https://efight.jp/news-20261218_1764158"
+   },
+   "title": "朝倉未来のMMA新団体「FUTURE GATE」が始動、旗揚げは来年7月予定",
+   "titleEn": "Mikuru Asakura launches a new MMA promotion, FUTURE GATE; first show planned for July"
+  },
+  {
+   "id": "2026-12-16-the-ace-launch",
+   "at": "2026-12-26T18:30:00+09:00",
+   "body": "UFCと同じ大きさのケージを使い、来年は12大会を予定。旗揚げ戦では日本と韓国の対抗戦3試合を組む。",
+   "bodyEn": "It will use a UFC-size cage and plans 12 shows in 2027. The first card, at Korakuen Hall, includes three Japan vs Korea bouts.",
+   "date": "2026-12-16",
+   "eventId": "2027-01-22-lemino-shooto-11",
+   "fighterIds": [],
+   "kind": "event",
+   "source": {
+    "name": "ゴング格闘技",
+    "nameEn": "Gong Kakutogi",
+    "url": "https://gonkaku.jp/articles/25712"
+   },
+   "title": "Lemino修斗が新団体「THE ACE」に、1/22の後楽園で旗揚げ",
+   "titleEn": "Lemino Shooto becomes a new promotion, THE ACE, with its first show on January 22"
   },
   {
    "id": "2026-12-16-ufc-kazakhstan",
@@ -2134,6 +2777,27 @@
    },
    "title": "ONE SAMURAI 7で黒澤亮平 vs 田上こゆる、新旧修斗王者が対戦",
    "titleEn": "Ryohei Kurosawa vs Koyuru Tagami, a clash of Shooto champions, set for ONE SAMURAI 7"
+  },
+  {
+   "id": "2026-12-14-asakura-horiguchi-ufc-nagoya",
+   "at": "2026-12-14T11:02:00+09:00",
+   "body": "愛知出身の朝倉は自身のYouTubeで、もちろん出ると話した。UFCの発表映像には平良達郎を含む3人が登場する。カードは未発表。",
+   "bodyEn": "Asakura, who is from Aichi, said on YouTube that of course he’ll be there. Both appear with Tatsuro Taira in the UFC’s announcement video. No bouts are announced yet.",
+   "date": "2026-12-14",
+   "eventId": "2027-03-28-ufc-nagoya",
+   "fighterIds": [
+    "asakura",
+    "horiguchi",
+    "taira"
+   ],
+   "kind": "topic",
+   "source": {
+    "name": "イーファイト",
+    "nameEn": "eFight",
+    "url": "https://news.yahoo.co.jp/articles/8e3ef6f79285449507d354d3d2f6dc3203fd0aa4"
+   },
+   "title": "朝倉海と堀口恭司、UFC名古屋大会への出場に意欲",
+   "titleEn": "Kai Asakura and Kyoji Horiguchi want to fight at UFC Nagoya"
   },
   {
    "id": "2026-12-13-ufc-nagoya-presale",
@@ -2664,14 +3328,9 @@
     "url": "https://shooto-mma.com/schedule/"
    },
    {
-    "label": "Lemino修斗 特設ページ（Lemino）",
-    "labelEn": "Lemino Shooto page (Lemino)",
+    "label": "THE ACE 特設サイト（Lemino）",
+    "labelEn": "THE ACE page (Lemino)",
     "url": "https://lemino.docomo.ne.jp/ft/0000182/"
-   },
-   {
-    "label": "PANCRASE 2026年 大会スケジュール（PANCRASE公式）",
-    "labelEn": "PANCRASE 2026 schedule (PANCRASE official)",
-    "url": "https://www.pancrase.co.jp/rls/2026/schedule.html"
    },
    {
     "label": "RIZIN甲子園 決勝は大晦日（RIZIN公式）",
@@ -2687,11 +3346,6 @@
     "label": "UFCシドニー大会・ROAD TO UFC決勝（UFC.com）",
     "labelEn": "UFC Sydney and the ROAD TO UFC finals (UFC.com)",
     "url": "https://www.ufc.com/news/ufc-fight-night-sydney-main-event-set-quillan-salkilld-face-benoit-saint-denis"
-   },
-   {
-    "label": "PANCRASE 370 は1月24日（Combat Press）",
-    "labelEn": "PANCRASE 370 set for January 24 (Combat Press)",
-    "url": "https://combatpress.com/2026/10/pancrase-announces-2027-opener-first-january-event-in-11-years/"
    },
    {
     "label": "超RIZIN.6 大会概要（RIZIN公式）",
@@ -2737,11 +3391,6 @@
     "label": "ミルコ・クロコップがFNC 37でハテフ・モエイルと対戦（MiddleEasy）",
     "labelEn": "Mirko Cro Cop faces Hatef Moeil at FNC 37 (MiddleEasy)",
     "url": "https://middleeasy.com/mma-news/mirko-cro-cop-hatef-moeil-fnc37-february6/"
-   },
-   {
-    "label": "関原翔さん死去、RIZINが発表（Cageside Press）",
-    "labelEn": "RIZIN announces the death of Sho Sekihara (Cageside Press)",
-    "url": "https://cagesidepress.com/2026/12/01/rizins-sho-sekihara-passes-away-following-slam-knockout/"
    },
    {
     "label": "若松 vs ホルミルザエフの再戦がONE SAMURAI 7に（MyKhel）",
@@ -2814,24 +3463,24 @@
     "url": "https://www.mmafighting.com/ufc/526318/ufc-336-main-card-announced"
    },
    {
-    "label": "UFCのカザフスタン大会計画（EssentiallySports）",
-    "labelEn": "UFC’s Kazakhstan plans (EssentiallySports)",
-    "url": "https://www.essentiallysports.com/ufc-mma-news-dana-white-announces-ufc-s-major-kazakhstan-move-with-fight-night-card-planned-for-two-thousand-twenty-seven/"
+    "label": "Lemino修斗が新団体THE ACEに（ゴング格闘技）",
+    "labelEn": "Lemino Shooto becomes THE ACE (Gong Kakutogi)",
+    "url": "https://gonkaku.jp/articles/25712"
    },
    {
-    "label": "修斗 大阪大会 亮我が防衛（MMAPLANET）",
-    "labelEn": "Ryoga Arimoto defends the Shooto title in Osaka (MMAPLANET)",
-    "url": "https://mmaplanet.jp/2979/"
+    "label": "PANCRASE 2027年 大会スケジュール（PANCRASE公式）",
+    "labelEn": "PANCRASE 2027 schedule (PANCRASE official)",
+    "url": "https://pancrase.co.jp/rls/2027/schedule.html"
    },
    {
-    "label": "UFCクリーブランド大会 フィオロ vs ワン・ツォン（Cageside Press）",
-    "labelEn": "Fiorot vs Wang Cong set for UFC Cleveland (Cageside Press)",
-    "url": "https://cagesidepress.com/2026/12/15/manon-fiorot-wang-cong-announced-ufc-cleveland/"
+    "label": "PANCRASE 371 宮澤 vs 船田（ゴング格闘技）",
+    "labelEn": "PANCRASE 371: Miyazawa vs Funada (Gong Kakutogi)",
+    "url": "https://gonkaku.jp/articles/25801/outline"
    },
    {
-    "label": "UFC 337 アンドラージ vs ティナ・ブラック（Cageside Press）",
-    "labelEn": "Andrade vs Tina Black confirmed for UFC 337 (Cageside Press)",
-    "url": "https://cagesidepress.com/2026/12/21/jessica-andrade-tina-black-officially-confirmed-ufc-337/"
+    "label": "DEEP 136 対戦カード（ゴング格闘技）",
+    "labelEn": "DEEP 136 fight card (Gong Kakutogi)",
+    "url": "https://gonkaku.jp/articles/25806/outline"
    }
   ],
   "updated": "2026-12-26"

@@ -3,7 +3,7 @@
 usage: python3 scripts/export.py <export dir> data.json
 
 <export dir> is what ArtifactData list/get with out_dir writes:
-  events/*.json, fighters/*.json (with wiki / wikiEn: the fighter's Wikipedia pages), results/*.json, meta/info.json,
+  events/*.json, fighters/*.json (with wiki / wikiEn: the fighter's Wikipedia pages, and sherdog: the Sherdog page when one of them is missing), results/*.json, meta/info.json,
   and (each may be missing)
   videos/*.json, news/*.json (the news tab: facts the update checked, in our own words) and
   channels/*.json (the YouTube channels whose new videos mma-from.jp adds to the data it serves).
@@ -85,15 +85,16 @@ def news_rows(src):
     return keep[:NEWS_MAX]
 
 
-WIKI = {"wiki": re.compile(r"^https://ja\.wikipedia\.org/wiki/[^\s\"'<>]+$"), "wikiEn": re.compile(r"^https://en\.wikipedia\.org/wiki/[^\s\"'<>]+$")}
+LINKS = {"wiki": re.compile(r"^https://ja\.wikipedia\.org/wiki/[^\s\"'<>]+$"), "wikiEn": re.compile(r"^https://en\.wikipedia\.org/wiki/[^\s\"'<>]+$"),
+         "sherdog": re.compile(r"^https://www\.sherdog\.com/fighter/[A-Za-z0-9%'.-]+-\d+$")}
 
 
 def fighter_rows(src):
-    """The fighters; a Wikipedia link (wiki: Japanese, wikiEn: English) that is not a plain https link to that
-    Wikipedia is left out (and named), the fighter stays."""
+    """The fighters; a link that is not a plain https link to that site is left out (and named), the fighter stays:
+    wiki (Japanese Wikipedia), wikiEn (English Wikipedia), sherdog (the Sherdog page, for a fighter without one of them)."""
     out = []
     for f in sorted(rows(src, "fighters"), key=order):
-        for k, ok in WIKI.items():
+        for k, ok in LINKS.items():
             if k in f and not (isinstance(f[k], str) and ok.match(f[k])):
                 print(f"fighter {f['id']}: {k} left out ({f[k]!r})", file=sys.stderr)
                 del f[k]
