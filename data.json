@@ -885,6 +885,16 @@
    "id": "2026-12-31-rizin-nye",
    "bouts": [
     {
+     "a": "朝倉未来",
+     "aEn": "Mikuru Asakura",
+     "b": "ルイス・グスタボ",
+     "bEn": "Luiz Gustavo",
+     "jp": true,
+     "note": "メインイベント・ライト級タイトルマッチ（グスタボが王者）",
+     "noteEn": "Main event · Lightweight title fight (Gustavo is the champion)",
+     "title": true
+    },
+    {
      "a": "秋元強真",
      "aEn": "Kyoma Akimoto",
      "b": "ラジャブアリ・シェイドゥラエフ",
@@ -895,13 +905,13 @@
      "title": true
     },
     {
-     "a": "朝倉未来",
-     "aEn": "Mikuru Asakura",
-     "b": "ルイス・グスタボ",
-     "bEn": "Luiz Gustavo",
-     "jp": true,
-     "note": "ライト級タイトルマッチ（グスタボが王者）",
-     "noteEn": "Lightweight title fight (Gustavo is the champion)",
+     "a": "イリスベク・ティレノフ",
+     "aEn": "Yrysbek Tilenov",
+     "b": "ダニー・サバテロ",
+     "bEn": "Danny Sabatello",
+     "jp": false,
+     "note": "バンタム級タイトルマッチ（サバテロが王者）",
+     "noteEn": "Bantamweight title fight (Sabatello is the champion)",
      "title": true
     },
     {
@@ -913,6 +923,26 @@
      "jp": true,
      "note": "66kg",
      "noteEn": "66 kg"
+    },
+    {
+     "a": "青木真也",
+     "aEn": "Shinya Aoki",
+     "b": "桜庭大世",
+     "bEn": "Taisei Sakuraba",
+     "bJp": true,
+     "jp": true,
+     "note": "71kg・青木の引退試合",
+     "noteEn": "71 kg · Aoki’s retirement fight"
+    },
+    {
+     "a": "スダリオ剛",
+     "aEn": "Tsuyoshi Sudario",
+     "b": "エドポロキング",
+     "bEn": "King Edokpolo",
+     "bJp": true,
+     "jp": true,
+     "note": "ヘビー級GP JAPAN 決勝",
+     "noteEn": "Heavyweight GP Japan final"
     },
     {
      "a": "大島沙緒里",
@@ -934,16 +964,6 @@
      "noteEn": "66 kg · Gekokujo (underdog) match"
     },
     {
-     "a": "スダリオ剛",
-     "aEn": "Tsuyoshi Sudario",
-     "b": "エドポロキング",
-     "bEn": "King Edokpolo",
-     "bJp": true,
-     "jp": true,
-     "note": "ヘビー級GP JAPAN 決勝",
-     "noteEn": "Heavyweight GP Japan final"
-    },
-    {
      "a": "三井俊希",
      "aEn": "Shunki Mitsui",
      "b": "ヴガール・ケラモフ",
@@ -953,14 +973,13 @@
      "noteEn": "Gekokujo (underdog) match"
     },
     {
-     "a": "青木真也",
-     "aEn": "Shinya Aoki",
-     "b": "桜庭大世",
-     "bEn": "Taisei Sakuraba",
-     "bJp": true,
+     "a": "ヤマザト・エンゾ・マサミ",
+     "aEn": "Enzo Massami Iamazato",
+     "b": "ホセ・トーレス",
+     "bEn": "Jose Torres",
      "jp": true,
-     "note": "71kg・青木の引退試合",
-     "noteEn": "71 kg · Aoki’s retirement fight"
+     "note": "57kg・下剋上マッチ",
+     "noteEn": "57 kg · Gekokujo (underdog) match"
     },
     {
      "a": "金子蒼空",
@@ -971,21 +990,12 @@
      "jp": true,
      "note": "RIZIN甲子園 2026 決勝（61kg・5分2R）",
      "noteEn": "RIZIN Koshien 2026 final (61 kg, 2 × 5 min)"
-    },
-    {
-     "a": "ヤマザト・エンゾ・マサミ",
-     "aEn": "Enzo Massami Iamazato",
-     "b": "ホセ・トーレス",
-     "bEn": "Jose Torres",
-     "jp": true,
-     "note": "57kg・下剋上マッチ",
-     "noteEn": "57 kg · Gekokujo (underdog) match"
     }
    ],
    "category": "rizin",
    "dateJst": "2026-12-31",
-   "extra": "ほかにRIZINバンタム級タイトルマッチ ダニー・サバテロ vs イリスベク・ティレノフ、村元友太郎 vs 山本アーセン、火の鳥 vs 篠塚辰樹、ヒロヤ vs 平本丈、冨澤大智 vs ドンマイ川端、梅野源治 vs 井原良太郎（MMAルール）など全19試合（オープニングの狼煙三番勝負を含む）。公開計量は12/30 15:30から。ララミー vs 伊藤裕樹のフライ級王座戦はララミーの負傷で見送り、来年3月ごろの開催を目指す。前王者・伊澤星花の出場は、関原翔さんの事故を受けてRIZINが取りやめた。",
-   "extraEn": "Also on the 19-bout card, including the three opening “Noroshi” bouts: the RIZIN bantamweight title fight Danny Sabatello vs Yrysbek Tilenov, Yutaro Muramoto vs Erson Yamamoto, Hinotori vs Tatsuki Shinotsuka, Hiroya vs Joe Hiramoto, Daichi Tomizawa vs Donmai Kawabata and Genji Umeno vs Ryotaro Ihara (MMA rules). The public weigh-in starts Dec 30 at 15:30. The flyweight title fight Laramie vs Yuki Ito is off after Laramie’s injury; RIZIN aims to hold it around March. RIZIN also called off former champion Seika Izawa’s planned appearance after Sho Sekihara’s death.",
+   "extra": "カードはメインから順に掲載。ほかに村元友太郎 vs 山本アーセン、火の鳥 vs 篠塚辰樹、ヒロヤ vs 平本丈、冨澤大智 vs ドンマイ川端、梅野源治 vs 井原良太郎（MMAルール）と、オープニングの狼煙三番勝負で、全19試合。公開計量は12/30 15:30から。ララミー vs 伊藤裕樹のフライ級王座戦はララミーの負傷で見送り、来年3月ごろの開催を目指す。前王者・伊澤星花の出場は、関原翔さんの事故を受けてRIZINが取りやめた。",
+   "extraEn": "Bouts are listed from the main event down. Also on the 19-bout card, with the three opening “Noroshi” bouts: Yutaro Muramoto vs Erson Yamamoto, Hinotori vs Tatsuki Shinotsuka, Hiroya vs Joe Hiramoto, Daichi Tomizawa vs Donmai Kawabata and Genji Umeno vs Ryotaro Ihara (MMA rules). The public weigh-in starts Dec 30 at 15:30. The flyweight title fight Laramie vs Yuki Ito is off after Laramie’s injury; RIZIN aims to hold it around March. RIZIN also called off former champion Seika Izawa’s planned appearance after Sho Sekihara’s death.",
    "kind": "RIZIN",
    "order": 20261231.113,
    "status": "confirmed",
@@ -1020,14 +1030,14 @@
    "kind": "BOXING",
    "order": 20270111,
    "status": "confirmed",
-   "timeJst": null,
-   "timeNote": "開始時刻は未発表",
-   "timeNoteEn": "Start time not announced",
+   "timeJst": "16:00",
+   "timeNote": "16:00は、Prime Videoの配信が始まる時刻",
+   "timeNoteEn": "16:00 is when the Prime Video stream starts",
    "title": "Prime Video Boxing 17",
    "venue": "トヨタアリーナ東京（東京）",
    "venueEn": "Toyota Arena Tokyo (Tokyo)",
-   "watch": "Prime Video（配信予定）",
-   "watchEn": "Prime Video (planned)"
+   "watch": "Prime Video（独占ライブ配信）",
+   "watchEn": "Prime Video (exclusive live stream)"
   },
   {
    "id": "2027-01-16-one-samurai-7",
@@ -1419,10 +1429,11 @@
    "group": "rtu",
    "name": "スズキ・タカヤ",
    "nameV": "スズキ　タカヤ",
-   "note": "21歳。シーズン5の準決勝を3R TKOで勝ち上がった。決勝は2027年2月7日のシドニー大会でジニウシユエと対戦。",
-   "noteEn": "21 years old. Won his Season 5 semifinal by TKO in the 3rd round. Faces Jiniushiyue in the final in Sydney on February 7, 2027.",
+   "note": "22歳。シーズン5の準決勝を3R TKOで勝ち上がった。決勝は2027年2月7日のシドニー大会でジニウシユエと対戦。",
+   "noteEn": "22 years old. Won his Season 5 semifinal by TKO in the 3rd round. Faces Jiniushiyue in the final in Sydney on February 7, 2027.",
    "order": 8,
-   "promo": "ROAD TO UFC"
+   "promo": "ROAD TO UFC",
+   "wiki": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E5%B4%87%E7%9F%A2"
   },
   {
    "id": "tajima-ryo",
@@ -1435,7 +1446,8 @@
    "note": "シーズン5の準決勝を判定3-0で勝ち上がった。決勝は2027年2月7日のシドニー大会でラビンドラ・ダントと対戦。",
    "noteEn": "Won his Season 5 semifinal by unanimous decision. Faces Rabindra Dhant in the final in Sydney on February 7, 2027.",
    "order": 9,
-   "promo": "ROAD TO UFC"
+   "promo": "ROAD TO UFC",
+   "wiki": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%B6%8B%E6%A4%8B"
   },
   {
    "id": "nasukawa",
@@ -2822,6 +2834,6 @@
     "url": "https://cagesidepress.com/2026/12/21/jessica-andrade-tina-black-officially-confirmed-ufc-337/"
    }
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-26"
  }
 }
